@@ -82,6 +82,9 @@ See [the documentation](docs/README.md) for all modes and limits,
 [validation and C++ golden tests](docs/validation.md),
 [references](docs/references.md), and the
 [measured quality/runtime comparison](docs/benchmarks/results.md).
+The [figures and interpretation](docs/benchmarks/interpretation.md) distinguish
+observed packing quality, construction cost, actual time-limit overruns and the
+scope of independent validation.
 
 **General usage:**
 ```bash

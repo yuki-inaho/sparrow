@@ -1,0 +1,49 @@
+{
+  "schema": "completion-decision/1",
+  "task_id": "sparrow-paper-packing-rust-2026-11-28",
+  "evaluated_at": "2026-11-28T11:03:05.427773+00:00",
+  "not_before": null,
+  "decision": "complete",
+  "completion_allowed": true,
+  "halt_required": false,
+  "reason_codes": [],
+  "issues": [],
+  "workdoc": {
+    "work_checks_total": 72,
+    "work_checks_done": 72,
+    "unchecked_work": [],
+    "dod_checks_total": 6,
+    "dod_checks_done": 6,
+    "dod_ids": [
+      "DOD-TR-1",
+      "DOD-TR-2",
+      "DOD-TR-3",
+      "DOD-TR-4",
+      "DOD-TR-5",
+      "DOD-TR-6"
+    ],
+    "unchecked_dod": [],
+    "duplicate_dod_ids": [],
+    "unrecognized_dod_checks": []
+  },
+  "cancelled_action_ids": [
+    "read_preflight_status"
+  ],
+  "retry_cancelled_action_allowed": false,
+  "permission_blocked_action_ids": [],
+  "permission_retry_authorized_action_ids": [],
+  "required_execution_ids": [
+    "benchmark-comparison-execution",
+    "terminal-interaction-execution"
+  ],
+  "next_action": "Completion checks passed; retain this receipt and report the verified outcome.",
+  "limits": [
+    "This program checks metadata, byte hashes, supplied acceptance records, process exit status and time. It does not prove scientific validity or intercept a model final response.",
+    "Required execution items must be extracted from the original request and complete input inventory before acceptance; this checker cannot discover omitted requirements or prove an input-unavailability explanation.",
+    "Permission rejection is action-scoped metadata, not a new whole-task stop. Explicit human permission must identify the blocked action before retry."
+  ],
+  "policy_sha256": "05a9b72af09d9913cf04cbe3fa32247e3568c0667954b4ccefe2e4c2ccd32372",
+  "state_sha256": "a5eb42dca5fabdfb0232d985d665ba808e108d86166a4baf74ec4e9bb4358d00",
+  "guard_sha256": "11ffe2187aa8349989208425931df9385d03957c6c620705f1af3a28a1a0afa9",
+  "clock_source": "system_utc"
+}
