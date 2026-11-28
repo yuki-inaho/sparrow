@@ -7,7 +7,9 @@ use ratatui::layout::{Constraint, Layout, Rect};
 use ratatui::style::{Color, Modifier, Style};
 use ratatui::text::{Line as TextLine, Span};
 use ratatui::widgets::{Block, Gauge, Paragraph};
-use sparrow::config::{ShrinkDecayStrategy, SparrowConfig};
+use sparrow::config::ShrinkDecayStrategy;
+use sparrow::paper::{CandidateMode, Progress};
+use sparrow::solver::{Algorithm, SolverConfig};
 use sparrow::util::listener::{
     OptimizationPhase, ReportType, SeparationProgress, SeparationResult,
 };
@@ -23,6 +25,7 @@ pub(super) enum DashboardUpdate {
     Separation(SeparationProgress),
     SeparationResult(SeparationResult),
     Compression(f32),
+    PaperProgress(Progress),
 }
 
 #[derive(Clone, Copy)]
@@ -31,13 +34,25 @@ pub(super) struct SearchBudget {
     max_attempts: Option<usize>,
     shrink_range: Option<(f32, f32)>,
     exploration_boundary: Option<f64>,
+    max_outer: Option<usize>,
 }
 
 impl SearchBudget {
-    pub(super) fn from_config(config: &SparrowConfig) -> Self {
+    pub(super) fn from_config(solver: &SolverConfig) -> Self {
+        if !matches!(solver.algorithm, Algorithm::Sparrow) {
+            return Self {
+                total_duration: solver.paper.time_limit.unwrap_or(Duration::ZERO),
+                max_attempts: None,
+                shrink_range: None,
+                exploration_boundary: None,
+                max_outer: Some(solver.paper.max_outer),
+            };
+        }
+        let config = &solver.sparrow;
         let total_duration = config.expl_cfg.time_limit + config.cmpr_cfg.time_limit;
         Self {
             total_duration,
+            max_outer: None,
             max_attempts: config.expl_cfg.max_conseq_failed_attempts,
             shrink_range: matches!(
                 config.cmpr_cfg.shrink_decay,
@@ -52,6 +67,8 @@ impl SearchBudget {
 }
 
 pub(super) struct Dashboard {
+    algorithm_label: String,
+    paper_elapsed: Option<f64>,
     report: Option<ReportType>,
     phase: &'static str,
     width: Option<f32>,
@@ -77,6 +94,8 @@ pub(super) struct Dashboard {
 impl Dashboard {
     pub(super) fn new(budget: SearchBudget) -> Self {
         Self {
+            algorithm_label: "sparrow".into(),
+            paper_elapsed: None,
             report: None,
             phase: "starting",
             width: None,
@@ -98,6 +117,14 @@ impl Dashboard {
             finished_elapsed: None,
             quit_requested: false,
         }
+    }
+
+    pub(super) fn set_algorithm(&mut self, algorithm: Algorithm, mode: CandidateMode) {
+        self.algorithm_label = if matches!(algorithm, Algorithm::Gcdh) {
+            format!("{algorithm} / {mode}")
+        } else {
+            algorithm.to_string()
+        };
     }
 
     pub(super) fn apply(&mut self, update: DashboardUpdate) {
@@ -123,6 +150,14 @@ impl Dashboard {
                 self.last_separation_result = Some((result, Instant::now()));
             }
             DashboardUpdate::Compression(shrink_step) => self.shrink_step = Some(shrink_step),
+            DashboardUpdate::PaperProgress(progress) => {
+                self.phase = "guided search";
+                self.width = Some(progress.length as f32);
+                self.density = Some((progress.density * 100.0) as f32);
+                self.iteration = progress.iteration;
+                self.paper_elapsed = Some(progress.elapsed_seconds);
+                self.loss_remaining = Some(0.0);
+            }
         }
     }
 
@@ -223,6 +258,9 @@ impl Dashboard {
         let help = match (self.finished, self.quit_requested) {
             (true, _) => "Finished. Press q or Esc to exit.",
             (false, true) => "Stopping optimizer...",
+            (false, false) if self.budget.max_outer.is_some() => {
+                "↑/↓ PgUp/PgDn: scroll logs   Ctrl-C / q / Esc: stop and exit"
+            }
             (false, false) => {
                 "↑/↓ PgUp/PgDn: scroll logs   Ctrl-C: skip phase   q / Esc: stop and exit"
             }
@@ -235,7 +273,7 @@ impl Dashboard {
 
     fn render_summary(&self, frame: &mut Frame, area: Rect) {
         let block = Block::bordered()
-            .title(" sparrow dashboard ")
+            .title(format!(" sparrow dashboard — {} ", self.algorithm_label))
             .border_style(Style::default().fg(COLOR_ACCENT));
         let inner = block.inner(area);
         frame.render_widget(block, area);
@@ -325,21 +363,35 @@ impl Dashboard {
             ),
         ]);
         let iteration = TextLine::from(vec![
-            Span::styled("separation iteration ", Style::default().fg(COLOR_MUTED)),
+            Span::styled(
+                if self.budget.max_outer.is_some() {
+                    "outer iteration "
+                } else {
+                    "separation iteration "
+                },
+                Style::default().fg(COLOR_MUTED),
+            ),
             Span::styled(
                 self.iteration.to_string(),
                 Style::default().fg(COLOR_ACCENT),
             ),
         ]);
-        let viewer = TextLine::from(vec![
-            Span::styled("viewer  ", Style::default().fg(COLOR_MUTED)),
-            Span::styled(
-                LIVE_VIEWER_PATH,
-                Style::default()
-                    .fg(COLOR_LINK)
-                    .add_modifier(Modifier::BOLD | Modifier::UNDERLINED),
-            ),
-        ]);
+        let viewer = if self.budget.max_outer.is_some() {
+            TextLine::styled(
+                "outputs  JSON / SVG / metrics",
+                Style::default().fg(COLOR_MUTED),
+            )
+        } else {
+            TextLine::from(vec![
+                Span::styled("viewer  ", Style::default().fg(COLOR_MUTED)),
+                Span::styled(
+                    LIVE_VIEWER_PATH,
+                    Style::default()
+                        .fg(COLOR_LINK)
+                        .add_modifier(Modifier::BOLD | Modifier::UNDERLINED),
+                ),
+            ])
+        };
         let (evals_per_second, moves_per_second, iterations_per_second) =
             self.last_separation_result.map_or_else(
                 || ("-".to_owned(), "-".to_owned(), "-".to_owned()),
@@ -355,14 +407,18 @@ impl Dashboard {
                     )
                 },
             );
-        let throughput = TextLine::from(vec![
-            Span::styled("evals/s ", Style::default().fg(COLOR_MUTED)),
-            Span::styled(evals_per_second, Style::default().fg(COLOR_TEXT)),
-            Span::styled("  moves/s ", Style::default().fg(COLOR_MUTED)),
-            Span::styled(moves_per_second, Style::default().fg(COLOR_TEXT)),
-            Span::styled("  iter/s ", Style::default().fg(COLOR_MUTED)),
-            Span::styled(iterations_per_second, Style::default().fg(COLOR_TEXT)),
-        ]);
+        let throughput = if let Some(elapsed) = self.paper_elapsed {
+            TextLine::from(format!("solver elapsed {elapsed:.3}s"))
+        } else {
+            TextLine::from(vec![
+                Span::styled("evals/s ", Style::default().fg(COLOR_MUTED)),
+                Span::styled(evals_per_second, Style::default().fg(COLOR_TEXT)),
+                Span::styled("  moves/s ", Style::default().fg(COLOR_MUTED)),
+                Span::styled(moves_per_second, Style::default().fg(COLOR_TEXT)),
+                Span::styled("  iter/s ", Style::default().fg(COLOR_MUTED)),
+                Span::styled(iterations_per_second, Style::default().fg(COLOR_TEXT)),
+            ])
+        };
         frame.render_widget(
             Paragraph::new(vec![phase, dimensions, iteration, viewer, throughput]),
             metrics_area,
@@ -374,6 +430,17 @@ impl Dashboard {
             .finished_elapsed
             .unwrap_or_else(|| self.started.elapsed());
         let phase_progress = match self.phase {
+            "guided search" => self.budget.max_outer.map(|maximum| {
+                let ratio = if maximum == 0 {
+                    1.0
+                } else {
+                    (self.iteration as f64 / maximum as f64).clamp(0.0, 1.0)
+                };
+                (
+                    ratio,
+                    format!("outer iterations  {} / {maximum}", self.iteration),
+                )
+            }),
             "exploring" => self.budget.max_attempts.map(|max_attempts| {
                 let attempt = self.attempt.min(max_attempts);
                 (
@@ -483,9 +550,11 @@ impl Dashboard {
                 );
         }
         let collision_progress = self.loss_remaining.map(|loss| 100.0 - loss);
-        let separation_label = match collision_progress {
-            Some(progress) => format!("separation progress  {progress:.1}%"),
-            None => "separation progress  -".to_owned(),
+        let separation_label = match (self.budget.max_outer, collision_progress) {
+            (Some(_), Some(_)) => "best placement feasible".to_owned(),
+            (Some(_), None) => "constructing initial placement".to_owned(),
+            (None, Some(progress)) => format!("separation progress  {progress:.1}%"),
+            (None, None) => "separation progress  -".to_owned(),
         };
         let separation_label = Span::styled(
             separation_label,

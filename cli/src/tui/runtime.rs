@@ -1,26 +1,19 @@
-use super::OUTPUT_DIR;
 use super::dashboard::{Dashboard, DashboardUpdate, SearchBudget};
 use super::logging::LogEntry;
-use anyhow::{Result, anyhow};
+use anyhow::{Context, Result, anyhow};
 use crossterm::event::{self, Event, KeyCode, KeyEventKind, KeyModifiers};
 use jagua_rs::Instant as CdeInstant;
-use jagua_rs::io::svg::s_layout_to_svg;
-use jagua_rs::probs::spp::entities::{SPInstance, SPSolution};
-use jagua_rs::probs::spp::io::ext_repr::ExtSPInstance;
-use log::Level;
-use rand::rngs::Xoshiro256PlusPlus;
+use jagua_rs::probs::spp::entities::SPSolution;
+use jagua_rs::probs::spp::io::ext_repr::{ExtSPInstance, ExtSPSolution};
 use ratatui::DefaultTerminal;
-use sparrow::EPOCH;
-use sparrow::config::SparrowConfig;
-use sparrow::consts::DRAW_OPTIONS;
-use sparrow::optimizer::optimize;
-use sparrow::util::io::{self, ExtSPOutput};
+use sparrow::paper::Progress;
+use sparrow::solver::{Algorithm, RunResult, SolverConfig, safe_name, solve, write_result};
 use sparrow::util::listener::{
     OptimizationPhase, ReportType, SeparationProgress, SeparationResult, SolutionListener,
 };
 use sparrow::util::svg_exporter::SvgExporter;
 use sparrow::util::terminator::Terminator;
-use std::path::Path;
+use std::path::{Path, PathBuf};
 use std::sync::Arc;
 use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::mpsc::{self, Receiver, Sender};
@@ -32,75 +25,99 @@ const FRAME_INTERVAL: Duration = Duration::from_millis(100);
 const SNAPSHOT_INTERVAL: Duration = Duration::from_millis(100);
 
 pub(super) fn run(
-    instance: SPInstance,
-    ext_instance: &ExtSPInstance,
-    initial_solution: Option<SPSolution>,
-    config: SparrowConfig,
-    rng: Xoshiro256PlusPlus,
+    instance: ExtSPInstance,
+    initial: Option<ExtSPSolution>,
+    config: SolverConfig,
     logs: Receiver<LogEntry>,
     budget: SearchBudget,
-) -> Result<SPSolution> {
-    let signals = TuiSignals::new();
-    let (updates_tx, updates_rx) = mpsc::channel();
-    let worker = start_optimizer(
-        instance,
-        initial_solution,
-        config,
-        rng,
-        signals.clone(),
-        updates_tx,
-    );
-
-    ratatui::run(|terminal| {
+    output_dir: PathBuf,
+) -> Result<RunResult> {
+    let algorithm = config.algorithm;
+    let mode = config.paper.candidate_mode;
+    // Initialize the terminal before starting any background work.
+    super::terminal::run(|terminal| {
+        let signals = TuiSignals::new();
+        let (updates_tx, updates_rx) = mpsc::channel();
+        let mut worker = start_optimizer(instance, initial, config, signals.clone(), updates_tx)?;
+        let mut dashboard = Dashboard::new(budget);
+        dashboard.set_algorithm(algorithm, mode);
         run_dashboard(
             terminal,
+            &mut dashboard,
             updates_rx,
             logs,
-            worker,
-            signals,
-            ext_instance,
-            budget,
+            &mut worker,
+            algorithm,
+            &output_dir,
         )
     })
 }
 
+/// Owns the worker until it has been joined, including on rendering/I/O errors.
+struct OptimizerWorker {
+    handle: Option<JoinHandle<Result<RunResult>>>,
+    signals: TuiSignals,
+}
+
+impl OptimizerWorker {
+    fn is_finished(&self) -> bool {
+        self.handle.as_ref().is_some_and(JoinHandle::is_finished)
+    }
+
+    fn finish(&mut self) -> Result<RunResult> {
+        self.handle
+            .take()
+            .ok_or_else(|| anyhow!("optimizer result already collected"))?
+            .join()
+            .map_err(|_| anyhow!("optimizer thread panicked"))?
+    }
+}
+
+impl Drop for OptimizerWorker {
+    fn drop(&mut self) {
+        if let Some(handle) = self.handle.take() {
+            self.signals.request_quit();
+            let _ = handle.join();
+        }
+    }
+}
+
 fn start_optimizer(
-    instance: SPInstance,
-    initial_solution: Option<SPSolution>,
-    config: SparrowConfig,
-    rng: Xoshiro256PlusPlus,
+    instance: ExtSPInstance,
+    initial: Option<ExtSPSolution>,
+    config: SolverConfig,
     signals: TuiSignals,
     updates: Sender<DashboardUpdate>,
-) -> JoinHandle<Result<SPSolution>> {
-    thread::Builder::new()
+) -> Result<OptimizerWorker> {
+    let worker_signals = signals.clone();
+    let handle = thread::Builder::new()
         .name("optimizer".into())
         .spawn(move || {
-            optimize(
-                instance,
-                rng,
+            solve(
+                &instance,
+                initial.as_ref(),
+                &config,
                 &mut TuiListener::new(updates),
-                &mut TuiTerminator::new(signals),
-                &config.expl_cfg,
-                &config.cmpr_cfg,
-                initial_solution.as_ref(),
+                &mut TuiTerminator::new(worker_signals),
             )
         })
-        .expect("failed to start optimizer")
+        .context("failed to start optimizer thread")?;
+    Ok(OptimizerWorker {
+        handle: Some(handle),
+        signals,
+    })
 }
 
 fn run_dashboard(
     terminal: &mut DefaultTerminal,
+    dashboard: &mut Dashboard,
     updates: Receiver<DashboardUpdate>,
     logs: Receiver<LogEntry>,
-    worker: JoinHandle<Result<SPSolution>>,
-    signals: TuiSignals,
-    ext_instance: &ExtSPInstance,
-    budget: SearchBudget,
-) -> Result<SPSolution> {
-    let mut dashboard = Dashboard::new(budget);
-    let mut worker = Some(worker);
-    let mut solution = None;
-
+    worker: &mut OptimizerWorker,
+    algorithm: Algorithm,
+    output_dir: &Path,
+) -> Result<RunResult> {
+    let mut result = None;
     loop {
         for log in logs.try_iter() {
             dashboard.push_log(log);
@@ -108,23 +125,33 @@ fn run_dashboard(
         for update in updates.try_iter() {
             dashboard.apply(update);
         }
-        if worker.as_ref().is_some_and(JoinHandle::is_finished) {
-            let final_solution = worker
-                .take()
-                .unwrap()
-                .join()
-                .map_err(|_| anyhow!("optimizer thread panicked"))??;
-            export_final_solution(&final_solution, ext_instance)?;
-            solution = Some(final_solution);
+        if worker.is_finished() {
+            let completed = worker.finish()?;
+            write_result(&completed, output_dir)?;
+            if !matches!(algorithm, Algorithm::Sparrow) {
+                let source = output_dir.join(format!(
+                    "final_{}.svg",
+                    safe_name(&completed.output.instance.name)
+                ));
+                if let Some(parent) = Path::new(LIVE_SVG_PATH).parent() {
+                    std::fs::create_dir_all(parent)?;
+                }
+                std::fs::copy(source, LIVE_SVG_PATH)
+                    .context("could not update final solution viewer")?;
+            }
+            dashboard.apply(DashboardUpdate::Solution {
+                report: ReportType::Final,
+                width: completed.output.solution.strip_width,
+                density: completed.output.solution.density * 100.0,
+            });
+            result = Some(completed);
             dashboard.finish();
         }
-
         terminal.draw(|frame| dashboard.render(frame))?;
-
         if dashboard.quit_requested()
-            && let Some(solution) = solution
+            && let Some(result) = result.take()
         {
-            return Ok(solution);
+            return Ok(result);
         }
         if event::poll(FRAME_INTERVAL)?
             && let Event::Key(key) = event::read()?
@@ -133,10 +160,15 @@ fn run_dashboard(
             match key.code {
                 KeyCode::Esc | KeyCode::Char('q') => {
                     dashboard.request_quit();
-                    signals.request_quit();
+                    worker.signals.request_quit();
                 }
                 KeyCode::Char('c') if key.modifiers.contains(KeyModifiers::CONTROL) => {
-                    signals.interrupt_phase();
+                    if matches!(algorithm, Algorithm::Sparrow) && result.is_none() {
+                        worker.signals.interrupt_phase();
+                    } else {
+                        dashboard.request_quit();
+                        worker.signals.request_quit();
+                    }
                 }
                 KeyCode::Up => dashboard.scroll_logs_up(1),
                 KeyCode::Down => dashboard.scroll_logs_down(1),
@@ -148,28 +180,6 @@ fn run_dashboard(
             }
         }
     }
-}
-
-fn export_final_solution(
-    solution: &SPSolution,
-    ext_instance: &ExtSPInstance,
-) -> Result<()> {
-    let svg_path = format!("{OUTPUT_DIR}/final_{}.svg", ext_instance.name);
-    io::write_svg(
-        &s_layout_to_svg(solution.layout_snapshot(), 0, DRAW_OPTIONS, "final"),
-        Path::new(&svg_path),
-        Level::Info,
-    )?;
-
-    let json_path = format!("{OUTPUT_DIR}/final_{}.json", ext_instance.name);
-    io::write_json(
-        &ExtSPOutput {
-            instance: ext_instance.clone(),
-            solution: jagua_rs::probs::spp::io::export(solution, *EPOCH),
-        },
-        Path::new(&json_path),
-        Level::Info,
-    )
 }
 
 struct TuiListener {
@@ -198,15 +208,13 @@ impl SolutionListener for TuiListener {
         {
             return;
         }
-
         self.live_svg.report(report.clone(), solution);
         self.last_snapshot = Some(now);
-        let update = DashboardUpdate::Solution {
-            report: report.clone(),
+        let _ = self.updates.send(DashboardUpdate::Solution {
+            report,
             width: solution.strip_width(),
             density: solution.density() * 100.0,
-        };
-        let _ = self.updates.send(update);
+        });
     }
 
     fn report_phase(&mut self, phase: OptimizationPhase) {
@@ -223,6 +231,12 @@ impl SolutionListener for TuiListener {
 
     fn report_compression_progress(&mut self, shrink_step: f32) {
         let _ = self.updates.send(DashboardUpdate::Compression(shrink_step));
+    }
+
+    fn report_paper_progress(&mut self, progress: &Progress) {
+        let _ = self
+            .updates
+            .send(DashboardUpdate::PaperProgress(progress.clone()));
     }
 }
 
@@ -272,11 +286,9 @@ impl TuiSignals {
             interrupt_phase: Arc::new(AtomicBool::new(false)),
         }
     }
-
     fn request_quit(&self) {
         self.quit.store(true, Ordering::Relaxed);
     }
-
     fn interrupt_phase(&self) {
         self.interrupt_phase.store(true, Ordering::Relaxed);
     }

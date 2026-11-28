@@ -6,6 +6,7 @@ fn dashboard() -> Dashboard {
         max_attempts: None,
         shrink_range: None,
         exploration_boundary: None,
+        max_outer: None,
     })
 }
 
@@ -63,4 +64,64 @@ fn wraps_log_lines_to_the_view_width() {
         vec!["abc", "def", "gh"]
     );
     assert_eq!(wrapped_log_lines("", 3).collect::<Vec<_>>(), vec![""]);
+}
+
+#[test]
+fn paper_progress_displays_selected_mode_and_feasible_incumbent() {
+    let config = SolverConfig {
+        algorithm: Algorithm::Gcdh,
+        paper: sparrow::paper::Config {
+            max_outer: 8,
+            candidate_mode: CandidateMode::Exact,
+            time_limit: Some(Duration::from_secs(3)),
+            ..Default::default()
+        },
+        ..Default::default()
+    };
+    let mut dashboard = Dashboard::new(SearchBudget::from_config(&config));
+    dashboard.set_algorithm(config.algorithm, config.paper.candidate_mode);
+    dashboard.apply(DashboardUpdate::PaperProgress(Progress {
+        method: sparrow::paper::Method::Gcdh,
+        iteration: 3,
+        length: 25.0,
+        density: 0.75,
+        elapsed_seconds: 0.5,
+    }));
+    assert_eq!(dashboard.algorithm_label, "gcdh / exact");
+    assert_eq!(dashboard.phase, "guided search");
+    assert_eq!(dashboard.iteration, 3);
+    assert_eq!(dashboard.width, Some(25.0));
+    assert_eq!(dashboard.density, Some(75.0));
+    assert_eq!(dashboard.budget.max_outer, Some(8));
+    assert_eq!(dashboard.loss_remaining, Some(0.0));
+}
+
+#[test]
+fn paper_dashboard_renders_algorithm_mode_and_outer_budget() {
+    let config = SolverConfig {
+        algorithm: Algorithm::Gcdh,
+        ..Default::default()
+    };
+    let mut dashboard = Dashboard::new(SearchBudget::from_config(&config));
+    dashboard.set_algorithm(Algorithm::Gcdh, CandidateMode::Full);
+    dashboard.apply(DashboardUpdate::PaperProgress(Progress {
+        method: sparrow::paper::Method::Gcdh,
+        iteration: 1,
+        length: 10.0,
+        density: 0.5,
+        elapsed_seconds: 0.1,
+    }));
+    let backend = ratatui::backend::TestBackend::new(130, 24);
+    let mut terminal = ratatui::Terminal::new(backend).unwrap();
+    terminal.draw(|frame| dashboard.render(frame)).unwrap();
+    let text: String = terminal
+        .backend()
+        .buffer()
+        .content()
+        .iter()
+        .map(|cell| cell.symbol())
+        .collect();
+    assert!(text.contains("gcdh / full"));
+    assert!(text.contains("outer iteration"));
+    assert!(text.contains("best placement feasible"));
 }

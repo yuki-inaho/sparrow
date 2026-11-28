@@ -13,6 +13,8 @@ pub mod util;
 pub mod config;
 pub mod eval;
 pub mod consts;
+pub mod paper;
+pub mod solver;
 
 pub static EPOCH: LazyLock<Instant> = LazyLock::new(Instant::now);
 

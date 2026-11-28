@@ -11,6 +11,9 @@ pub trait SolutionListener {
     fn report_separation_result(&mut self, _result: SeparationResult) {}
 
     fn report_compression_progress(&mut self, _shrink_step: f32) {}
+
+    /// Progress of a FITS/GCDH run, in physical input units.
+    fn report_paper_progress(&mut self, _progress: &crate::paper::Progress) {}
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
