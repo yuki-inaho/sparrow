@@ -1,0 +1,8 @@
+   Compiling sparrow v0.3.0 (<workspace>/sparrow)
+   Compiling boundary-audit v0.0.0 (<workspace>/boundary-audit)
+    Finished `dev` profile [optimized + debuginfo] target(s) in 6.04s
+     Running `target/debug/boundary-audit`
+tiny_complete_overlap: {"valid":false,"maximum_overlap_area":9.99999999497959e-9,"total_outside_area":0.0,"area_tolerance":9.999999999999999e-16,"coordinate_tolerance":1e-11}
+large_origin_export_rejected: layout cannot be represented safely in the f32 external JSON format (input origin or scale loses placement precision)
+mismatched_public_export_rejected: paper input does not match external item IDs, demands, geometry or rotations
+stepped_fractional_angle: model_angle=51.4285697937011719; serialized_angle=51.4285697937011719; error=None

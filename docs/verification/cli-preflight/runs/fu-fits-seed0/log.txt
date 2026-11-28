@@ -1,0 +1,4 @@
+[INFO] [00:00:00] <main> [EPOCH]: 2026-11-28T10:39:39.920330287Z
+[INFO] [00:00:00] <main> [MAIN] algorithm: fits, input: fu
+[INFO] [00:00:00] <main> [MAIN] system time: 2026-11-28T10:39:39.920515893Z
+[INFO] [00:00:00] <main> [MAIN] finished fits: width 41.944, density 71.510%

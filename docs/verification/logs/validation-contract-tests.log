@@ -1,0 +1,26 @@
+test_boundary_contact_is_valid_and_evidence_is_bound (__main__.ValidationContract.test_boundary_contact_is_valid_and_evidence_is_bound) ... ok
+test_each_physical_constraint_is_compared (__main__.ValidationContract.test_each_physical_constraint_is_compared) ... ok
+test_embedded_problem_cannot_drop_a_piece (__main__.ValidationContract.test_embedded_problem_cannot_drop_a_piece) ... ok
+test_holes_are_part_of_both_input_and_native_identity (__main__.ValidationContract.test_holes_are_part_of_both_input_and_native_identity) ... ok
+test_large_canonical_grid_coordinate_avoids_absolute_tolerance (__main__.ValidationContract.test_large_canonical_grid_coordinate_avoids_absolute_tolerance) ... ok
+test_metadata_changes_do_not_change_physical_identity (__main__.ValidationContract.test_metadata_changes_do_not_change_physical_identity) ... ok
+test_missing_demand_is_rejected (__main__.ValidationContract.test_missing_demand_is_rejected) ... ok
+test_native_and_exported_poses_must_correspond (__main__.ValidationContract.test_native_and_exported_poses_must_correspond) ... ok
+test_native_f64_geometry_must_be_the_promoted_external_geometry (__main__.ValidationContract.test_native_f64_geometry_must_be_the_promoted_external_geometry) ... ok
+test_native_problem_cannot_change_source_constraints (__main__.ValidationContract.test_native_problem_cannot_change_source_constraints) ... ok
+test_nonquadrantal_pose_rounds_to_public_transform (__main__.ValidationContract.test_nonquadrantal_pose_rounds_to_public_transform) ... ok
+test_nonzero_origin_rotation_matches_exported_transform (__main__.ValidationContract.test_nonzero_origin_rotation_matches_exported_transform) ... ok
+test_optional_expected_input_is_reported_explicitly (__main__.ValidationContract.test_optional_expected_input_is_reported_explicitly) ... ok
+test_overlap_and_outside_are_rejected (__main__.ValidationContract.test_overlap_and_outside_are_rejected) ... ok
+test_raster_coordinates_and_resolution_must_be_on_declared_grid (__main__.ValidationContract.test_raster_coordinates_and_resolution_must_be_on_declared_grid) ... ok
+test_separation_is_checked_geometrically (__main__.ValidationContract.test_separation_is_checked_geometrically) ... ok
+test_skipping_raster_does_not_skip_native_identity (__main__.ValidationContract.test_skipping_raster_does_not_skip_native_identity) ... ok
+test_source_and_output_use_the_same_f32_import (__main__.ValidationContract.test_source_and_output_use_the_same_f32_import) ... ok
+test_stepped_angle_set_retains_f32_permission (__main__.ValidationContract.test_stepped_angle_set_retains_f32_permission) ... ok
+test_unauthorized_rotation_and_reflection_are_rejected (__main__.ValidationContract.test_unauthorized_rotation_and_reflection_are_rejected) ... ok
+test_valid_native_raster_has_independent_cell_evidence (__main__.ValidationContract.test_valid_native_raster_has_independent_cell_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.040s
+
+OK

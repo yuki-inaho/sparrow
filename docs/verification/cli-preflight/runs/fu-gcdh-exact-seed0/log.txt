@@ -1,0 +1,4 @@
+[INFO] [00:00:00] <main> [EPOCH]: 2026-11-28T10:39:40.016939539Z
+[INFO] [00:00:00] <main> [MAIN] algorithm: gcdh, input: fu
+[INFO] [00:00:00] <main> [MAIN] system time: 2026-11-28T10:39:40.017138045Z
+[INFO] [00:00:00] <main> [MAIN] finished gcdh: width 61.500, density 48.771%

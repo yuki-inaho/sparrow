@@ -1,0 +1,47 @@
+{
+  "schema": "paper-terminal-plan/1",
+  "scope": "実端末相当のPOSIX擬似端末で方式・候補モード・中断・端末復元・保存結果を確認する",
+  "instruction_refs": ["visible-user-message-U1", "visible-user-message-U2"],
+  "check_id": "terminal-interaction",
+  "script": {
+    "path": "scripts/check_tui.py",
+    "sha256": "f777dc01ce7e31711f2d32e8f2d0544f578585abe153ddb43f068d7b79ebda66"
+  },
+  "receipt_path": "docs/verification/terminal-02.json",
+  "output_directory": "docs/verification/tui-02",
+  "report_path": "docs/verification/tui-02/report.json",
+  "fixture": {
+    "name": "tui_diamonds",
+    "strip_height": 2.5,
+    "pieces": 4,
+    "item_id": 17,
+    "angles": [0, 180],
+    "vertices": [[0, 1], [1, 0], [2, 1], [1, 2]]
+  },
+  "cases": [
+    {"id": "select_sparrow", "algorithm": "sparrow", "candidate_mode": null, "action": "select_and_complete"},
+    {"id": "select_fits", "algorithm": "fits", "candidate_mode": null, "action": "select_and_complete"},
+    {"id": "select_gcdh_paper", "algorithm": "gcdh", "candidate_mode": "paper", "action": "select_and_complete"},
+    {"id": "select_gcdh_exact", "algorithm": "gcdh", "candidate_mode": "exact", "action": "select_and_complete"},
+    {"id": "select_gcdh_full", "algorithm": "gcdh", "candidate_mode": "full", "action": "select_and_complete"},
+    {"id": "cancel_selection", "algorithm": null, "candidate_mode": null, "action": "cancel_before_start"},
+    {"id": "stop_sparrow_escape", "algorithm": "sparrow", "candidate_mode": null, "action": "stop_with_escape"},
+    {"id": "stop_fits_ctrl_c", "algorithm": "fits", "candidate_mode": null, "action": "stop_with_ctrl_c"},
+    {"id": "stop_gcdh_q", "algorithm": "gcdh", "candidate_mode": "paper", "action": "stop_with_q"}
+  ],
+  "acceptance": {
+    "all_cases_present_once": true,
+    "each_case_status": "passed",
+    "each_exit_code": 0,
+    "terminal_attributes_restored": true,
+    "alternate_screen_restored": true,
+    "selected_solver_matches_saved_metrics": true,
+    "completed_or_stopped_layout_has_four_legal_nonoverlapping_diamonds": true,
+    "selection_cancellation_has_no_solver_output": true
+  },
+  "prior_failure": {
+    "receipt_path": "docs/verification/terminal-01.json",
+    "report_path": "docs/verification/tui-01/report.json",
+    "reason": "帯高2の試験用入力で既存Sparrowの初期構築が成立せず7/9件。全方式共通の帯高を2.5へ変更し、失敗原票を保持して別実行として検査する。"
+  }
+}

@@ -1,0 +1,32 @@
+Downloading cmake (28.8MiB)
+ Downloaded cmake
+Installed 3 packages in 19ms
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found Python: <uv-cache>/environments-v2/generate-paper-golden-461706ffec90478c/bin/python (found suitable version "3.12.14", minimum required is "3.12") found components: Interpreter Development.Module
+-- Performing Test NB_HAS_MTLS_GNU2
+-- Performing Test NB_HAS_MTLS_GNU2 - Success
+-- Configuring done (0.4s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/sparrow-cpp-oracle-uwhv6xkb
+[1/16] Building CXX object CMakeFiles/nanobind-static.dir<uv-cache>/environments-v2/generate-paper-golden-461706ffec90478c/lib/python3.12/site-packages/nanobind/src/nb_internals.cpp.o
+[2/16] Building CXX object CMakeFiles/nanobind-static.dir<uv-cache>/environments-v2/generate-paper-golden-461706ffec90478c/lib/python3.12/site-packages/nanobind/src/nb_func.cpp.o
+[3/16] Building CXX object CMakeFiles/nanobind-static.dir<uv-cache>/environments-v2/generate-paper-golden-461706ffec90478c/lib/python3.12/site-packages/nanobind/src/nb_enum.cpp.o
+[4/16] Building CXX object CMakeFiles/nanobind-static.dir<uv-cache>/environments-v2/generate-paper-golden-461706ffec90478c/lib/python3.12/site-packages/nanobind/src/nb_type.cpp.o
+[5/16] Building CXX object CMakeFiles/nanobind-static.dir<uv-cache>/environments-v2/generate-paper-golden-461706ffec90478c/lib/python3.12/site-packages/nanobind/src/nb_static_property.cpp.o
+[6/16] Building CXX object CMakeFiles/nanobind-static.dir<uv-cache>/environments-v2/generate-paper-golden-461706ffec90478c/lib/python3.12/site-packages/nanobind/src/nb_ndarray.cpp.o
+[7/16] Building CXX object CMakeFiles/nanobind-static.dir<uv-cache>/environments-v2/generate-paper-golden-461706ffec90478c/lib/python3.12/site-packages/nanobind/src/common.cpp.o
+[8/16] Building CXX object CMakeFiles/nanobind-static.dir<uv-cache>/environments-v2/generate-paper-golden-461706ffec90478c/lib/python3.12/site-packages/nanobind/src/nb_datetime.cpp.o
+[9/16] Building CXX object CMakeFiles/nanobind-static.dir<uv-cache>/environments-v2/generate-paper-golden-461706ffec90478c/lib/python3.12/site-packages/nanobind/src/error.cpp.o
+[10/16] Building CXX object CMakeFiles/nanobind-static.dir<uv-cache>/environments-v2/generate-paper-golden-461706ffec90478c/lib/python3.12/site-packages/nanobind/src/trampoline.cpp.o
+[11/16] Building CXX object CMakeFiles/nanobind-static.dir<uv-cache>/environments-v2/generate-paper-golden-461706ffec90478c/lib/python3.12/site-packages/nanobind/src/implicit.cpp.o
+[12/16] Linking CXX static library libnanobind-static.a
+[13/16] Building CXX object CMakeFiles/_polygon.dir/cpp/polygon.cpp.o
+[14/16] Linking CXX shared module _polygon.cpython-312-x86_64-linux-gnu.so
+[15/16] Building CXX object CMakeFiles/_raster.dir/cpp/raster.cpp.o
+[16/16] Linking CXX shared module _raster.cpython-312-x86_64-linux-gnu.so
+{"output": "../build-logs/regenerated-goldens.json", "sha256": "d57130f193c5ccdf261c1332695195d676165a728b1e268f23c3b2fc767c8d03"}

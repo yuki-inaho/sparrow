@@ -1,0 +1,12 @@
+<svg aria-label="fits packing of tui_diamonds" role="img" viewBox="-0.065 -0.065 6.63 2.63" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<path d="M0,1 L1,0 L2,1 L1,2 z" fill-rule="evenodd" id="item_17"/>
+</defs>
+<g stroke="#263442" stroke-width="0.0045499997" transform="translate(0,2.5) scale(1,-1)">
+<rect fill="#f7f8fa" height="2.5" width="6.5"/>
+<use fill="#76a8da" href="#item_17" transform="translate(0,0) rotate(0)"/>
+<use fill="#d7a66b" href="#item_17" transform="translate(1.5,0.5) rotate(0)"/>
+<use fill="#88b58c" href="#item_17" transform="translate(3,0) rotate(0)"/>
+<use fill="#bb95c8" href="#item_17" transform="translate(4.5,0.5) rotate(0)"/>
+</g>
+</svg>

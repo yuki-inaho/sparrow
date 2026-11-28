@@ -1,0 +1,33 @@
+    Checking sparrow v0.3.0 (<workspace>/sparrow)
+warning: redundant reference in `debug_assert!` argument
+  --> src/sample/best_samples.rs:67:62
+   |
+67 |                 "BestSamples: samples are not unique: {:?}", &self.samples
+   |                                                              ^^^^^^^^^^^^^ help: remove the redundant `&`: `self.samples`
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#useless_borrows_in_formatting
+   = note: `#[warn(clippy::useless_borrows_in_formatting)]` on by default
+
+warning: `sparrow` (lib) generated 1 warning (run `cargo clippy --fix --lib -p sparrow -- ` to apply 1 suggestion)
+    Checking sparrow-cli v0.3.0 (<workspace>/sparrow/cli)
+warning: redundant reference in `println!` argument
+   --> cli/src/bench.rs:150:31
+    |
+150 |     println!("widths:\n{:?}", &final_widths);
+    |                               ^^^^^^^^^^^^^ help: remove the redundant `&`: `final_widths`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#useless_borrows_in_formatting
+    = note: `#[warn(clippy::useless_borrows_in_formatting)]` on by default
+
+warning: redundant reference in `println!` argument
+   --> cli/src/bench.rs:151:31
+    |
+151 |     println!("usages:\n{:?}", &final_usages);
+    |                               ^^^^^^^^^^^^^ help: remove the redundant `&`: `final_usages`
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/rust-1.100.0/index.html#useless_borrows_in_formatting
+
+warning: `sparrow-cli` (bin "bench" test) generated 2 warnings (run `cargo clippy --fix --bin "bench" -p sparrow-cli --tests -- ` to apply 2 suggestions)
+warning: `sparrow` (lib test) generated 1 warning (1 duplicate)
+warning: `sparrow-cli` (bin "bench") generated 2 warnings (2 duplicates)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2.32s

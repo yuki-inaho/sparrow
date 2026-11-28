@@ -1,0 +1,93 @@
+{
+  "name": "tui_diamonds",
+  "min_item_separation": 0.0,
+  "items": [
+    {
+      "id": 17,
+      "orientation": {
+        "rotation": {
+          "mode": "discrete",
+          "angles": [
+            0.0,
+            180.0
+          ]
+        }
+      },
+      "shape": {
+        "type": "simple_polygon",
+        "data": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            2.0,
+            1.0
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ]
+      },
+      "min_quality": null,
+      "demand": 4
+    }
+  ],
+  "strip_height": 2.5,
+  "solution": {
+    "strip_width": 6.518624,
+    "layout": {
+      "container_id": 0,
+      "placed_items": [
+        {
+          "item_id": 17,
+          "transformation": {
+            "rotation": 0.0,
+            "translation": [
+              0.0020537376,
+              0.000015616417
+            ]
+          }
+        },
+        {
+          "item_id": 17,
+          "transformation": {
+            "rotation": -180.0,
+            "translation": [
+              3.5052972,
+              2.4968462
+            ]
+          }
+        },
+        {
+          "item_id": 17,
+          "transformation": {
+            "rotation": -180.0,
+            "translation": [
+              5.009688,
+              2.0010445
+            ]
+          }
+        },
+        {
+          "item_id": 17,
+          "transformation": {
+            "rotation": -180.0,
+            "translation": [
+              6.516467,
+              2.4986553
+            ]
+          }
+        }
+      ],
+      "density": 0.49090114
+    },
+    "density": 0.49090114,
+    "run_time_sec": 0
+  }
+}

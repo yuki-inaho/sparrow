@@ -1,0 +1,25 @@
+[INFO] [00:00:00] <main> [EPOCH]: 2026-11-28T10:39:40.172630965Z
+[INFO] [00:00:00] <main> [MAIN] algorithm: sparrow, input: mao
+[INFO] [00:00:00] <main> [MAIN] system time: 2026-11-28T10:39:40.172865674Z
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] simplified from 14 to 12 edges with 0.072% area difference
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <main> [EXPL] starting optimization with initial width: 38.172 (60.570%)
+[INFO] [00:00:00] <main> [EXPL] finished, best feasible solution: width: 38.172 (60.570%), evals/s: 0, elapsed: 0.000s
+[INFO] [00:00:00] <main> [CMPR] finished, compressed from 60.570% to 60.570% (+0.000%)
+[INFO] [00:00:00] <main> [MAIN] finished sparrow: width 38.172, density 60.570%

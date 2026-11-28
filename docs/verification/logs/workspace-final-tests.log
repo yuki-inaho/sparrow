@@ -1,0 +1,93 @@
+   Compiling sparrow v0.3.0 (<workspace>/sparrow)
+   Compiling sparrow-cli v0.3.0 (<workspace>/sparrow/cli)
+    Finished `test` profile [optimized + debuginfo] target(s) in 14.84s
+     Running unittests src/lib.rs (target/debug/build/sparrow/1ade11ee9776bea2/out/sparrow-1ade11ee9776bea2)
+
+running 6 tests
+test paper::geometry::tests::bow_tie_is_rejected_without_repair ... ok
+test paper::geometry::tests::contact_is_valid_but_positive_overlap_is_not ... ok
+test paper::geometry::tests::validation_does_not_accept_overlap_after_unit_rescaling ... ok
+test paper::geometry::tests::rotation_normalizes_bbox_and_preserves_area ... ok
+test solver::export::tests::names_cannot_escape_output_directory ... ok
+test paper::geometry::tests::holes_are_material_voids ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/paper_fits.rs (target/debug/build/sparrow/0507a93fd1ba1017/out/paper_fits-0507a93fd1ba1017)
+
+running 13 tests
+test fits_cancellation_before_initial_solution_is_explicit ... ok
+test continuous_depths_match_original_cpp_goldens ... ok
+test fits_rejects_unfittable_orientation_and_invalid_budgets ... ok
+test continuous_line_search_matches_original_cpp_goldens ... ok
+test invalid_line_search_is_rejected ... ok
+test nfp_preserves_concavity_holes_and_contact ... ok
+test fits_initial_construction_handles_holes ... ok
+test fits_cancellation_after_initial_layout_keeps_feasible_incumbent ... ok
+test fits_zero_optimization_budget_keeps_valid_initial_layout ... ok
+test nfp_matches_independent_polygon_intersection_away_from_boundary ... ok
+test mao_union_does_not_lose_the_regression_region ... ok
+test fits_returns_reproducible_feasible_incumbent ... ok
+test fits_real_input_constructions_are_valid ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 11.38s
+
+     Running tests/paper_raster.rs (target/debug/build/sparrow/b3b8a396f9fa5bcc/out/paper_raster-b3b8a396f9fa5bcc)
+
+running 10 tests
+test invalid_resolution_width_masks_and_excessive_grids_are_rejected ... ok
+test cancellation_before_construction_errors_and_afterward_returns_incumbent ... ok
+test rasterization_keeps_thin_material_and_holes ... ok
+test sub_overlay_precision_slivers_keep_all_positive_area_cells ... ok
+test all_candidate_modes_produce_valid_layouts ... ok
+test zero_optimization_time_returns_constructed_feasible_layout ... ok
+test solver_retains_feasible_incumbent_updates_weights_and_repeats ... ok
+test raster_nfp_matches_original_cpp_goldens ... ok
+test raster_weighted_line_modes_match_original_cpp_goldens ... ok
+test raster_coverage_matches_independent_per_cell_clipping ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/solver_modes.rs (target/debug/build/sparrow/c46d8b6342352e71/out/solver_modes-c46d8b6342352e71)
+
+running 8 tests
+test algorithm_names_are_explicit ... ok
+test adapter_preserves_demand_sparse_ids_and_stepped_angles ... ok
+test fractional_stepped_angles_survive_external_f32_serialization ... ok
+test unsupported_permissions_are_not_silently_discarded ... ok
+test unsafe_f32_translation_rounding_is_rejected ... ok
+test export_rejects_external_demand_mismatch ... ok
+test holes_pass_through_the_paper_application_boundary ... ok
+test both_paper_modes_export_about_the_original_origin ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/tests.rs (target/debug/build/sparrow/060860916e1e0a5e/out/tests-060860916e1e0a5e)
+
+running 4 tests
+test integration_tests::simulate_optimization::test_case_3_shirts ... ok
+test integration_tests::simulate_optimization::test_case_2_swim_reflections ... ok
+test integration_tests::simulate_optimization::test_case_4_trousers ... ok
+test integration_tests::simulate_optimization::test_case_1_swim ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 21.06s
+
+     Running unittests src/bench.rs (target/debug/build/sparrow-cli/494481e4cdda6917/out/bench-494481e4cdda6917)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/build/sparrow-cli/8ac62fab29bfef1a/out/sparrow-8ac62fab29bfef1a)
+
+running 7 tests
+test args::tests::keeps_sparrow_as_default ... ok
+test args::tests::explains_selection_requires_tui_feature ... ok
+test args::tests::parses_each_algorithm_and_shared_output_directory ... ok
+test args::tests::rejects_options_that_the_selected_algorithm_would_ignore ... ok
+test args::tests::parses_gcdh_candidate_modes_and_iteration_budgets ... ok
+test args::tests::passes_seed_and_total_time_to_paper_solver ... ok
+test args::tests::rejects_unknown_modes_zero_resolution_and_missing_phase_limit ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

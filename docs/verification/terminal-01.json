@@ -1,0 +1,43 @@
+{
+  "schema": "recorded-check/1",
+  "check_id": "terminal-interaction",
+  "argv": [
+    "uv",
+    "run",
+    "scripts/check_tui.py",
+    "--output",
+    "docs/verification/tui-01",
+    "--timeout",
+    "15"
+  ],
+  "cwd": "/workspace/scratch/53149b06bc2c/sparrow",
+  "environment_overrides": {},
+  "started_at_utc": "2026-11-28T10:32:15.122936+00:00",
+  "finished_at_utc": "2026-11-28T10:32:17.468844+00:00",
+  "executed": true,
+  "exit_code": 1,
+  "runner_exit_code": 1,
+  "status": "failed",
+  "completion_eligible": false,
+  "timed_out": false,
+  "command_error": null,
+  "stdout": {
+    "path": "/workspace/scratch/53149b06bc2c/sparrow/docs/verification/terminal-01.json.stdout.log",
+    "bytes": 315,
+    "sha256": "3b06562198005cf79700bf187af9093bb7340b7cbd2074a3772c1b26fc604748"
+  },
+  "stderr": {
+    "path": "/workspace/scratch/53149b06bc2c/sparrow/docs/verification/terminal-01.json.stderr.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "evidence": [
+    {
+      "path": "/workspace/scratch/53149b06bc2c/sparrow/docs/verification/tui-01/report.json",
+      "bytes": 10391,
+      "sha256": "bd5a0fb33824c32cdf814d5975af3ae30e1715831f959c6fdde679c34f84a53a"
+    }
+  ],
+  "validation_errors": [],
+  "recorder_sha256": "da7428f059117d7ab2d6e2099f99e94384b6bca2c34e7b020e328ba240d1e2b1"
+}

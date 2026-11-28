@@ -1,0 +1,12 @@
+<svg aria-label="sparrow packing of tui_diamonds" role="img" viewBox="-0.065251485 -0.065251485 6.655652 2.630503" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<path d="M0,1 L1,0 L2,1 L1,2 z" fill-rule="evenodd" id="item_17"/>
+</defs>
+<g stroke="#263442" stroke-width="0.004567604" transform="translate(0,2.5) scale(1,-1)">
+<rect fill="#f7f8fa" height="2.5" width="6.525149"/>
+<use fill="#76a8da" href="#item_17" transform="translate(0.0020537376,0.000015616417) rotate(0)"/>
+<use fill="#d7a66b" href="#item_17" transform="translate(1.5040076,0.49849415) rotate(0)"/>
+<use fill="#88b58c" href="#item_17" transform="translate(3.0088973,0.000037431717) rotate(0)"/>
+<use fill="#bb95c8" href="#item_17" transform="translate(6.5250835,2.484568) rotate(-180)"/>
+</g>
+</svg>

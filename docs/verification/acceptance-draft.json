@@ -1,0 +1,127 @@
+{
+  "schema": "paper-delivery-acceptance-draft/1",
+  "task_id": "sparrow-paper-packing-rust-2026-11-28",
+  "created_at_utc": "2026-11-28T10:41:20.091540+00:00",
+  "status": "draft_not_complete",
+  "policy": {
+    "path": "docs/verification/completion-policy.json",
+    "sha256": "05a9b72af09d9913cf04cbe3fa32247e3568c0667954b4ccefe2e4c2ccd32372"
+  },
+  "workdoc": "temp/workdoc_Nov28-2026_paper_packing.md",
+  "authority": {
+    "instructions": [
+      {
+        "id": "visible-user-message-U1",
+        "origin": "human_user_message",
+        "confirmation_scope": "directly_visible_child_context",
+        "summary": "対象リポジトリと提供論文実装・会話を確認し、Rustの保守可能な実装とCLI/UI方式・モード選択、既存方式との実時間を含む比較、指定スキルによる作業書とDoD達成までの実作業を求めた。"
+      },
+      {
+        "id": "visible-user-message-U2",
+        "origin": "human_user_message",
+        "confirmation_scope": "directly_visible_child_context",
+        "summary": "提供C++のRustへの書換えを許可し、妥当性確認・ゴールデンテスト・docsディレクトリと参考論文一覧を追加要求した。"
+      },
+      {
+        "id": "visible-user-message-U3",
+        "origin": "human_user_message",
+        "confirmation_scope": "directly_visible_child_context",
+        "summary": "日本語の丁寧な説明、可読性・再利用性・SOLID/KISS/DRY等の応答・実装条件を指定した。"
+      },
+      {
+        "id": "visible-user-message-U4",
+        "origin": "human_user_message",
+        "confirmation_scope": "parent_confirmed_visible_context",
+        "confirmed_by": "/root",
+        "exact_text": "また定期的にコミット&プッシュしながらよろしく。専用のブランチも作った上で、よろしく。",
+        "scope_note": "Root directly confirmed the visible human message. The child received this provenance through delegation and does not claim to have directly viewed U4."
+      }
+    ],
+    "delegation_scope": "Prepare completion policy, retained-check evidence, acceptance draft and final audit script. Do not accept all DoD, declare overall completion, commit or push.",
+    "latest_user_intent": "continue",
+    "latest_user_instruction_ref": "visible-user-message-U4",
+    "not_before": null,
+    "not_before_instruction_ref": null
+  },
+  "dod_reviews": [
+    {
+      "id": "DOD-TR-1",
+      "status": "pending_lead_acceptance",
+      "requirement_preserved": true
+    },
+    {
+      "id": "DOD-TR-2",
+      "status": "pending_lead_acceptance",
+      "requirement_preserved": true
+    },
+    {
+      "id": "DOD-TR-3",
+      "status": "pending_lead_acceptance",
+      "requirement_preserved": true
+    },
+    {
+      "id": "DOD-TR-4",
+      "status": "pending_lead_acceptance",
+      "requirement_preserved": true
+    },
+    {
+      "id": "DOD-TR-5",
+      "status": "pending_lead_acceptance",
+      "requirement_preserved": true
+    },
+    {
+      "id": "DOD-TR-6",
+      "status": "pending_lead_acceptance",
+      "requirement_preserved": true
+    }
+  ],
+  "retained_quality_evidence": {
+    "path": "docs/verification/retained-checks.json",
+    "sha256": "93de5a66fce11323a6310cee8ca6e7124f41d67bd2a4c0d7c5526256b2376c46"
+  },
+  "required_checks": [
+    {
+      "id": "benchmark-comparison",
+      "status": "pending_execution_or_lead_verified_receipt"
+    },
+    {
+      "id": "terminal-interaction",
+      "status": "executed_passed_pending_lead_acceptance",
+      "receipt": {
+        "path": "docs/verification/terminal-02.json",
+        "sha256": "73e857fb1a92209fb76aae40d2cf5725f155c9f18615286d6543a9a7ff69305e"
+      },
+      "observed_cases": 9,
+      "observed_passed_cases": 9
+    },
+    {
+      "id": "final-evidence-check",
+      "status": "pending_final_artifacts"
+    }
+  ],
+  "verified_checkpoints_parent_reported": {
+    "branch": "feat/paper-packing-modes",
+    "remote_commits": [
+      "f1ae16b4107686bf85107a78545f50911bc4dca8",
+      "3557accd969876597a1e4f243611e2a9df2ad39c",
+      "058bda85c4faef455e30d015718098ab1d0c5481"
+    ],
+    "verification_method": "Root confirmed GitHub API updates and git fetch; child did not publish."
+  },
+  "pending_work": [
+    "Retain and validate all 45 formal comparison trials and their aggregates.",
+    "Run final-evidence-check with the process recorder against the final artifacts.",
+    "Lead accepts each DoD, artifact and required execution using current hashes.",
+    "Finalize workdoc and acceptance records before constructing final completion state.",
+    "Run the completion guard with the externally pinned policy SHA; retain its result outside the hashed workdoc.",
+    "Lead publishes the remaining work on the dedicated branch according to U4."
+  ],
+  "blocking_issues": [],
+  "state_preparation_note": "Create a new final acceptance record after all required checks pass. Keep this draft as history; do not convert planned checks into receipts. Final state must cite current accepted artifact hashes and genuine recorded-check receipts.",
+  "audit_preparation": {
+    "path": "docs/verification/audit-preparation-01.json",
+    "sha256": "d911efdd7ba60c99482e3a60026e3fb82fe0d75c629fd37cf22fa55f24901909",
+    "actual_exit_code": 1,
+    "scope": "Before formal measurement: expected missing trials, environment and results. Completed fixed policy, terminal, golden and retained-check sections passed. Not a final acceptance."
+  }
+}

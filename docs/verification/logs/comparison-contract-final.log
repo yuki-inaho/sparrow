@@ -1,0 +1,17 @@
+test_effective_top_level_settings_must_match (__main__.ComparisonContract.test_effective_top_level_settings_must_match) ... ok
+test_gcdh_companion_settings_must_match_the_protocol (__main__.ComparisonContract.test_gcdh_companion_settings_must_match_the_protocol) ... ok
+test_gcdh_nested_mode_and_resolution_must_match (__main__.ComparisonContract.test_gcdh_nested_mode_and_resolution_must_match) ... ok
+test_geos_exception_retains_failure_and_continues_the_trial_set (__main__.ComparisonContract.test_geos_exception_retains_failure_and_continues_the_trial_set) ... ok
+test_measured_times_must_be_finite_and_nonnegative (__main__.ComparisonContract.test_measured_times_must_be_finite_and_nonnegative) ... ok
+test_missing_gcdh_companion_is_a_retained_failure (__main__.ComparisonContract.test_missing_gcdh_companion_is_a_retained_failure) ... ok
+test_missing_raster_validation_cannot_be_successful (__main__.ComparisonContract.test_missing_raster_validation_cannot_be_successful) ... ok
+test_paper_time_seed_and_every_iteration_cap_must_match (__main__.ComparisonContract.test_paper_time_seed_and_every_iteration_cap_must_match) ... ok
+test_protocol_count_and_unique_ids_are_enforced (__main__.ComparisonContract.test_protocol_count_and_unique_ids_are_enforced) ... ok
+test_sparrow_phase_budget_and_workers_must_match (__main__.ComparisonContract.test_sparrow_phase_budget_and_workers_must_match) ... ok
+test_successful_trials_retain_artifact_hashes_and_exact_trial_set (__main__.ComparisonContract.test_successful_trials_retain_artifact_hashes_and_exact_trial_set) ... ok
+test_validated_raster_resolution_must_match_the_protocol (__main__.ComparisonContract.test_validated_raster_resolution_must_match_the_protocol) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.127s
+
+OK

@@ -1,0 +1,32 @@
+Installed 2 packages in 40ms
+{"trial_id": "unit_squares-gcdh-paper-seed0", "status": "ok", "length": 2.0, "density": 1.0, "wall_seconds": 0.0004112410006200662}
+{"trial_id": "unit_squares-gcdh-paper-seed0", "status": "failed", "length": null, "density": null, "wall_seconds": 0.0002543779992265627}
+{"trial_id": "unit_squares-gcdh-paper-seed0", "status": "failed", "length": null, "density": null, "wall_seconds": 0.0002911320007115137}
+{"trial_id": "unit_squares-gcdh-paper-seed0", "status": "failed", "length": null, "density": null, "wall_seconds": 0.0002443529992888216}
+{"trial_id": "unit_squares-gcdh-paper-seed0", "status": "failed", "length": null, "density": null, "wall_seconds": 0.00024902999939513393}
+{"trial_id": "unit_squares-gcdh-paper-seed0", "status": "failed", "length": null, "density": null, "wall_seconds": 0.0002525650015741121}
+{"trial_id": "unit_squares-gcdh-paper-seed0", "status": "failed", "length": null, "density": null, "wall_seconds": 0.00017958699936571065}
+{"trial_id": "unit_squares-gcdh-paper-seed0", "status": "failed", "length": null, "density": null, "wall_seconds": 0.00031838300128583796}
+{"trial_id": "unit_squares-gcdh-paper-seed0", "status": "timeout", "length": null, "density": null, "wall_seconds": 7.050000931485556e-06}
+{"trial_id": "unit_squares-gcdh-paper-seed0", "status": "ok", "length": 2.0, "density": 1.0, "wall_seconds": 0.00025858399931166787}
+{"trial_id": "unit_squares-gcdh-paper-seed1", "status": "invalid", "length": 2.0, "density": 1.0, "wall_seconds": 0.00024086699886538554}
+{"trial_id": "unit_squares-gcdh-paper-seed2", "status": "failed", "length": null, "density": null, "wall_seconds": 0.005205483001191169}
+{
+  "report": "<workspace>/measurement-audit/current_runner_report.json",
+  "all_checks_passed": true,
+  "checks": [
+    "frozen_population",
+    "wrong_denominator",
+    "duplicate_identity",
+    "valid_receipt",
+    "wrong_metrics",
+    "wrong_native_resolution",
+    "wrong_native_mode",
+    "wrong_embedded_problem",
+    "wrong_native_problem",
+    "missing_native",
+    "geometry_exception",
+    "timeout",
+    "aggregation_keeps_denominator"
+  ]
+}

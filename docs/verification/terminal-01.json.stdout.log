@@ -1,0 +1,10 @@
+select_sparrow: failed
+select_fits: passed
+select_gcdh_paper: passed
+select_gcdh_exact: passed
+select_gcdh_full: passed
+cancel_selection: passed
+stop_sparrow_escape: failed
+stop_fits_ctrl_c: passed
+stop_gcdh_q: passed
+7/9 passed; report: /workspace/scratch/53149b06bc2c/sparrow/docs/verification/tui-01/report.json

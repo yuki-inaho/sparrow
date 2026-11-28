@@ -1,0 +1,278 @@
+{
+  "instance": {
+    "name": "tui_diamonds",
+    "pieces": [
+      {
+        "angles": [
+          0.0,
+          180.0
+        ],
+        "holes": [],
+        "id": "17",
+        "vertices": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            2.0,
+            1.0
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ]
+      },
+      {
+        "angles": [
+          0.0,
+          180.0
+        ],
+        "holes": [],
+        "id": "17",
+        "vertices": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            2.0,
+            1.0
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ]
+      },
+      {
+        "angles": [
+          0.0,
+          180.0
+        ],
+        "holes": [],
+        "id": "17",
+        "vertices": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            2.0,
+            1.0
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ]
+      },
+      {
+        "angles": [
+          0.0,
+          180.0
+        ],
+        "holes": [],
+        "id": "17",
+        "vertices": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            2.0,
+            1.0
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ]
+      }
+    ],
+    "width": 2.5
+  },
+  "schema_version": 1,
+  "solution": {
+    "density": 0.4,
+    "diagnostics": {
+      "area_lower_bound_px": 10,
+      "backend": "rust",
+      "candidate_mode": "exact",
+      "construction_seconds": 0.000070626,
+      "counters": {
+        "accepted_moves": 0,
+        "alpha_updates": 0,
+        "capped_cdh_calls": 0,
+        "capped_neighbor_searches": 0,
+        "cdh_calls": 0,
+        "evaluated_candidates": 0,
+        "integer_candidates": 60,
+        "line_searches": 8,
+        "piece_visits": 0,
+        "zero_gap_searches": 8
+      },
+      "fast_corners": 16,
+      "length_px": 16,
+      "maximum_alpha": 1.0,
+      "nfp_builds": 1,
+      "nfp_cache_hits": 11,
+      "nfp_scanline_intervals": 14,
+      "optimization_seconds": 5e-8,
+      "raster_area_inflation": 0.5,
+      "raster_density": 0.6,
+      "raster_positions": [
+        {
+          "orientation": 0,
+          "shape": 0,
+          "x": 0,
+          "y": 0
+        },
+        {
+          "orientation": 0,
+          "shape": 0,
+          "x": 4,
+          "y": 0
+        },
+        {
+          "orientation": 0,
+          "shape": 0,
+          "x": 8,
+          "y": 0
+        },
+        {
+          "orientation": 0,
+          "shape": 0,
+          "x": 12,
+          "y": 0
+        }
+      ],
+      "raster_shapes": [
+        {
+          "area": 12,
+          "height": 4,
+          "rows": [
+            [
+              [
+                1,
+                2
+              ]
+            ],
+            [
+              [
+                0,
+                3
+              ]
+            ],
+            [
+              [
+                0,
+                3
+              ]
+            ],
+            [
+              [
+                1,
+                2
+              ]
+            ]
+          ],
+          "width": 4
+        }
+      ],
+      "rasterization": "open-cell robust boundary predicates and parity scanlines; no Boolean overlay quantization",
+      "resolution": 2,
+      "rng": "rand Xoshiro256PlusPlus; C++ shuffle trajectories are not reproduced",
+      "stop_reason": "construction_only",
+      "trace_px": [
+        {
+          "best_length": 16,
+          "elapsed_seconds": 0.000263012,
+          "iteration": 0,
+          "overlap": 0,
+          "trial_length": 16
+        }
+      ],
+      "unique_masks": 1,
+      "width_px": 5
+    },
+    "elapsed_seconds": 0.000333917,
+    "initial_length": 8.0,
+    "initial_positions": [
+      {
+        "angle": 0.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "angle": 0.0,
+        "x": 2.0,
+        "y": 0.0
+      },
+      {
+        "angle": 0.0,
+        "x": 4.0,
+        "y": 0.0
+      },
+      {
+        "angle": 0.0,
+        "x": 6.0,
+        "y": 0.0
+      }
+    ],
+    "length": 8.0,
+    "lower_bound": 5.0,
+    "method": "gcdh",
+    "positions": [
+      {
+        "angle": 0.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "angle": 0.0,
+        "x": 2.0,
+        "y": 0.0
+      },
+      {
+        "angle": 0.0,
+        "x": 4.0,
+        "y": 0.0
+      },
+      {
+        "angle": 0.0,
+        "x": 6.0,
+        "y": 0.0
+      }
+    ],
+    "preparation_seconds": 0.000191916,
+    "search_seconds": 0.000074852,
+    "trace": [
+      {
+        "best_length": 8.0,
+        "elapsed_seconds": 0.000263012,
+        "feasible": true,
+        "iteration": 0,
+        "overlap": 0.0,
+        "trial_length": 8.0
+      }
+    ]
+  }
+}

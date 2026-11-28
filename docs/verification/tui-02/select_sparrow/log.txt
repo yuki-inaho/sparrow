@@ -1,0 +1,24 @@
+[DEBUG] [00:00:00] [IMPORT] starting item 17
+[INFO] [00:00:00] [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] [PS] no simplification possible within area change constraints
+[DEBUG] [00:00:00] [CONSTR] placing items in order: [0, 0, 0, 0]
+[DEBUG] [00:00:00] [S] 1102 samples evaluated, final: Some((DTransformation { reflected: false, rotation: 0.0, translation: (1.0020537, 1.0000156) }, Clear { loss: 33.041107 }))
+[DEBUG] [00:00:00] [CONSTR] placing item 1/4 with idx 0 at [reflected: false, r: 0.000°, t: (1.002, 1.000)]
+[DEBUG] [00:00:00] [S] 1000 samples evaluated, final: None
+[DEBUG] [00:00:00] [CONSTR] failed to place item with idx 0, expanding strip width
+[DEBUG] [00:00:00] [S] 1086 samples evaluated, final: Some((DTransformation { reflected: false, rotation: 0.0, translation: (2.5040076, 1.4984941) }, Clear { loss: 64.07714 }))
+[DEBUG] [00:00:00] [CONSTR] placing item 2/4 with idx 0 at [reflected: false, r: 0.000°, t: (2.504, 1.498)]
+[DEBUG] [00:00:00] [S] 1000 samples evaluated, final: None
+[DEBUG] [00:00:00] [CONSTR] failed to place item with idx 0, expanding strip width
+[DEBUG] [00:00:00] [S] 1000 samples evaluated, final: None
+[DEBUG] [00:00:00] [CONSTR] failed to place item with idx 0, expanding strip width
+[DEBUG] [00:00:00] [S] 1118 samples evaluated, final: Some((DTransformation { reflected: false, rotation: 0.0, translation: (4.0088973, 1.0000374) }, Clear { loss: 93.178024 }))
+[DEBUG] [00:00:00] [CONSTR] placing item 3/4 with idx 0 at [reflected: false, r: 0.000°, t: (4.009, 1.000)]
+[DEBUG] [00:00:00] [S] 1000 samples evaluated, final: None
+[DEBUG] [00:00:00] [CONSTR] failed to place item with idx 0, expanding strip width
+[DEBUG] [00:00:00] [S] 1056 samples evaluated, final: Some((DTransformation { reflected: false, rotation: 3.1415927, translation: (5.5250835, 1.484568) }, Clear { loss: 124.47081 }))
+[DEBUG] [00:00:00] [CONSTR] placing item 4/4 with idx 0 at [reflected: false, r: 180.000°, t: (5.525, 1.485)]
+[DEBUG] [00:00:00] [CONSTR] placed all items in width: 6.525 (in 53.96548ms)
+[INFO] [00:00:00] [EXPL] starting optimization with initial width: 6.525 (49.041%)
+[INFO] [00:00:00] [EXPL] finished, best feasible solution: width: 6.525 (49.041%), evals/s: 0, elapsed: 0.000s
+[INFO] [00:00:00] [CMPR] finished, compressed from 49.041% to 49.041% (+0.000%)

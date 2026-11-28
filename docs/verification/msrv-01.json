@@ -1,0 +1,37 @@
+{
+  "schema": "recorded-check/1",
+  "check_id": "minimum-rust",
+  "argv": [
+    "cargo",
+    "+1.90.0",
+    "check",
+    "--workspace",
+    "--features",
+    "tui",
+    "--locked"
+  ],
+  "cwd": "/workspace/scratch/53149b06bc2c/sparrow",
+  "environment_overrides": {},
+  "started_at_utc": "2026-11-28T10:35:16.715411+00:00",
+  "finished_at_utc": "2026-11-28T10:35:30.303351+00:00",
+  "executed": true,
+  "exit_code": 0,
+  "runner_exit_code": 0,
+  "status": "passed",
+  "completion_eligible": true,
+  "timed_out": false,
+  "command_error": null,
+  "stdout": {
+    "path": "/workspace/scratch/53149b06bc2c/sparrow/docs/verification/msrv-01.json.stdout.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "/workspace/scratch/53149b06bc2c/sparrow/docs/verification/msrv-01.json.stderr.log",
+    "bytes": 4491,
+    "sha256": "0f968f7cfac23a06f47bd1391bf158d2f1a57047df142a9fd9b37423f3cedd65"
+  },
+  "evidence": [],
+  "validation_errors": [],
+  "recorder_sha256": "da7428f059117d7ab2d6e2099f99e94384b6bca2c34e7b020e328ba240d1e2b1"
+}

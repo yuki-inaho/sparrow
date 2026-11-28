@@ -1,0 +1,27 @@
+[INFO] [00:00:00] <main> [EPOCH]: 2026-11-28T10:39:40.601459258Z
+[INFO] [00:00:00] <main> [MAIN] algorithm: sparrow, input: swim
+[INFO] [00:00:00] <main> [MAIN] system time: 2026-11-28T10:39:40.601769289Z
+[INFO] [00:00:00] <->    [PS] simplified from 16 to 15 edges with 0.054% area difference
+[INFO] [00:00:00] <->    [PS] simplified from 16 to 15 edges with 0.094% area difference
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] simplified from 25 to 21 edges with 0.087% area difference
+[INFO] [00:00:00] <->    [PS] simplified from 23 to 19 edges with 0.057% area difference
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] simplified from 32 to 26 edges with 0.082% area difference
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] simplified from 36 to 31 edges with 0.098% area difference
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] simplified from 27 to 24 edges with 0.082% area difference
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] simplified from 19 to 18 edges with 0.093% area difference
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] simplified from 15 to 12 edges with 0.091% area difference
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <->    [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] <main> [EXPL] starting optimization with initial width: 48.057 (64.013%)
+[INFO] [00:00:00] <main> [EXPL] finished, best feasible solution: width: 48.057 (64.013%), evals/s: 0, elapsed: 0.000s
+[INFO] [00:00:00] <main> [CMPR] finished, compressed from 64.013% to 64.013% (+0.000%)
+[INFO] [00:00:00] <main> [MAIN] finished sparrow: width 48.057, density 64.013%

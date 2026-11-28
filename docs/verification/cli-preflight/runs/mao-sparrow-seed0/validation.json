@@ -1,0 +1,22 @@
+{
+  "valid": true,
+  "errors": [],
+  "items": 20,
+  "length": 38.17228698730469,
+  "width": 40.0,
+  "vector_area": 924.8423313937251,
+  "density": 0.6057027259732358,
+  "maximum_overlap_area": 0.0,
+  "maximum_outside_area": 0.0,
+  "relative_tolerance": 2e-06,
+  "absolute_area_tolerance": 0.0,
+  "coordinate_tolerance": 7.999999999999999e-05,
+  "raster": null,
+  "input_matches_expected": true,
+  "physical_input_sha256": "42944090cc8610e34bc6d7d0de49c10509a04a26df30b9fea5bb6fe599b1b21f",
+  "paper_matches_external": false,
+  "expected_input_sha256": "0aab84d656fc7ecee3f8ad9dad198b8151b83a26ddfc3bfb4383f66bc2bb1c9f",
+  "output_sha256": "81d135df88c8d7a7ac1069dae85b79b9840b8a9d6f1f7e0d0e5693f45296b7f2",
+  "paper_sha256": null,
+  "validator": "Shapely 2.1.2 / GEOS 3.13.1"
+}

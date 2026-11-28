@@ -1,0 +1,83 @@
+[DEBUG] [00:00:00] [IMPORT] starting item 17
+[INFO] [00:00:00] [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] [PS] no simplification possible within area change constraints
+[DEBUG] [00:00:00] [CONSTR] placing items in order: [0, 0, 0, 0]
+[DEBUG] [00:00:00] [S] 1102 samples evaluated, final: Some((DTransformation { reflected: false, rotation: 0.0, translation: (1.0020537, 1.0000156) }, Clear { loss: 33.041107 }))
+[DEBUG] [00:00:00] [CONSTR] placing item 1/4 with idx 0 at [reflected: false, r: 0.000°, t: (1.002, 1.000)]
+[DEBUG] [00:00:00] [S] 1000 samples evaluated, final: None
+[DEBUG] [00:00:00] [CONSTR] failed to place item with idx 0, expanding strip width
+[DEBUG] [00:00:00] [S] 1086 samples evaluated, final: Some((DTransformation { reflected: false, rotation: 0.0, translation: (2.5040076, 1.4984941) }, Clear { loss: 64.07714 }))
+[DEBUG] [00:00:00] [CONSTR] placing item 2/4 with idx 0 at [reflected: false, r: 0.000°, t: (2.504, 1.498)]
+[DEBUG] [00:00:00] [S] 1000 samples evaluated, final: None
+[DEBUG] [00:00:00] [CONSTR] failed to place item with idx 0, expanding strip width
+[DEBUG] [00:00:00] [S] 1000 samples evaluated, final: None
+[DEBUG] [00:00:00] [CONSTR] failed to place item with idx 0, expanding strip width
+[DEBUG] [00:00:00] [S] 1118 samples evaluated, final: Some((DTransformation { reflected: false, rotation: 0.0, translation: (4.0088973, 1.0000374) }, Clear { loss: 93.178024 }))
+[DEBUG] [00:00:00] [CONSTR] placing item 3/4 with idx 0 at [reflected: false, r: 0.000°, t: (4.009, 1.000)]
+[DEBUG] [00:00:00] [S] 1000 samples evaluated, final: None
+[DEBUG] [00:00:00] [CONSTR] failed to place item with idx 0, expanding strip width
+[DEBUG] [00:00:00] [S] 1056 samples evaluated, final: Some((DTransformation { reflected: false, rotation: 3.1415927, translation: (5.5250835, 1.484568) }, Clear { loss: 124.47081 }))
+[DEBUG] [00:00:00] [CONSTR] placing item 4/4 with idx 0 at [reflected: false, r: 180.000°, t: (5.525, 1.485)]
+[DEBUG] [00:00:00] [CONSTR] placed all items in width: 6.525 (in 57.046334ms)
+[INFO] [00:00:00] [EXPL] starting optimization with initial width: 6.525 (49.041%)
+[INFO] [00:00:00] [SEP] separating at width: 6.525 and loss: 0 
+[DEBUG] [00:00:00] [SEP] [s:0,i:0]     init_l: 0
+[DEBUG] [00:00:00] [MOD] optimizers w_o's: [0.0]
+[DEBUG] [00:00:00] [SEP] [s:0,i:0] ( ) l: 0 -> 0, wl: 0 -> 0, (min l: 0)
+[INFO] [00:00:00] [SEP] [s:0,i:0] (S)  min_l: 0
+[INFO] [00:00:00] [SEP] finished, evals/s: 0 K, evals/move: NaN, moves/s: 0, iter/s: 0, #workers: 1, total 3.4s
+[INFO] [00:00:00] [EXPL] shrinking strip by 0.1%: 6.525 -> 6.519
+[DEBUG] [00:00:00] [SEP] changed strip width to 6.519
+[INFO] [00:00:00] [SEP] separating at width: 6.519 and loss: 0.19 
+[DEBUG] [00:00:00] [SEP] [s:0,i:0]     init_l: 0.19
+[DEBUG] [00:00:00] [S] Starting from: (DTransformation { reflected: false, rotation: 0.0, translation: (2.5040076, 1.4984941) }, Collision { loss: 0.1995574 })
+[DEBUG] [00:00:00] [S] 176 samples evaluated, final: Some((DTransformation { reflected: false, rotation: 0.0, translation: (2.5008955, 1.5020297) }, Collision { loss: 0.18887699 }))
+[DEBUG] [00:00:00] Moved SPPlacement { item_idx: 0, d_transf: DTransformation { reflected: false, rotation: 0.0, translation: (2.5040076, 1.4984941) } } (l: 0.19, wl: 0.19) to SPPlacement { item_idx: 0, d_transf: DTransformation { reflected: false, rotation: 0.0, translation: (2.5008955, 1.5020297) } } (l+1: 0.18, wl+1: 0.18)
+[DEBUG] [00:00:00] [MOD] optimizers w_o's: [0.18887699]
+[DEBUG] [00:00:00] [SEP] [s:0,i:0] ( ) l: 0.19 -> 0.18, wl: 0.19 -> 0.18, (min l: 0.19)
+[INFO] [00:00:00] [SEP] [s:0,i:0] (*) min_l: 0.18
+[DEBUG] [00:00:00] [S] Starting from: (DTransformation { reflected: false, rotation: 0.0, translation: (2.5008955, 1.5020297) }, Collision { loss: 0.37775397 })
+[DEBUG] [00:00:00] [S] 180 samples evaluated, final: Some((DTransformation { reflected: false, rotation: 3.1415927, translation: (2.4941118, 1.495533) }, Collision { loss: 0.20331062 }))
+[DEBUG] [00:00:00] Moved SPPlacement { item_idx: 0, d_transf: DTransformation { reflected: false, rotation: 0.0, translation: (2.5008955, 1.5020297) } } (l: 0.18, wl: 0.37) to SPPlacement { item_idx: 0, d_transf: DTransformation { reflected: false, rotation: 3.1415927, translation: (2.4941118, 1.495533) } } (l+1: 0.20, wl+1: 0.20)
+[DEBUG] [00:00:00] [MOD] optimizers w_o's: [0.20331062]
+[DEBUG] [00:00:00] [SEP] [s:0,i:1] ( ) l: 0.18 -> 0.20, wl: 0.37 -> 0.20, (min l: 0.18)
+[DEBUG] [00:00:00] [S] Starting from: (DTransformation { reflected: false, rotation: 3.1415927, translation: (2.4941118, 1.495533) }, Collision { loss: 0.40662125 })
+[DEBUG] [00:00:00] [S] 198 samples evaluated, final: Some((DTransformation { reflected: false, rotation: 3.1415927, translation: (2.5067773, 1.4980962) }, Collision { loss: 0.19824381 }))
+[DEBUG] [00:00:00] Moved SPPlacement { item_idx: 0, d_transf: DTransformation { reflected: false, rotation: 3.1415927, translation: (2.4941118, 1.495533) } } (l: 0.20, wl: 0.40) to SPPlacement { item_idx: 0, d_transf: DTransformation { reflected: false, rotation: 3.1415927, translation: (2.5067773, 1.4980962) } } (l+1: 0.19, wl+1: 0.19)
+[DEBUG] [00:00:00] [MOD] optimizers w_o's: [0.19824381]
+[DEBUG] [00:00:00] [SEP] [s:0,i:2] ( ) l: 0.20 -> 0.19, wl: 0.40 -> 0.19, (min l: 0.18)
+[DEBUG] [00:00:00] [S] Starting from: (DTransformation { reflected: false, rotation: 3.1415927, translation: (2.5067773, 1.4980962) }, Collision { loss: 0.39648762 })
+[DEBUG] [00:00:00] [S] 180 samples evaluated, final: Some((DTransformation { reflected: false, rotation: 3.1415927, translation: (2.5003939, 1.4980962) }, Collision { loss: 0.3741745 }))
+[DEBUG] [00:00:00] Moved SPPlacement { item_idx: 0, d_transf: DTransformation { reflected: false, rotation: 3.1415927, translation: (2.5067773, 1.4980962) } } (l: 0.19, wl: 0.39) to SPPlacement { item_idx: 0, d_transf: DTransformation { reflected: false, rotation: 3.1415927, translation: (2.5003939, 1.4980962) } } (l+1: 0.19, wl+1: 0.37)
+[DEBUG] [00:00:00] [MOD] optimizers w_o's: [0.3741745]
+[DEBUG] [00:00:00] [SEP] [s:0,i:3] ( ) l: 0.19 -> 0.19, wl: 0.39 -> 0.37, (min l: 0.18)
+[DEBUG] [00:00:00] [S] Starting from: (DTransformation { reflected: false, rotation: 3.1415927, translation: (2.5003939, 1.4980962) }, Collision { loss: 0.748349 })
+[DEBUG] [00:00:00] [S] 208 samples evaluated, final: Some((DTransformation { reflected: false, rotation: 3.1415927, translation: (2.5052972, 1.4968462) }, Collision { loss: 0.3757377 }))
+[DEBUG] [00:00:00] Moved SPPlacement { item_idx: 0, d_transf: DTransformation { reflected: false, rotation: 3.1415927, translation: (2.5003939, 1.4980962) } } (l: 0.19, wl: 0.74) to SPPlacement { item_idx: 0, d_transf: DTransformation { reflected: false, rotation: 3.1415927, translation: (2.5052972, 1.4968462) } } (l+1: 0.19, wl+1: 0.37)
+[DEBUG] [00:00:00] [MOD] optimizers w_o's: [0.3757377]
+[DEBUG] [00:00:00] [SEP] [s:0,i:4] ( ) l: 0.19 -> 0.19, wl: 0.74 -> 0.37, (min l: 0.18)
+[DEBUG] [00:00:00] [S] Starting from: (DTransformation { reflected: false, rotation: 0.0, translation: (4.0023723, 1.0000374) }, Collision { loss: 0.7514754 })
+[DEBUG] [00:00:00] [S] 196 samples evaluated, final: Some((DTransformation { reflected: false, rotation: 3.1415927, translation: (4.019688, 1.0010444) }, Collision { loss: 0.20666315 }))
+[DEBUG] [00:00:00] Moved SPPlacement { item_idx: 0, d_transf: DTransformation { reflected: false, rotation: 0.0, translation: (4.0023723, 1.0000374) } } (l: 0.19, wl: 0.75) to SPPlacement { item_idx: 0, d_transf: DTransformation { reflected: false, rotation: 3.1415927, translation: (4.019688, 1.0010444) } } (l+1: 0.20, wl+1: 0.20)
+[DEBUG] [00:00:00] [MOD] optimizers w_o's: [0.20666313]
+[DEBUG] [00:00:00] [SEP] [s:0,i:5] ( ) l: 0.19 -> 0.20, wl: 0.75 -> 0.20, (min l: 0.18)
+[DEBUG] [00:00:00] [S] Starting from: (DTransformation { reflected: false, rotation: 3.1415927, translation: (4.019688, 1.0010444) }, Collision { loss: 0.4133263 })
+[DEBUG] [00:00:00] [S] 154 samples evaluated, final: Some((DTransformation { reflected: false, rotation: 3.1415927, translation: (4.009688, 1.0010444) }, Collision { loss: 0.3966898 }))
+[DEBUG] [00:00:00] Moved SPPlacement { item_idx: 0, d_transf: DTransformation { reflected: false, rotation: 3.1415927, translation: (4.019688, 1.0010444) } } (l: 0.20, wl: 0.41) to SPPlacement { item_idx: 0, d_transf: DTransformation { reflected: false, rotation: 3.1415927, translation: (4.009688, 1.0010444) } } (l+1: 0.19, wl+1: 0.39)
+[DEBUG] [00:00:00] [S] Starting from: (DTransformation { reflected: false, rotation: -3.1415925, translation: (5.5185585, 1.484568) }, Collision { loss: 0.39668983 })
+[DEBUG] [00:00:00] [S] 158 samples evaluated, final: Some((DTransformation { reflected: false, rotation: -3.1415925, translation: (5.5209365, 1.4926198) }, Collision { loss: 0.20050576 }))
+[DEBUG] [00:00:00] Moved SPPlacement { item_idx: 0, d_transf: DTransformation { reflected: false, rotation: -3.1415925, translation: (5.5185585, 1.484568) } } (l: 0.19, wl: 0.39) to SPPlacement { item_idx: 0, d_transf: DTransformation { reflected: false, rotation: -3.1415925, translation: (5.5209365, 1.4926198) } } (l+1: 0.20, wl+1: 0.20)
+[DEBUG] [00:00:00] [MOD] optimizers w_o's: [0.20050576]
+[DEBUG] [00:00:00] [SEP] [s:0,i:6] ( ) l: 0.20 -> 0.20, wl: 0.41 -> 0.20, (min l: 0.18)
+[DEBUG] [00:00:00] [S] Starting from: (DTransformation { reflected: false, rotation: -3.1415925, translation: (5.5209365, 1.4926198) }, Collision { loss: 0.40101153 })
+[DEBUG] [00:00:00] [S] 172 samples evaluated, final: Some((DTransformation { reflected: false, rotation: -3.1415925, translation: (5.516467, 1.4986553) }, Clear { loss: 0.0 }))
+[DEBUG] [00:00:00] Moved SPPlacement { item_idx: 0, d_transf: DTransformation { reflected: false, rotation: -3.1415925, translation: (5.5209365, 1.4926198) } } (l: 0.20, wl: 0.40) to SPPlacement { item_idx: 0, d_transf: DTransformation { reflected: false, rotation: -3.1415925, translation: (5.516467, 1.4986553) } } (l+1: 0, wl+1: 0)
+[DEBUG] [00:00:00] [MOD] optimizers w_o's: [0.0]
+[DEBUG] [00:00:00] [SEP] [s:0,i:7] ( ) l: 0.20 -> 0, wl: 0.40 -> 0, (min l: 0.18)
+[INFO] [00:00:00] [SEP] [s:0,i:7] (S)  min_l: 0
+[INFO] [00:00:00] [SEP] finished, evals/s: 119 K, evals/move: 180, moves/s: 661, iter/s: 514, #workers: 1, total 0.0s
+[INFO] [00:00:00] [EXPL] feasible solution found! (width: 6.519, dens: 49.090%)
+[INFO] [00:00:00] [EXPL] shrinking strip by 0.1%: 6.519 -> 6.512
+[DEBUG] [00:00:00] [SEP] changed strip width to 6.512
+[INFO] [00:00:00] [EXPL] finished, best feasible solution: width: 6.519 (49.090%), evals/s: 42.9 K, elapsed: 0.038s
+[INFO] [00:00:00] [CMPR] finished, compressed from 49.090% to 49.090% (+0.000%)

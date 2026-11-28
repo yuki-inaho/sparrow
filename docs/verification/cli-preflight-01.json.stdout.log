@@ -1,0 +1,15 @@
+{"trial_id": "fu-sparrow-seed0", "status": "ok", "length": 40.26584243774414, "density": 0.7448993733073341, "wall_seconds": 0.012380140000459505}
+{"trial_id": "fu-fits-seed0", "status": "ok", "length": 41.9438362121582, "density": 0.7150991303192518, "wall_seconds": 0.006251744000110193}
+{"trial_id": "fu-gcdh-paper-seed0", "status": "ok", "length": 61.5, "density": 0.4877073300417475, "wall_seconds": 0.02356107599916868}
+{"trial_id": "fu-gcdh-exact-seed0", "status": "ok", "length": 61.5, "density": 0.4877073300417475, "wall_seconds": 0.019514027000695933}
+{"trial_id": "fu-gcdh-full-seed0", "status": "ok", "length": 61.5, "density": 0.4877073300417475, "wall_seconds": 0.019369171001017094}
+{"trial_id": "mao-sparrow-seed0", "status": "ok", "length": 38.17228698730469, "density": 0.6057027259732358, "wall_seconds": 0.018367065000347793}
+{"trial_id": "mao-fits-seed0", "status": "ok", "length": 32.241580963134766, "density": 0.7171192476969382, "wall_seconds": 0.21024089099955745}
+{"trial_id": "mao-gcdh-paper-seed0", "status": "ok", "length": 47.0, "density": 0.49193741031581123, "wall_seconds": 0.016734471999370726}
+{"trial_id": "mao-gcdh-exact-seed0", "status": "ok", "length": 47.0, "density": 0.49193741031581123, "wall_seconds": 0.01867348599989782}
+{"trial_id": "mao-gcdh-full-seed0", "status": "ok", "length": 47.0, "density": 0.49193741031581123, "wall_seconds": 0.021144230999198044}
+{"trial_id": "swim-sparrow-seed0", "status": "ok", "length": 48.057064056396484, "density": 0.6401295283777995, "wall_seconds": 0.037453024999194895}
+{"trial_id": "swim-fits-seed0", "status": "ok", "length": 61.93505859375, "density": 0.49669357627356975, "wall_seconds": 3.5881273050017626}
+{"trial_id": "swim-gcdh-paper-seed0", "status": "ok", "length": 75.5, "density": 0.4074535860879838, "wall_seconds": 0.038468586000817595}
+{"trial_id": "swim-gcdh-exact-seed0", "status": "ok", "length": 75.5, "density": 0.4074535860879838, "wall_seconds": 0.03025313800026197}
+{"trial_id": "swim-gcdh-full-seed0", "status": "ok", "length": 75.5, "density": 0.4074535860879838, "wall_seconds": 0.03310721100024239}

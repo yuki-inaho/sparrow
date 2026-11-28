@@ -1,0 +1,31 @@
+{
+  "algorithm": "gcdh",
+  "seed": 0,
+  "workers": 1,
+  "candidate_mode": "paper",
+  "resolution": 2,
+  "preparation_seconds": 0.000209863,
+  "search_seconds": 0.000074691,
+  "construction_seconds": 0.000070645,
+  "optimization_seconds": 4.045999999999995e-6,
+  "elapsed_seconds": 0.001125674,
+  "length": 8.0,
+  "density": 0.4,
+  "configuration": {
+    "candidate_mode": "paper",
+    "fast_local_search": true,
+    "max_axis_passes": 2,
+    "max_gls": 2,
+    "max_outer": 0,
+    "max_stagnation": 200,
+    "max_sweeps": 2,
+    "r_dec": 0.02,
+    "r_inc": 0.005,
+    "resolution": 2,
+    "seed": 0,
+    "time_limit": {
+      "nanos": 0,
+      "secs": 0
+    }
+  }
+}

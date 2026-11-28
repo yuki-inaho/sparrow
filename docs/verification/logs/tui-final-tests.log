@@ -1,0 +1,25 @@
+   Compiling sparrow-cli v0.3.0 (<workspace>/sparrow/cli)
+    Finished `test` profile [optimized + debuginfo] target(s) in 2.17s
+     Running unittests src/main.rs (target/debug/build/sparrow-cli/518b15fc12bd2817/out/sparrow-518b15fc12bd2817)
+
+running 17 tests
+test args::tests::keeps_sparrow_as_default ... ok
+test args::tests::passes_seed_and_total_time_to_paper_solver ... ok
+test args::tests::parses_gcdh_candidate_modes_and_iteration_budgets ... ok
+test tui::dashboard::tests::groups_separation_attempts_by_width ... ok
+test args::tests::parses_each_algorithm_and_shared_output_directory ... ok
+test tui::dashboard::tests::keeps_scrolled_logs_in_place_as_new_lines_arrive ... ok
+test args::tests::rejects_options_that_the_selected_algorithm_would_ignore ... ok
+test tui::dashboard::tests::paper_progress_displays_selected_mode_and_feasible_incumbent ... ok
+test tui::dashboard::tests::wraps_log_lines_to_the_view_width ... ok
+test args::tests::rejects_unknown_modes_zero_resolution_and_missing_phase_limit ... ok
+test tui::selection::tests::cancellation_does_not_change_arguments ... ok
+test tui::runtime::tests::worker_guard_cancels_and_joins_on_early_exit ... ok
+test tui::runtime::tests::phase_interrupt_resets_but_quit_does_not ... ok
+test tui::selection::tests::keyboard_selection_reaches_solver_configuration ... ok
+test tui::selection::tests::selection_wraps_and_mode_focus_is_only_available_for_gcdh ... ok
+test tui::selection::tests::explicit_incompatible_cli_mode_is_not_silently_removed ... ok
+test tui::dashboard::tests::paper_dashboard_renders_algorithm_mode_and_outer_budget ... ok
+
+test result: ok. 17 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

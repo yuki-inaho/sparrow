@@ -1,0 +1,28 @@
+{
+  "compiler": "rustc 1.100.1 (20ddd0171 2026-11-25)\nbinary: rustc\ncommit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf\ncommit-date: 2026-11-25\nhost: x86_64-unknown-linux-gnu\nrelease: 1.100.1\nLLVM version: 23.1.5",
+  "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
+  "command": [
+    "cargo",
+    "build",
+    "--release",
+    "--locked",
+    "-p",
+    "sparrow-cli",
+    "--bin",
+    "sparrow",
+    "--features",
+    "only_final_svg"
+  ],
+  "source_commit": "058bda85c4faef455e30d015718098ab1d0c5481",
+  "binary_sha256": "f3d57cf49554250f13e58ce63bad603d2b0a3c3a1c71df43ccacb0540fcd2e6e",
+  "profile": "release",
+  "features": [
+    "only_final_svg"
+  ],
+  "simd": false,
+  "target_cpu_native": false,
+  "receipt": {
+    "path": "docs/verification/release-build-01.json",
+    "sha256": "cb02eedbe5fc7d7920e2cdaa9c002204c427119bbac814ca9155300c876824bc"
+  }
+}

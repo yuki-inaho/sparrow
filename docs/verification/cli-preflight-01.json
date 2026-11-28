@@ -1,0 +1,50 @@
+{
+  "schema": "recorded-check/1",
+  "check_id": "cli-preflight",
+  "argv": [
+    "uv",
+    "run",
+    "scripts/compare_algorithms.py",
+    "--binary",
+    "target/release/sparrow",
+    "--protocol",
+    "docs/verification/cli-preflight/protocol.json",
+    "--output",
+    "docs/verification/cli-preflight"
+  ],
+  "cwd": "/workspace/scratch/53149b06bc2c/sparrow",
+  "environment_overrides": {},
+  "started_at_utc": "2026-11-28T10:39:39.571167+00:00",
+  "finished_at_utc": "2026-11-28T10:39:44.680713+00:00",
+  "executed": true,
+  "exit_code": 0,
+  "runner_exit_code": 0,
+  "status": "passed",
+  "completion_eligible": true,
+  "timed_out": false,
+  "command_error": null,
+  "stdout": {
+    "path": "/workspace/scratch/53149b06bc2c/sparrow/docs/verification/cli-preflight-01.json.stdout.log",
+    "bytes": 2113,
+    "sha256": "2754138f34927e98c1aa19ceafa42063f86245c4990b931e4ca3fd28d356f130"
+  },
+  "stderr": {
+    "path": "/workspace/scratch/53149b06bc2c/sparrow/docs/verification/cli-preflight-01.json.stderr.log",
+    "bytes": 28,
+    "sha256": "d7088696bddf82fbb9b6d56f723775aa08c21d8d3a85ee4391dadb73e7ef77c3"
+  },
+  "evidence": [
+    {
+      "path": "/workspace/scratch/53149b06bc2c/sparrow/docs/verification/cli-preflight/trials.json",
+      "bytes": 41109,
+      "sha256": "0b6770c088455f60e763bec60594ee17b4810276c035d22825eeb7bf0201d35d"
+    },
+    {
+      "path": "/workspace/scratch/53149b06bc2c/sparrow/docs/verification/cli-preflight/summary.json",
+      "bytes": 26912,
+      "sha256": "7c8f40ecff2aeb91b0d722a934fae00b3d9f13fe1b80a953a4a0d70bdbab0778"
+    }
+  ],
+  "validation_errors": [],
+  "recorder_sha256": "da7428f059117d7ab2d6e2099f99e94384b6bca2c34e7b020e328ba240d1e2b1"
+}

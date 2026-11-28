@@ -1,0 +1,345 @@
+{
+  "schema": "completion-policy/1",
+  "task_id": "sparrow-paper-packing-rust-2026-11-28",
+  "required_dod_ids": [
+    "DOD-TR-1",
+    "DOD-TR-2",
+    "DOD-TR-3",
+    "DOD-TR-4",
+    "DOD-TR-5",
+    "DOD-TR-6"
+  ],
+  "required_artifacts": [
+    {
+      "id": "library-entry",
+      "path": "src/lib.rs"
+    },
+    {
+      "id": "paper-model",
+      "path": "src/paper/model.rs"
+    },
+    {
+      "id": "paper-geometry",
+      "path": "src/paper/geometry.rs"
+    },
+    {
+      "id": "paper-entry",
+      "path": "src/paper/mod.rs"
+    },
+    {
+      "id": "fits-search",
+      "path": "src/paper/fits.rs"
+    },
+    {
+      "id": "continuous-nfp",
+      "path": "src/paper/nfp.rs"
+    },
+    {
+      "id": "gcdh-entry",
+      "path": "src/paper/raster.rs"
+    },
+    {
+      "id": "gcdh-rasterization",
+      "path": "src/paper/raster/rasterize.rs"
+    },
+    {
+      "id": "gcdh-shapes",
+      "path": "src/paper/raster/shape.rs"
+    },
+    {
+      "id": "gcdh-nfp",
+      "path": "src/paper/raster/nfp.rs"
+    },
+    {
+      "id": "gcdh-search",
+      "path": "src/paper/raster/engine.rs"
+    },
+    {
+      "id": "solver-entry",
+      "path": "src/solver/mod.rs"
+    },
+    {
+      "id": "solver-adapter",
+      "path": "src/solver/adapter.rs"
+    },
+    {
+      "id": "solver-export",
+      "path": "src/solver/export.rs"
+    },
+    {
+      "id": "sparrow-configuration",
+      "path": "src/config.rs"
+    },
+    {
+      "id": "solver-constants",
+      "path": "src/consts.rs"
+    },
+    {
+      "id": "workspace-manifest",
+      "path": "Cargo.toml"
+    },
+    {
+      "id": "locked-dependencies",
+      "path": "Cargo.lock"
+    },
+    {
+      "id": "cli-arguments",
+      "path": "cli/src/args.rs"
+    },
+    {
+      "id": "cli-execution",
+      "path": "cli/src/cli.rs"
+    },
+    {
+      "id": "tui-selection",
+      "path": "cli/src/tui/selection.rs"
+    },
+    {
+      "id": "tui-runtime",
+      "path": "cli/src/tui/runtime.rs"
+    },
+    {
+      "id": "tui-dashboard",
+      "path": "cli/src/tui/dashboard.rs"
+    },
+    {
+      "id": "golden-fixture",
+      "path": "tests/fixtures/native_goldens.json"
+    },
+    {
+      "id": "fits-tests",
+      "path": "tests/paper_fits.rs"
+    },
+    {
+      "id": "gcdh-tests",
+      "path": "tests/paper_raster.rs"
+    },
+    {
+      "id": "solver-boundary-tests",
+      "path": "tests/solver_modes.rs"
+    },
+    {
+      "id": "original-fits-cpp",
+      "path": "tests/reference/cpp/polygon.cpp"
+    },
+    {
+      "id": "original-gcdh-cpp",
+      "path": "tests/reference/cpp/raster.cpp"
+    },
+    {
+      "id": "original-fits-preprocessing",
+      "path": "tests/reference/src/strip_packing/polygon.py"
+    },
+    {
+      "id": "original-gcdh-preprocessing",
+      "path": "tests/reference/src/strip_packing/raster.py"
+    },
+    {
+      "id": "original-license",
+      "path": "tests/reference/LICENSE"
+    },
+    {
+      "id": "reference-build",
+      "path": "tests/reference/CMakeLists.txt"
+    },
+    {
+      "id": "golden-generator",
+      "path": "scripts/generate_paper_golden.py"
+    },
+    {
+      "id": "independent-validator",
+      "path": "scripts/validate_packing.py"
+    },
+    {
+      "id": "comparison-runner",
+      "path": "scripts/compare_algorithms.py"
+    },
+    {
+      "id": "comparison-input-generator",
+      "path": "scripts/prepare_comparison_inputs.py"
+    },
+    {
+      "id": "terminal-checker",
+      "path": "scripts/check_tui.py"
+    },
+    {
+      "id": "delivery-auditor",
+      "path": "scripts/audit_paper_delivery.py"
+    },
+    {
+      "id": "repository-readme",
+      "path": "README.md"
+    },
+    {
+      "id": "documentation-entry",
+      "path": "docs/README.md"
+    },
+    {
+      "id": "algorithm-documentation",
+      "path": "docs/algorithms.md"
+    },
+    {
+      "id": "validation-documentation",
+      "path": "docs/validation.md"
+    },
+    {
+      "id": "references",
+      "path": "docs/references.md"
+    },
+    {
+      "id": "benchmark-protocol",
+      "path": "docs/benchmarks/protocol.json"
+    },
+    {
+      "id": "benchmark-methods",
+      "path": "docs/benchmarks/protocol.md"
+    },
+    {
+      "id": "benchmark-input-manifest",
+      "path": "docs/benchmarks/inputs/manifest.json"
+    },
+    {
+      "id": "benchmark-fu-input",
+      "path": "docs/benchmarks/inputs/fu.json"
+    },
+    {
+      "id": "benchmark-mao-input",
+      "path": "docs/benchmarks/inputs/mao.json"
+    },
+    {
+      "id": "benchmark-swim-input",
+      "path": "docs/benchmarks/inputs/swim.json"
+    },
+    {
+      "id": "benchmark-trials",
+      "path": "docs/benchmarks/trials.json"
+    },
+    {
+      "id": "benchmark-summary",
+      "path": "docs/benchmarks/summary.json"
+    },
+    {
+      "id": "benchmark-results",
+      "path": "docs/benchmarks/results.md"
+    },
+    {
+      "id": "benchmark-environment",
+      "path": "docs/benchmarks/environment.json"
+    },
+    {
+      "id": "benchmark-build",
+      "path": "docs/benchmarks/build.json"
+    },
+    {
+      "id": "terminal-plan",
+      "path": "docs/verification/terminal-plan.json"
+    },
+    {
+      "id": "terminal-report",
+      "path": "docs/verification/tui-02/report.json"
+    },
+    {
+      "id": "retained-check-evidence",
+      "path": "docs/verification/retained-checks.json"
+    }
+  ],
+  "required_checks": [
+    "benchmark-comparison",
+    "terminal-interaction",
+    "final-evidence-check"
+  ],
+  "required_execution_items": [
+    {
+      "id": "benchmark-comparison-execution",
+      "required_check_ids": [
+        "benchmark-comparison",
+        "final-evidence-check"
+      ],
+      "basis_evidence": [
+        {
+          "path": "docs/benchmarks/protocol.json",
+          "sha256": "745213ce1aedee65dd73716aaa2ba7a818a6b20cfabcea5c85fd1845bfedc599"
+        },
+        {
+          "path": "docs/benchmarks/protocol.md",
+          "sha256": "a8967c15606f82867663f89290351d41fccf8cbf1c6d0fe2f02b748d8d39c62a"
+        }
+      ]
+    },
+    {
+      "id": "terminal-interaction-execution",
+      "required_check_ids": [
+        "terminal-interaction",
+        "final-evidence-check"
+      ],
+      "basis_evidence": [
+        {
+          "path": "docs/verification/terminal-plan.json",
+          "sha256": "f7847b3ff721b353efc1682ef03a4bfc41e0b8317f5004d6cc11518d674b78ea"
+        },
+        {
+          "path": "scripts/check_tui.py",
+          "sha256": "f777dc01ce7e31711f2d32e8f2d0544f578585abe153ddb43f068d7b79ebda66"
+        }
+      ]
+    }
+  ],
+  "not_before": null,
+  "not_before_instruction_ref": null,
+  "audit_contract": {
+    "benchmark_directory": "docs/benchmarks",
+    "terminal_plan": "docs/verification/terminal-plan.json",
+    "retained_checks": "docs/verification/retained-checks.json",
+    "expected_instances": [
+      "fu",
+      "mao",
+      "swim"
+    ],
+    "expected_seeds": [
+      0,
+      1,
+      2
+    ],
+    "expected_variants": [
+      "sparrow",
+      "fits",
+      "gcdh-paper",
+      "gcdh-exact",
+      "gcdh-full"
+    ],
+    "expected_trials": 45,
+    "expected_terminal_cases": 9,
+    "paper_defaults": {
+      "max_stagnation": 200,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "fast_local_search": true
+    },
+    "sparrow_preprocessing": {
+      "poly_simpl_tolerance": 0.001,
+      "narrow_concavity_cutoff_ratio": [
+        0.01,
+        0.01
+      ]
+    },
+    "full_trial_artifacts": [
+      "solution",
+      "metrics",
+      "validation",
+      "svg"
+    ],
+    "paper_trial_additional_artifacts": [
+      "paper"
+    ],
+    "documentation_paths": [
+      "README.md",
+      "docs/README.md",
+      "docs/algorithms.md",
+      "docs/validation.md",
+      "docs/references.md",
+      "docs/benchmarks/protocol.md",
+      "docs/benchmarks/results.md"
+    ],
+    "non_completion_note": "This policy defines required evidence; it does not claim completed work. Final guard and lead acceptance remain mandatory."
+  }
+}

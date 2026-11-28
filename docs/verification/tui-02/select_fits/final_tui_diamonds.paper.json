@@ -1,0 +1,209 @@
+{
+  "instance": {
+    "name": "tui_diamonds",
+    "pieces": [
+      {
+        "angles": [
+          0.0,
+          180.0
+        ],
+        "holes": [],
+        "id": "17",
+        "vertices": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            2.0,
+            1.0
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ]
+      },
+      {
+        "angles": [
+          0.0,
+          180.0
+        ],
+        "holes": [],
+        "id": "17",
+        "vertices": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            2.0,
+            1.0
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ]
+      },
+      {
+        "angles": [
+          0.0,
+          180.0
+        ],
+        "holes": [],
+        "id": "17",
+        "vertices": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            2.0,
+            1.0
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ]
+      },
+      {
+        "angles": [
+          0.0,
+          180.0
+        ],
+        "holes": [],
+        "id": "17",
+        "vertices": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            2.0,
+            1.0
+          ],
+          [
+            1.0,
+            2.0
+          ]
+        ]
+      }
+    ],
+    "width": 2.5
+  },
+  "schema_version": 1,
+  "solution": {
+    "density": 0.49230769230769234,
+    "diagnostics": {
+      "accepted_moves": 0,
+      "axis_budget_hits": 0,
+      "backend": "Rust",
+      "construction_seconds": 0.001404239,
+      "gls_calls": 0,
+      "line_events": 98,
+      "line_searches": 18,
+      "local_searches": 0,
+      "max_weight": 1.0,
+      "neighbor_visits": 0,
+      "nfp_build_seconds": 0.001218092,
+      "nfp_builds": 1,
+      "nfp_cache_hits": 22,
+      "nfp_maximum_cover_distance": 0.0,
+      "nfp_precision": "geo/i_overlay adaptive integer overlay; whole-cell coverage checked; explicit outward cover if needed",
+      "optimization_seconds": 6.129e-6,
+      "penalty_evaluations": 100,
+      "rng": "Xoshiro256PlusPlus",
+      "shape_variants": 1,
+      "stop_reason": "time_budget",
+      "sweep_budget_hits": 0,
+      "validation": {
+        "area_tolerance": 2e-8,
+        "coordinate_tolerance": 6.5e-8,
+        "maximum_overlap_area": 0.0,
+        "total_outside_area": 0.0,
+        "valid": true
+      },
+      "validation_seconds": 0.000178656,
+      "weight_updates": 0
+    },
+    "elapsed_seconds": 0.001934017,
+    "initial_length": 6.5,
+    "initial_positions": [
+      {
+        "angle": 0.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "angle": 0.0,
+        "x": 1.5,
+        "y": 0.5
+      },
+      {
+        "angle": 0.0,
+        "x": 3.0,
+        "y": 0.0
+      },
+      {
+        "angle": 0.0,
+        "x": 4.5,
+        "y": 0.5
+      }
+    ],
+    "length": 6.5,
+    "lower_bound": 3.2,
+    "method": "fits",
+    "positions": [
+      {
+        "angle": 0.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "angle": 0.0,
+        "x": 1.5,
+        "y": 0.5
+      },
+      {
+        "angle": 0.0,
+        "x": 3.0,
+        "y": 0.0
+      },
+      {
+        "angle": 0.0,
+        "x": 4.5,
+        "y": 0.5
+      }
+    ],
+    "preparation_seconds": 0.000253447,
+    "search_seconds": 0.001410368,
+    "trace": [
+      {
+        "best_length": 6.5,
+        "elapsed_seconds": 0.00166045,
+        "feasible": true,
+        "iteration": 0,
+        "overlap": 0.0,
+        "trial_length": 6.5
+      }
+    ]
+  }
+}

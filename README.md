@@ -52,6 +52,37 @@ This repository accompanies the paper: ["_An open-source heuristic to reboot 2D 
 
 ## Usage
 
+### Algorithm selection in this fork
+
+This fork adds Rust implementations of **FITS** (continuous polygon no-fit
+regions) and **GCDH** (conservative raster packing). The default is the original
+Sparrow algorithm. All three use one application boundary and the same input
+and output format; the new solvers do not require Python or C++ at runtime.
+
+```bash
+cargo run --release --locked -- -i data/input/fu.json --algorithm fits -s 0 -t 30
+cargo run --release --locked -- -i data/input/fu.json --algorithm gcdh \
+    --candidate-mode exact --resolution 2 -s 0 -t 30 --output-dir output/gcdh
+cargo run --release --locked --features tui -- -i data/input/fu.json --select
+```
+
+In the terminal selector, use the arrow keys to select an algorithm, `Tab` to
+focus GCDH's candidate mode, and `Enter` to start. GCDH provides `paper`, `exact`
+and `full` candidate sets. `exact` is an extension in the supplied reference
+implementation; its name refers to the integer line search, not a globally
+optimal packing. The resolution is **cells per input length unit**, so geometry
+units directly affect memory and preprocessing costs.
+
+The time limit applies after initial construction. FITS/GCDH also have an outer
+iteration limit (default 40); use `--max-outer` to control it. They support
+discrete rotations and polygon holes, and explicitly reject unsupported
+continuous rotations, reflections, nonzero clearances and warm starts.
+
+See [the documentation](docs/README.md) for all modes and limits,
+[validation and C++ golden tests](docs/validation.md),
+[references](docs/references.md), and the
+[measured quality/runtime comparison](docs/benchmarks/results.md).
+
 **General usage:**
 ```bash
 cargo run --release  -- \
@@ -62,7 +93,7 @@ The optimization process contains two distinct phases: exploration & compression
 By default 80% of the timelimit is spent exploring and 20% is spent compressing.
 Pressing 'Ctrl + C' immediately moves the algorithm to the next phase, or terminates it.
 
-**All CLI options:**
+**Original Sparrow CLI options** (use `--help` for all algorithm-specific options):
 ```bash
 -i, --input <INPUT>              Path to the input JSON file, or a solution JSON file for warm starting
 -t, --global-time <GLOBAL_TIME>  Set a global time limit (in seconds)
@@ -103,13 +134,14 @@ cargo run --release --features=live_svg -- \
 
 This repository uses the same JSON format as [`jagua-rs`](https://github.com/JeroenGar/jagua-rs) to represent instances.
 
-sparrow 0.3.0 uses jagua-rs 1.0.0 from crates.io. This release changes the input
-format: every item requires `orientation.rotation`:
+This checkout uses jagua-rs 2.0.0 from crates.io. Every item requires
+`orientation.rotation`:
 `{"mode":"discrete","angles":[0,180]}`, `{"mode":"stepped","step":90}`, or
 `{"mode":"continuous"}`. Item IDs may be non-consecutive and are preserved in output.
 Set `min_item_separation` on the input instance; omission means zero. The CLI and
 solver configuration no longer override it. Legacy orientation fields and item
-holes are rejected. See the [1.0.0 release notes](https://github.com/JeroenGar/jagua-rs/blob/v1.0.0/docs/releases/1.0.0.md).
+holes are rejected by the original Sparrow importer. FITS/GCDH preserve polygon
+holes through their separate adapter. See [supported inputs](docs/README.md).
 These are also available in Oscar Oliveira's [OR-Datasets repository](https://github.com/Oscar-Oliveira/OR-Datasets/tree/master/Cutting-and-Packing/2D-Irregular).
 
 See [`jagua-rs` README](https://github.com/JeroenGar/jagua-rs?tab=readme-ov-file#input) for details on the input format.
@@ -141,6 +173,11 @@ cargo run --release --features=only_final_svg -- \
     -i data/input/swim.json
 ```
 The final solution is saved both in SVG and JSON format in `output/final_{name}.svg` and `output/final_{name}.json`, respectively.
+Use `--output-dir` to choose another directory. Every algorithm also writes
+`final_{name}.metrics.json` with effective settings and measured times.
+FITS/GCDH additionally write `final_{name}.paper.json` with their f64 model,
+poses, iteration trace and method-specific diagnostics. Exported f32 poses are
+validated before saving; unsafe precision loss is reported as an error.
 
 ## Targeting maximum performance
 

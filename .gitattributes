@@ -1,0 +1,5 @@
+# Verification receipts hash the original bytes, including terminal padding.
+# Preserve captured output instead of trimming it or changing line endings.
+docs/verification/**/*.log -text -whitespace
+docs/verification/**/log.txt -text -whitespace
+docs/verification/**/*.terminal.log binary

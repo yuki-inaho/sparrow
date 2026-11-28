@@ -1,0 +1,199 @@
+{
+  "schema": "paper-retained-checks/1",
+  "observed_at_utc": "2026-11-28T10:42:16.362535+00:00",
+  "not_a_recorded_check_receipt": true,
+  "provenance": "The lead agent confirmed actual exit codes in visible task messages; this agent read the retained files. These are historical execution observations, not receipts created by run_recorded_check.py.",
+  "checks": [
+    {
+      "id": "workspace-tests",
+      "purpose": "通常workspaceの全target試験",
+      "review_method": "Read retained log and separately confirm actual process exit with the lead agent visible tool history. No command was rerun to create this record.",
+      "exit_code": 0,
+      "exit_code_source": "parent_confirmed_visible_tool_history",
+      "facts": {
+        "passed": 48,
+        "failed": 0
+      },
+      "original_log_label": "build-logs/workspace-final-tests.log",
+      "original_log_sha256": "21a481a07deeed42de0c071b09a97d28a980bde0e5f088ff5e33294803e25a16",
+      "sanitized_log": {
+        "path": "docs/verification/logs/workspace-final-tests.log",
+        "sha256": "dba5ab6c966a7d245cd6f48493d6fee342cde7e9edd2aab1a3af441fc69c59b5"
+      },
+      "sanitization": "Only workspace, uv cache and temporary build path prefixes are redacted; substantive output is retained."
+    },
+    {
+      "id": "terminal-unit-tests",
+      "purpose": "端末UI機能の単体試験",
+      "review_method": "Read retained log and separately confirm actual process exit with the lead agent visible tool history. No command was rerun to create this record.",
+      "exit_code": 0,
+      "exit_code_source": "parent_confirmed_visible_tool_history",
+      "facts": {
+        "passed": 17,
+        "failed": 0
+      },
+      "original_log_label": "build-logs/tui-final-tests.log",
+      "original_log_sha256": "1b2e4f72deee7060de3ec93c5bf0fdffb32ecc7487885a8f965668234d8e341f",
+      "sanitized_log": {
+        "path": "docs/verification/logs/tui-final-tests.log",
+        "sha256": "2fe045dab997fe72e2b9d935194582b658dd1b09f494800274d5f77ba0784b5e"
+      },
+      "sanitization": "Only workspace, uv cache and temporary build path prefixes are redacted; substantive output is retained."
+    },
+    {
+      "id": "workspace-clippy",
+      "purpose": "workspaceと端末UIのclippy確認",
+      "review_method": "Read retained log and separately confirm actual process exit with the lead agent visible tool history. No command was rerun to create this record.",
+      "exit_code": 0,
+      "exit_code_source": "parent_confirmed_visible_tool_history",
+      "facts": {
+        "new_source_warnings": 0,
+        "existing_warning_locations": [
+          "src/sample/best_samples.rs",
+          "cli/src/bench.rs:150",
+          "cli/src/bench.rs:151"
+        ]
+      },
+      "original_log_label": "build-logs/workspace-final-clippy.log",
+      "original_log_sha256": "9c6e082e02415d272378af1b1e789d3080a83f104fea96fd24ed0deafdaba78e",
+      "sanitized_log": {
+        "path": "docs/verification/logs/workspace-final-clippy.log",
+        "sha256": "a0c918e2be343ffb77cadfd5381c91a857ca342d29604a64c264f141f4f366a6"
+      },
+      "sanitization": "Only workspace, uv cache and temporary build path prefixes are redacted; substantive output is retained."
+    },
+    {
+      "id": "changed-source-format",
+      "purpose": "変更Rustソース25ファイルのrustfmt --check",
+      "review_method": "Read retained log and separately confirm actual process exit with the lead agent visible tool history. No command was rerun to create this record.",
+      "exit_code": 0,
+      "exit_code_source": "parent_confirmed_visible_tool_history",
+      "facts": {
+        "checked_source_files": 25,
+        "successful_check_is_silent": true
+      },
+      "original_log_label": "build-logs/changed-source-format.log",
+      "original_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sanitized_log": {
+        "path": "docs/verification/logs/changed-source-format.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "sanitization": "Only workspace, uv cache and temporary build path prefixes are redacted; substantive output is retained."
+    },
+    {
+      "id": "original-cpp-regeneration",
+      "purpose": "保存済み元C++からの期待値再生成",
+      "review_method": "Read retained log and separately confirm actual process exit with the lead agent visible tool history. No command was rerun to create this record.",
+      "exit_code": 0,
+      "exit_code_source": "parent_confirmed_visible_tool_history",
+      "facts": {
+        "python_cpp_build_executed": true
+      },
+      "original_log_label": "build-logs/golden-regeneration.log",
+      "original_log_sha256": "71510eac3bd68d5795fe2d220ed2fb0f73b43a48b6e8743261204457da5a5578",
+      "sanitized_log": {
+        "path": "docs/verification/logs/golden-regeneration.log",
+        "sha256": "ed3639bf8aa9d0064d0e39821d0da5a7b767c2ec800b072faafa766f10010f48"
+      },
+      "sanitization": "Only workspace, uv cache and temporary build path prefixes are redacted; substantive output is retained."
+    },
+    {
+      "id": "boundary-regression-audit",
+      "purpose": "微小形状・大きな原点・入力不一致・7等分角度の境界監査",
+      "review_method": "Read retained log and separately confirm actual process exit with the lead agent visible tool history. No command was rerun to create this record.",
+      "exit_code": 0,
+      "exit_code_source": "parent_confirmed_visible_tool_history",
+      "facts": {
+        "tiny_complete_overlap_rejected": true,
+        "unsafe_large_origin_export_rejected": true,
+        "input_mismatch_rejected": true,
+        "seven_way_angle_roundtrip_valid": true
+      },
+      "original_log_label": "build-logs/boundary-audit-final.log",
+      "original_log_sha256": "5c0f3443465dd2cd227667437dbc583b5fee6d802e94170b047eb7add22efed9",
+      "sanitized_log": {
+        "path": "docs/verification/logs/boundary-audit-final.log",
+        "sha256": "23853967358adf68c1530606c202dabf275d16dbd74a41e84b622827367dff96"
+      },
+      "sanitization": "Only workspace, uv cache and temporary build path prefixes are redacted; substantive output is retained."
+    },
+    {
+      "id": "independent-validator-contract",
+      "purpose": "独立検証器・比較実行器の正常系と故障注入の確認",
+      "review_method": "Read retained log and parent-confirmed actual exit code; no test rerun for this record.",
+      "exit_code": 0,
+      "exit_code_source": "parent_confirmed_visible_tool_history",
+      "facts": {
+        "passed_cases": 21,
+        "fixture_failures_are_expected_negative_tests": false
+      },
+      "original_log_label": "build-logs/validation-contract-tests.log",
+      "original_log_sha256": "cdd3b6c19763a06f92a3cbb80364d2a55dd03c396d69a2cca9a787e847c1bbb8",
+      "sanitized_log": {
+        "path": "docs/verification/logs/validation-contract-tests.log",
+        "sha256": "cdd3b6c19763a06f92a3cbb80364d2a55dd03c396d69a2cca9a787e847c1bbb8"
+      },
+      "sanitization": "Only workspace and cache/temp path prefixes are redacted."
+    },
+    {
+      "id": "comparison-runner-contract",
+      "purpose": "独立検証器・比較実行器の正常系と故障注入の確認",
+      "review_method": "Read retained log and parent-confirmed actual exit code; no test rerun for this record.",
+      "exit_code": 0,
+      "exit_code_source": "parent_confirmed_visible_tool_history",
+      "facts": {
+        "passed_cases": 12,
+        "fixture_failures_are_expected_negative_tests": false
+      },
+      "original_log_label": "build-logs/comparison-contract-final.log",
+      "original_log_sha256": "75d93d975adc778d7359fe6fe8c84ba151021d21529248321f00f2b6b3c5a768",
+      "sanitized_log": {
+        "path": "docs/verification/logs/comparison-contract-final.log",
+        "sha256": "75d93d975adc778d7359fe6fe8c84ba151021d21529248321f00f2b6b3c5a768"
+      },
+      "sanitization": "Only workspace and cache/temp path prefixes are redacted."
+    },
+    {
+      "id": "comparison-fault-injection",
+      "purpose": "独立検証器・比較実行器の正常系と故障注入の確認",
+      "review_method": "Read retained log and parent-confirmed actual exit code; no test rerun for this record.",
+      "exit_code": 0,
+      "exit_code_source": "parent_confirmed_visible_tool_history",
+      "facts": {
+        "passed_cases": 13,
+        "fixture_failures_are_expected_negative_tests": true
+      },
+      "original_log_label": "build-logs/measurement-current-runner.log",
+      "original_log_sha256": "ea26ff3ed3edaf2afd0601597c0e164dadb9da763e0b93530378302373bd8690",
+      "sanitized_log": {
+        "path": "docs/verification/logs/measurement-current-runner.log",
+        "sha256": "19a26b27ab8fb86e7a8c8f763d8cd3e2424bc6feabeddebc7a0554fd0e2980df"
+      },
+      "sanitization": "Only workspace and cache/temp path prefixes are redacted."
+    }
+  ],
+  "golden_section_comparison": {
+    "compared_at_utc": "2026-11-28T10:41:20.091540+00:00",
+    "all_equal": true,
+    "sections": [
+      "source_sha256",
+      "continuous_geometry",
+      "continuous_lines",
+      "raster_geometry",
+      "raster_lines"
+    ],
+    "regenerated": {
+      "path": "docs/verification/logs/regenerated-goldens.json",
+      "sha256": "d57130f193c5ccdf261c1332695195d676165a728b1e268f23c3b2fc767c8d03"
+    },
+    "tracked_fixture": {
+      "path": "tests/fixtures/native_goldens.json",
+      "sha256": "bc8504ab717afec05ecdf0a541e68f115e9c71ddb67e6f2627dbcc680c0c3db3"
+    }
+  },
+  "limits": [
+    "An empty formatting log alone cannot establish success; its exit code and 25-file scope are separately lead-confirmed.",
+    "Compiler checks establish compilation on their tested targets, not browser runtime or Windows/macOS execution.",
+    "Mandatory benchmark, terminal and final-audit checks require real recorded-check receipts. This record does not replace them."
+  ]
+}

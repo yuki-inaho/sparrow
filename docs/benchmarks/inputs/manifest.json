@@ -1,0 +1,40 @@
+{
+  "target_strip_height": 40.0,
+  "generator": "scripts/prepare_comparison_inputs.py",
+  "generator_sha256": "687b5bd30a8e89452143b9ea3478409ac584e2f4dc77f444d37dd71532f72ce9",
+  "inputs": [
+    {
+      "name": "fu",
+      "source_path": "data/input/fu.json",
+      "source_sha256": "2ade41e52e7e878d1c676dbdb360b1872c529a6e32da054da7646b33a9ed9bca",
+      "source_strip_height": 38.0038,
+      "scale": 1.052526326314737,
+      "path": "docs/benchmarks/inputs/fu.json",
+      "sha256": "0db0dab00d839869bd0b6f1512a60681b45652ee2793089cab19338caabb112a",
+      "strip_height": 40.0,
+      "pieces": 12
+    },
+    {
+      "name": "mao",
+      "source_path": "data/input/mao.json",
+      "source_sha256": "cdf3bb8f6b04e15113789bdaef22d3e8e309e6633709f88ba2e097087b74f8e4",
+      "source_strip_height": 2550.0,
+      "scale": 0.01568627450980392,
+      "path": "docs/benchmarks/inputs/mao.json",
+      "sha256": "0aab84d656fc7ecee3f8ad9dad198b8151b83a26ddfc3bfb4383f66bc2bb1c9f",
+      "strip_height": 40.0,
+      "pieces": 20
+    },
+    {
+      "name": "swim",
+      "source_path": "data/input/swim.json",
+      "source_sha256": "e425ceb1c919398f610a5216c513a624e7acbf2a84772c9cdbe0daba15036694",
+      "source_strip_height": 5752.0,
+      "scale": 0.006954102920723227,
+      "path": "docs/benchmarks/inputs/swim.json",
+      "sha256": "4ea1bb65d4f8283ad20c2f27a0ddc53c8f06e5ab397a1000cb4dda3c37de783e",
+      "strip_height": 40.0,
+      "pieces": 48
+    }
+  ]
+}

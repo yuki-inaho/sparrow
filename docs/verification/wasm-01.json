@@ -1,0 +1,39 @@
+{
+  "schema": "recorded-check/1",
+  "check_id": "wasm-compilation",
+  "argv": [
+    "cargo",
+    "+stable",
+    "build",
+    "--target",
+    "wasm32-unknown-unknown",
+    "-p",
+    "sparrow",
+    "--lib",
+    "--locked"
+  ],
+  "cwd": "/workspace/scratch/53149b06bc2c/sparrow",
+  "environment_overrides": {},
+  "started_at_utc": "2026-11-28T10:35:30.341510+00:00",
+  "finished_at_utc": "2026-11-28T10:35:52.457256+00:00",
+  "executed": true,
+  "exit_code": 0,
+  "runner_exit_code": 0,
+  "status": "passed",
+  "completion_eligible": true,
+  "timed_out": false,
+  "command_error": null,
+  "stdout": {
+    "path": "/workspace/scratch/53149b06bc2c/sparrow/docs/verification/wasm-01.json.stdout.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "stderr": {
+    "path": "/workspace/scratch/53149b06bc2c/sparrow/docs/verification/wasm-01.json.stderr.log",
+    "bytes": 3048,
+    "sha256": "a9cd395d4a95eabc2b44c271798141e394d68eed51fe60f82f041d8ae9745537"
+  },
+  "evidence": [],
+  "validation_errors": [],
+  "recorder_sha256": "da7428f059117d7ab2d6e2099f99e94384b6bca2c34e7b020e328ba240d1e2b1"
+}

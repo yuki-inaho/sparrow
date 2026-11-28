@@ -1,0 +1,19 @@
+[DEBUG] [00:00:00] [IMPORT] starting item 17
+[INFO] [00:00:00] [PS] no simplification possible within area change constraints
+[INFO] [00:00:00] [PS] no simplification possible within area change constraints
+[DEBUG] [00:00:00] [CONSTR] placing items in order: [0, 0, 0, 0]
+[DEBUG] [00:00:00] [S] 1000 samples evaluated, final: None
+[DEBUG] [00:00:00] [CONSTR] failed to place item with idx 0, expanding strip width
+[DEBUG] [00:00:00] [S] 1000 samples evaluated, final: None
+[DEBUG] [00:00:00] [CONSTR] failed to place item with idx 0, expanding strip width
+[DEBUG] [00:00:00] [S] 1000 samples evaluated, final: None
+[DEBUG] [00:00:00] [CONSTR] failed to place item with idx 0, expanding strip width
+[DEBUG] [00:00:00] [S] 1000 samples evaluated, final: None
+[DEBUG] [00:00:00] [CONSTR] failed to place item with idx 0, expanding strip width
+[DEBUG] [00:00:00] [S] 1000 samples evaluated, final: None
+[DEBUG] [00:00:00] [CONSTR] failed to place item with idx 0, expanding strip width
+[DEBUG] [00:00:00] [S] 1000 samples evaluated, final: None
+[DEBUG] [00:00:00] [CONSTR] failed to place item with idx 0, expanding strip width
+[DEBUG] [00:00:00] [S] 1000 samples evaluated, final: None
+[DEBUG] [00:00:00] [CONSTR] failed to place item with idx 0, expanding strip width
+[DEBUG] [00:00:00] [S] 1000 samples evaluated, final: None
