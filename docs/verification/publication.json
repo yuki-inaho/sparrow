@@ -1,0 +1,17 @@
+{
+  "schema": "publication-evidence/1",
+  "verified_at_utc": "2026-11-28T10:59:34.912895+00:00",
+  "repository": "yuki-inaho/sparrow",
+  "branch": "feat/paper-packing-modes",
+  "published_result_commit": "ddb63d702e6c1f3fa4d2c0430643e806d443fbae",
+  "tree": "753b9ea524a636bb285c0bef8c1a572286165b81",
+  "verification": "GitHub create_tree matched git write-tree; expected-head update_ref succeeded; git fetch returned the same branch head and local tree.",
+  "remote_commits_before_closeout": [
+    "f1ae16b4107686bf85107a78545f50911bc4dca8",
+    "3557accd969876597a1e4f243611e2a9df2ad39c",
+    "058bda85c4faef455e30d015718098ab1d0c5481",
+    "3bea64e48e315dcf58d3beae327e46dff15b58fe",
+    "ddb63d702e6c1f3fa4d2c0430643e806d443fbae"
+  ],
+  "not_a_recorded_check_receipt": true
+}

@@ -1,0 +1,396 @@
+{
+  "schema": "paper-delivery-acceptance/1",
+  "task_id": "sparrow-paper-packing-rust-2026-11-28",
+  "reviewed_at_utc": "2026-11-28T10:59:34.927723+00:00",
+  "reviewer": "root",
+  "status": "accepted",
+  "all_dod_accepted": true,
+  "policy": {
+    "path": "docs/verification/completion-policy.json",
+    "sha256": "05a9b72af09d9913cf04cbe3fa32247e3568c0667954b4ccefe2e4c2ccd32372"
+  },
+  "workdoc": {
+    "path": "temp/workdoc_Nov28-2026_paper_packing.md",
+    "sha256": "892d127ade7b6835f1085c0fc21d69c9030931129f69f41af5c7eee6019f6ba5"
+  },
+  "method": "Lead review of delegated implementations, actual command results, retained failures, source-bound numerical validation, independently recomputed statistics and publication evidence; not a substitute for the recorded checks.",
+  "dod_reviews": [
+    {
+      "id": "DOD-TR-1",
+      "status": "accepted",
+      "finding": "提供会話・C++/Pythonの調査結果、由来、版、ライセンスと文献一覧を確認。論文と提供実装の独自拡張を区別。"
+    },
+    {
+      "id": "DOD-TR-2",
+      "status": "accepted",
+      "finding": "FITS/GCDHのRust実装、C++固定期待値、失敗入力の回帰、固定反復再現、45最終配置と27画素集合の独立検証を受入。"
+    },
+    {
+      "id": "DOD-TR-3",
+      "status": "accepted",
+      "finding": "共有CLI設定と端末選択を確認。15CLI実行・9端末操作・8保存配置が合格、選択と停止を実計算に接続。"
+    },
+    {
+      "id": "DOD-TR-4",
+      "status": "accepted",
+      "finding": "UI、外部変換、共通モデル、探索、幾何、保存の責務分離を確認。通常48/TUI17/Python21・12試験、最低Rust1.90とWASMコンパイルに合格。実行時C++/Python依存なし。"
+    },
+    {
+      "id": "DOD-TR-5",
+      "status": "accepted",
+      "finding": "事前条件45試行を全て実行し、失敗除外なし。15集計群、216成果SHAを照合。時間区分、ばらつき、実際の超過、量子化と数値許容差を明記。"
+    },
+    {
+      "id": "DOD-TR-6",
+      "status": "accepted",
+      "finding": "全72作業チェックと6DoDを実記録へ照合。原票と失敗履歴を保存し、専用ブランチへ成果を段階的にpush、remote/local同一を確認。"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "library-entry",
+      "path": "src/lib.rs",
+      "sha256": "1333be65ee5ca0e996aa2b63c43539bbf04d8fc8bb7305249b92b263c099baa0"
+    },
+    {
+      "id": "paper-model",
+      "path": "src/paper/model.rs",
+      "sha256": "4b39350accf251ba9e76ad89a8f68af481ff96795c368ea005fddb369dc1fcdf"
+    },
+    {
+      "id": "paper-geometry",
+      "path": "src/paper/geometry.rs",
+      "sha256": "e5a8af5734c5c54c6e05de4d3cec79fc074d2abf82400f73afe1cb43834f3dca"
+    },
+    {
+      "id": "paper-entry",
+      "path": "src/paper/mod.rs",
+      "sha256": "3e38d0f9ba99b2e6c981ff00d191f58cfb5a9da8740b9a72513a22f24ab80829"
+    },
+    {
+      "id": "fits-search",
+      "path": "src/paper/fits.rs",
+      "sha256": "bc7f8a557b6dca6bcb710d88be26051a0118524a763f1ebd512e0d3067e3eb9b"
+    },
+    {
+      "id": "continuous-nfp",
+      "path": "src/paper/nfp.rs",
+      "sha256": "2bdf1ff8dc861ca3a85ff0b68dfa10645d2480c613ea2039df08ee3e2ba08e92"
+    },
+    {
+      "id": "gcdh-entry",
+      "path": "src/paper/raster.rs",
+      "sha256": "4819d49ce9e27c87a39f57f593efb005027d2911b3c662cc55c0ba13fbe10fb6"
+    },
+    {
+      "id": "gcdh-rasterization",
+      "path": "src/paper/raster/rasterize.rs",
+      "sha256": "a3696c3f1722322a4d63e104c681535f078eec46eb050406f0a832c9e5a8f48f"
+    },
+    {
+      "id": "gcdh-shapes",
+      "path": "src/paper/raster/shape.rs",
+      "sha256": "f2f44f1a8f4addb75745327290f6af9802efeecc9d7d7880bb4ab0cad4272b85"
+    },
+    {
+      "id": "gcdh-nfp",
+      "path": "src/paper/raster/nfp.rs",
+      "sha256": "7b7f6ca4b1d07d35cef8b463e1fa5c5f7fcd77d2eb83c5718cbdd724b9264d4d"
+    },
+    {
+      "id": "gcdh-search",
+      "path": "src/paper/raster/engine.rs",
+      "sha256": "9899b1da7962b175eaca40f4ea1d494d0c248d317c4a3e58cb988c997b385deb"
+    },
+    {
+      "id": "solver-entry",
+      "path": "src/solver/mod.rs",
+      "sha256": "d87b8f8bd194ccd2bb4c8a21130c858f6a586605c2a37aadc011587f479638d9"
+    },
+    {
+      "id": "solver-adapter",
+      "path": "src/solver/adapter.rs",
+      "sha256": "d8929587ce504f1d1419795ac44ad68027b006b9f2c00530dd7248aaa1b8d87f"
+    },
+    {
+      "id": "solver-export",
+      "path": "src/solver/export.rs",
+      "sha256": "c185144add3b673ed67e17e49fd88b16c359438f4062e0aa02de89b81ae86fd5"
+    },
+    {
+      "id": "sparrow-configuration",
+      "path": "src/config.rs",
+      "sha256": "20a62ea4a74cffec0380e802b4f9e0532a33490ac2e184fdb547a4a817fefe36"
+    },
+    {
+      "id": "solver-constants",
+      "path": "src/consts.rs",
+      "sha256": "9b7b44e44501831dbaef00f91f30cf0437193389c3f83c89d5c2f580755f877c"
+    },
+    {
+      "id": "workspace-manifest",
+      "path": "Cargo.toml",
+      "sha256": "35449710a55564662d987e74f30686bad4336036d6d732d1253d6bc28942ed80"
+    },
+    {
+      "id": "locked-dependencies",
+      "path": "Cargo.lock",
+      "sha256": "bbeadc81e3dba98d33c22a4126d82cb9c7c3e28753cbbc2392cebac90af46cda"
+    },
+    {
+      "id": "cli-arguments",
+      "path": "cli/src/args.rs",
+      "sha256": "6db0d1edd14e812aae369a039f9624a8753b1d3d08742dfbcd81213d944d6eb9"
+    },
+    {
+      "id": "cli-execution",
+      "path": "cli/src/cli.rs",
+      "sha256": "e6a06355fb90ef1aea105155149eb4f167681911e3f1c5ffefc9f9b43cffa27d"
+    },
+    {
+      "id": "tui-selection",
+      "path": "cli/src/tui/selection.rs",
+      "sha256": "1b39683de3cb65a0a9f8fd2a325acd2f8a2eb2e56f3811e13c905fa4191a3d35"
+    },
+    {
+      "id": "tui-runtime",
+      "path": "cli/src/tui/runtime.rs",
+      "sha256": "930dcbd565f87ed2310de3b315dd801ce381e50f105deb7ab8418ba3e8abbf67"
+    },
+    {
+      "id": "tui-dashboard",
+      "path": "cli/src/tui/dashboard.rs",
+      "sha256": "ca600eb17358e66ffb36ca4aaf38f773fdd65c78d6a9b95a9f9b0a40ccd2b32d"
+    },
+    {
+      "id": "golden-fixture",
+      "path": "tests/fixtures/native_goldens.json",
+      "sha256": "bc8504ab717afec05ecdf0a541e68f115e9c71ddb67e6f2627dbcc680c0c3db3"
+    },
+    {
+      "id": "fits-tests",
+      "path": "tests/paper_fits.rs",
+      "sha256": "4736caf6eefe17c5f6b769b135b86ee3b1bf08f96dc083afdac13cae616abc36"
+    },
+    {
+      "id": "gcdh-tests",
+      "path": "tests/paper_raster.rs",
+      "sha256": "1a8103d0eb583b49a478ba0e15862fe1316afa104c17719894be95e3dff9e68d"
+    },
+    {
+      "id": "solver-boundary-tests",
+      "path": "tests/solver_modes.rs",
+      "sha256": "a5769f1a9b9f30e2a707242a02714013b8caaf42c9906a896788e83b8702265e"
+    },
+    {
+      "id": "original-fits-cpp",
+      "path": "tests/reference/cpp/polygon.cpp",
+      "sha256": "6f70f49622f8fa67d35208607f1f2fea43537e0eb852778d0c09e9a832f28ddc"
+    },
+    {
+      "id": "original-gcdh-cpp",
+      "path": "tests/reference/cpp/raster.cpp",
+      "sha256": "efb65c938e742ae1190f18917a22578230f68e358d61b850396cad02e134d42a"
+    },
+    {
+      "id": "original-fits-preprocessing",
+      "path": "tests/reference/src/strip_packing/polygon.py",
+      "sha256": "effc4530d827c02f59dd0758e180f8ba8565162ee9bf620b6b7c6b7538e91a4c"
+    },
+    {
+      "id": "original-gcdh-preprocessing",
+      "path": "tests/reference/src/strip_packing/raster.py",
+      "sha256": "8c30de45c1b647fc3cbb19788234844511e45e2995fb74d21580b55321ed20ae"
+    },
+    {
+      "id": "original-license",
+      "path": "tests/reference/LICENSE",
+      "sha256": "0eeb12e9e3824e3a3d7f65dbf5d6f66eefca65abf00c0ed6eb02ba722a19ff26"
+    },
+    {
+      "id": "reference-build",
+      "path": "tests/reference/CMakeLists.txt",
+      "sha256": "d3e91137dde7a81d6429e5c48b649c2b0de287927268de6141bf1e4108e0c870"
+    },
+    {
+      "id": "golden-generator",
+      "path": "scripts/generate_paper_golden.py",
+      "sha256": "118e918bbf6d9d2cf47d76c61427fcb3ce36d525dccc494560925a7ae7af3f32"
+    },
+    {
+      "id": "independent-validator",
+      "path": "scripts/validate_packing.py",
+      "sha256": "b64ea2c4b38391dcc8e29c47952c7c41cfd4a7639c92ee385b43434f90275c68"
+    },
+    {
+      "id": "comparison-runner",
+      "path": "scripts/compare_algorithms.py",
+      "sha256": "a2a45eaa3c69ec292d1644dc4b845f17d936b1ceec470ca34875d8312e613fa0"
+    },
+    {
+      "id": "comparison-input-generator",
+      "path": "scripts/prepare_comparison_inputs.py",
+      "sha256": "687b5bd30a8e89452143b9ea3478409ac584e2f4dc77f444d37dd71532f72ce9"
+    },
+    {
+      "id": "terminal-checker",
+      "path": "scripts/check_tui.py",
+      "sha256": "f777dc01ce7e31711f2d32e8f2d0544f578585abe153ddb43f068d7b79ebda66"
+    },
+    {
+      "id": "delivery-auditor",
+      "path": "scripts/audit_paper_delivery.py",
+      "sha256": "6e8288e91110de9c3b2cfba690c3bf0c80eacde812f3bb19d71b1653aa614566"
+    },
+    {
+      "id": "repository-readme",
+      "path": "README.md",
+      "sha256": "87727a093a43f02c7a2e969bbb7c8c8965ef2f340c76c0a613a1db1645760c1b"
+    },
+    {
+      "id": "documentation-entry",
+      "path": "docs/README.md",
+      "sha256": "511dc5f9513816db7e1adb504bfedd56c2fca68a83e2544566f640c407d21d2e"
+    },
+    {
+      "id": "algorithm-documentation",
+      "path": "docs/algorithms.md",
+      "sha256": "81c86baea4ccf3fbdb27c22cdb477f63041f4568df4903b375b8822356762792"
+    },
+    {
+      "id": "validation-documentation",
+      "path": "docs/validation.md",
+      "sha256": "7726e63a725433a9326ab0e2e33031ff786b284f98dbb0f09a33e6f5d5bcf575"
+    },
+    {
+      "id": "references",
+      "path": "docs/references.md",
+      "sha256": "c7b4627b767d3f81c8a817e746aa8a7eec64ac19ec822c0b65273e4d3d26eb26"
+    },
+    {
+      "id": "benchmark-protocol",
+      "path": "docs/benchmarks/protocol.json",
+      "sha256": "745213ce1aedee65dd73716aaa2ba7a818a6b20cfabcea5c85fd1845bfedc599"
+    },
+    {
+      "id": "benchmark-methods",
+      "path": "docs/benchmarks/protocol.md",
+      "sha256": "a8967c15606f82867663f89290351d41fccf8cbf1c6d0fe2f02b748d8d39c62a"
+    },
+    {
+      "id": "benchmark-input-manifest",
+      "path": "docs/benchmarks/inputs/manifest.json",
+      "sha256": "7ce887e711e45baa9943e95b977358c860856e48313a7ff728f55847ad9ad2f5"
+    },
+    {
+      "id": "benchmark-fu-input",
+      "path": "docs/benchmarks/inputs/fu.json",
+      "sha256": "0db0dab00d839869bd0b6f1512a60681b45652ee2793089cab19338caabb112a"
+    },
+    {
+      "id": "benchmark-mao-input",
+      "path": "docs/benchmarks/inputs/mao.json",
+      "sha256": "0aab84d656fc7ecee3f8ad9dad198b8151b83a26ddfc3bfb4383f66bc2bb1c9f"
+    },
+    {
+      "id": "benchmark-swim-input",
+      "path": "docs/benchmarks/inputs/swim.json",
+      "sha256": "4ea1bb65d4f8283ad20c2f27a0ddc53c8f06e5ab397a1000cb4dda3c37de783e"
+    },
+    {
+      "id": "benchmark-trials",
+      "path": "docs/benchmarks/trials.json",
+      "sha256": "352d1c9be48f1e1c4ba4d001a988a68c6bd38a6a4cc5546e798cb55de7dab233"
+    },
+    {
+      "id": "benchmark-summary",
+      "path": "docs/benchmarks/summary.json",
+      "sha256": "a1df5ec883e05e0dd8bf571f1490e22e237fb492d83cf487f9ef69ef05666875"
+    },
+    {
+      "id": "benchmark-results",
+      "path": "docs/benchmarks/results.md",
+      "sha256": "dc88c4458796e7eccf9d65ec17f9ec57fcf812064cfc4a7120cf15fc8ef37237"
+    },
+    {
+      "id": "benchmark-environment",
+      "path": "docs/benchmarks/environment.json",
+      "sha256": "84f5e38a8a049341768cfd8fb3de6b912714bdbc2230e6467cdf31833b0cc9ae"
+    },
+    {
+      "id": "benchmark-build",
+      "path": "docs/benchmarks/build.json",
+      "sha256": "b0c928ee23c2fa24321647cf755f3da6db7213e88d4bbcb3106f17339c438c68"
+    },
+    {
+      "id": "terminal-plan",
+      "path": "docs/verification/terminal-plan.json",
+      "sha256": "f7847b3ff721b353efc1682ef03a4bfc41e0b8317f5004d6cc11518d674b78ea"
+    },
+    {
+      "id": "terminal-report",
+      "path": "docs/verification/tui-02/report.json",
+      "sha256": "623ac644032c5d12572d07e825fdd90cefd9a3428a1c3974671776bf8705e5b4"
+    },
+    {
+      "id": "retained-check-evidence",
+      "path": "docs/verification/retained-checks.json",
+      "sha256": "93de5a66fce11323a6310cee8ca6e7124f41d67bd2a4c0d7c5526256b2376c46"
+    }
+  ],
+  "checks": {
+    "benchmark-comparison": {
+      "path": "docs/verification/benchmark-01.json",
+      "sha256": "61d4388ea94bced63661050c82c53307b1ee94505dcc109ecbbca20656d9d66e"
+    },
+    "terminal-interaction": {
+      "path": "docs/verification/terminal-02.json",
+      "sha256": "73e857fb1a92209fb76aae40d2cf5725f155c9f18615286d6543a9a7ff69305e"
+    },
+    "final-evidence-check": {
+      "path": "docs/verification/final-audit-02.json",
+      "sha256": "72022cefb8cbc93b28cfb76155d755c50d34fcdb68267fa658d60423e10a734e"
+    }
+  },
+  "additional_evidence": [
+    {
+      "path": "docs/verification/retained-checks.json",
+      "sha256": "93de5a66fce11323a6310cee8ca6e7124f41d67bd2a4c0d7c5526256b2376c46"
+    },
+    {
+      "path": "docs/verification/measurement-review.json",
+      "sha256": "f3b9af4e2d442a0e7ec06ca15ebd136979a7d3746e5523126c3e934fd2d68059"
+    },
+    {
+      "path": "docs/verification/cli-preflight-01.json",
+      "sha256": "16585941e93d87d61878a46fbf1a4f85efa99e67378ccdf70c19d4073ea255d0"
+    },
+    {
+      "path": "docs/verification/msrv-01.json",
+      "sha256": "c365a9debead0b832d4e92ab125532f8919be97c114e271e5eb9ad2ce153a8f9"
+    },
+    {
+      "path": "docs/verification/wasm-01.json",
+      "sha256": "5743ed7570bf4dc940c3bb70a2d0d0508d5fb2f7ebd0ff3074763eed622a4776"
+    },
+    {
+      "path": "docs/verification/release-build-01.json",
+      "sha256": "cb02eedbe5fc7d7920e2cdaa9c002204c427119bbac814ca9155300c876824bc"
+    },
+    {
+      "path": "docs/verification/publication.json",
+      "sha256": "43d9c11ce0ff4ae602ca8b3561952dc01a27a6eda07e6047654087882b147e01"
+    }
+  ],
+  "limits": [
+    "External f32 geometry is accepted within the preset relative tolerance 2e-6; no universal exact-real non-overlap claim.",
+    "GCDH integer occupancy has zero overlap/outside cells in all 27 measured trials; resolution is 2, strip height 80 cells.",
+    "Three normalized inputs and three seeds per condition with a two-second requested optimization budget do not reproduce all original paper experiments or establish universal rankings.",
+    "C++ and Rust random generators and polygon preprocessing differ; golden agreement covers the retained deterministic kernels.",
+    "FITS/GCDH reject continuous rotations, reflections, nonzero clearances, disconnected multipolygons, material quality conditions and warm starts.",
+    "WASM compilation is checked; browser execution and Windows/macOS native runtime are not exercised.",
+    "Clippy reports three unchanged warnings in baseline code; the WASM atomics warning also occurs on the baseline."
+  ],
+  "pending_work": [],
+  "blocking_issues": []
+}
