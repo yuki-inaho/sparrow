@@ -1,0 +1,29 @@
+{
+  "valid": true,
+  "errors": [],
+  "items": 12,
+  "length": 37.5,
+  "width": 40.0,
+  "vector_area": 1199.7600319026988,
+  "density": 0.7998400212684659,
+  "maximum_overlap_area": 0.0,
+  "maximum_outside_area": 0.0,
+  "relative_tolerance": 2e-06,
+  "absolute_area_tolerance": 0.0,
+  "coordinate_tolerance": 7.999999999999999e-05,
+  "raster": {
+    "valid": true,
+    "overlapping_cells": 0,
+    "outside_cells": 0,
+    "resolution": 2,
+    "occupied_cells": 5181,
+    "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+  },
+  "input_matches_expected": true,
+  "physical_input_sha256": "b5de6317f37472831023b64220459b8eeb2abd486565cbc3d464a63ecfaaf75e",
+  "paper_matches_external": true,
+  "expected_input_sha256": "0db0dab00d839869bd0b6f1512a60681b45652ee2793089cab19338caabb112a",
+  "output_sha256": "6fe2c8591e9a04421508f1832b40f6c4e18fe437af041dd0e3116ca19479c87a",
+  "paper_sha256": "191ec53e189d3d8d7d1eae0df7e62dc5ce69ad402227b24c8a5ac9f6d5907f84",
+  "validator": "Shapely 2.1.2 / GEOS 3.13.1"
+}

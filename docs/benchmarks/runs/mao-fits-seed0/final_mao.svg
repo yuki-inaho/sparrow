@@ -1,0 +1,36 @@
+<svg aria-label="fits packing of mao" role="img" viewBox="-0.39999998 -0.39999998 32.39675 40.8" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<path d="M0.15686275,1.8039216 L7.4980392,1.772549 L11.403921,0.32941177 L13.427451,0.6901961 L14.588235,0.7372549 L16.454903,0 L17.207844,4.627451 L16.909803,6.211765 L0,6.3843136 L0.15686275,1.8039216 z" fill-rule="evenodd" id="item_0"/>
+<path d="M0,0 L4.956863,0.03137255 L4.956863,4.2980394 L0,4.3137255 L0,0 z" fill-rule="evenodd" id="item_1"/>
+<path d="M0,0.015686275 L3.7490196,0 L3.7960784,1.254902 L0,1.2235295 L0,0.015686275 z" fill-rule="evenodd" id="item_2"/>
+<path d="M0,4.8627453 L0,1.8666667 L6.0235295,0 L6.0235295,1.0980393 L11.905882,1.082353 L11.890196,4.8627453 L0,4.8627453 z" fill-rule="evenodd" id="item_3"/>
+<path d="M0,3.9529412 L0,1.1764706 L2.3529413,0 L2.3215687,2.745098 L0,3.9529412 z" fill-rule="evenodd" id="item_4"/>
+<path d="M13.364706,6.462745 L7.890196,6.4941177 L6.070588,7.0745096 L5.5686274,7.9215684 L4.7058825,7.0745096 L0.7058824,5.098039 L0,3.4666667 L0,2.4156864 L0.8627451,0.83137256 L2.27451,0.2509804 L5.1607842,0.39215687 L6.3843136,0.54901963 L8.454902,0.59607846 L9.364706,0.8 L10.478432,0.3137255 L11.545098,0 L12.298039,0.047058824 L13.317647,3.0431373 L13.364706,6.462745 z" fill-rule="evenodd" id="item_5"/>
+<path d="M0,3.6392157 L12.972549,0 L14.023529,0.3137255 L15.294118,4.047059 L17.207844,4.0784316 L15.733334,7.8431373 L13.866667,7.262745 L13.254902,7.105882 L11.937255,7.6862745 L11.482353,8.580392 L10.886274,8.533334 L9.662745,7.4823527 L8.454902,6.4941177 L0,6.682353 L0,3.6392157 z" fill-rule="evenodd" id="item_6"/>
+<path d="M2.3686275,6.698039 L1.5215687,4.1725492 L0,4.062745 L1.1764706,0.4392157 L1.9764706,0.32941177 L2.9960785,0.95686275 L4.2509804,0.78431374 L4.956863,1.0039216 L5.6313725,0.15686275 L6.8392158,0.09411765 L6.9333334,0.6745098 L10.886274,1.1764706 L11.388235,0.65882355 L17.113726,0 L17.160784,3.309804 L16.203922,3.2627451 L15.482353,5.427451 L14.52549,6.1647058 L2.3686275,6.698039 z" fill-rule="evenodd" id="item_7"/>
+<path d="M0,0 L11.686275,0.3764706 L9.709804,3.0745099 L9.254902,4.329412 L8.188235,4.0784316 L0.09411765,4.4235296 L0,0 z" fill-rule="evenodd" id="item_8"/>
+</defs>
+<g stroke="#263442" stroke-width="0.027999999" transform="translate(0,40) scale(1,-1)">
+<rect fill="#f7f8fa" height="40" width="31.59675"/>
+<use fill="#76a8da" href="#item_0" transform="translate(27.274206,0) rotate(90)"/>
+<use fill="#d7a66b" href="#item_0" transform="translate(25.212437,33.24528) rotate(270)"/>
+<use fill="#88b58c" href="#item_1" transform="translate(4.3137255,34.34196) rotate(90)"/>
+<use fill="#bb95c8" href="#item_1" transform="translate(21.145243,22.33172) rotate(270)"/>
+<use fill="#e39593" href="#item_2" transform="translate(1.254902,0) rotate(90)"/>
+<use fill="#8ebfc4" href="#item_2" transform="translate(7.2609997,0) rotate(90)"/>
+<use fill="#76a8da" href="#item_2" transform="translate(7.870166,14.574884) rotate(90)"/>
+<use fill="#d7a66b" href="#item_2" transform="translate(1.254902,3.794902) rotate(90)"/>
+<use fill="#88b58c" href="#item_3" transform="translate(13.443137,26.684858) rotate(90)"/>
+<use fill="#bb95c8" href="#item_3" transform="translate(26.734005,11.905882) rotate(270)"/>
+<use fill="#e39593" href="#item_4" transform="translate(4.295488,36.04706) rotate(0)"/>
+<use fill="#8ebfc4" href="#item_4" transform="translate(26.57498,16.003138) rotate(270)"/>
+<use fill="#76a8da" href="#item_5" transform="translate(15.057443,2.10407) rotate(90)"/>
+<use fill="#d7a66b" href="#item_5" transform="translate(26.814388,22.33172) rotate(90)"/>
+<use fill="#88b58c" href="#item_6" transform="translate(8.580392,0) rotate(90)"/>
+<use fill="#bb95c8" href="#item_6" transform="translate(8.580392,17.207844) rotate(90)"/>
+<use fill="#e39593" href="#item_7" transform="translate(14.346175,17.492195) rotate(270)"/>
+<use fill="#8ebfc4" href="#item_7" transform="translate(20.06929,17.014074) rotate(90)"/>
+<use fill="#76a8da" href="#item_8" transform="translate(31.59675,39.998623) rotate(180)"/>
+<use fill="#d7a66b" href="#item_8" transform="translate(12.711993,15.406892) rotate(90)"/>
+</g>
+</svg>

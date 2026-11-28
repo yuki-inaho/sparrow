@@ -1,0 +1,845 @@
+{
+  "instance": {
+    "name": "fu",
+    "pieces": [
+      {
+        "angles": [
+          0.0,
+          90.0,
+          180.0,
+          270.0
+        ],
+        "holes": [],
+        "id": "0",
+        "vertices": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            10.525262832641602,
+            0.0
+          ],
+          [
+            10.525262832641602,
+            10.525262832641602
+          ],
+          [
+            0.0,
+            10.525262832641602
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "angles": [
+          0.0,
+          90.0,
+          180.0,
+          270.0
+        ],
+        "holes": [],
+        "id": "1",
+        "vertices": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            10.525262832641602,
+            0.0
+          ],
+          [
+            10.525262832641602,
+            10.525262832641602
+          ],
+          [
+            0.0,
+            10.525262832641602
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "angles": [
+          0.0,
+          90.0,
+          180.0,
+          270.0
+        ],
+        "holes": [],
+        "id": "2",
+        "vertices": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            14.735368728637695,
+            0.0
+          ],
+          [
+            14.735368728637695,
+            9.472737312316895
+          ],
+          [
+            0.0,
+            9.472737312316895
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "angles": [
+          0.0,
+          90.0,
+          180.0,
+          270.0
+        ],
+        "holes": [],
+        "id": "3",
+        "vertices": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            14.735368728637695,
+            0.0
+          ],
+          [
+            7.367684364318848,
+            7.367684364318848
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "angles": [
+          0.0,
+          90.0,
+          180.0,
+          270.0
+        ],
+        "holes": [],
+        "id": "4",
+        "vertices": [
+          [
+            0.0,
+            9.472737312316895
+          ],
+          [
+            0.0,
+            0.0
+          ],
+          [
+            14.735368728637695,
+            9.472737312316895
+          ],
+          [
+            0.0,
+            9.472737312316895
+          ]
+        ]
+      },
+      {
+        "angles": [
+          0.0,
+          90.0,
+          180.0,
+          270.0
+        ],
+        "holes": [],
+        "id": "5",
+        "vertices": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            14.735368728637695,
+            0.0
+          ],
+          [
+            14.735368728637695,
+            14.735368728637695
+          ],
+          [
+            0.0,
+            14.735368728637695
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "angles": [
+          0.0,
+          90.0,
+          180.0,
+          270.0
+        ],
+        "holes": [],
+        "id": "6",
+        "vertices": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            10.525262832641602,
+            4.2101054191589355
+          ],
+          [
+            10.525262832641602,
+            9.472737312316895
+          ],
+          [
+            0.0,
+            9.472737312316895
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "angles": [
+          0.0,
+          90.0,
+          180.0,
+          270.0
+        ],
+        "holes": [],
+        "id": "7",
+        "vertices": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            5.262631416320801,
+            0.0
+          ],
+          [
+            5.262631416320801,
+            9.472737312316895
+          ],
+          [
+            0.0,
+            9.472737312316895
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "angles": [
+          0.0,
+          90.0,
+          180.0,
+          270.0
+        ],
+        "holes": [],
+        "id": "8",
+        "vertices": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            14.735368728637695,
+            0.0
+          ],
+          [
+            14.735368728637695,
+            14.735368728637695
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "angles": [
+          0.0,
+          90.0,
+          180.0,
+          270.0
+        ],
+        "holes": [],
+        "id": "9",
+        "vertices": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            10.525262832641602,
+            0.0
+          ],
+          [
+            10.525262832641602,
+            10.525262832641602
+          ],
+          [
+            0.0,
+            14.735368728637695
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      {
+        "angles": [
+          0.0,
+          90.0,
+          180.0,
+          270.0
+        ],
+        "holes": [],
+        "id": "10",
+        "vertices": [
+          [
+            0.0,
+            8.420210838317871
+          ],
+          [
+            4.2101054191589355,
+            0.0
+          ],
+          [
+            8.420210838317871,
+            8.420210838317871
+          ],
+          [
+            0.0,
+            8.420210838317871
+          ]
+        ]
+      },
+      {
+        "angles": [
+          0.0,
+          90.0,
+          180.0,
+          270.0
+        ],
+        "holes": [],
+        "id": "11",
+        "vertices": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            14.735368728637695,
+            0.0
+          ],
+          [
+            7.367684364318848,
+            12.630315780639648
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    ],
+    "width": 40.0
+  },
+  "schema_version": 1,
+  "solution": {
+    "density": 0.8635500030740894,
+    "diagnostics": {
+      "accepted_moves": 2976,
+      "axis_budget_hits": 9,
+      "backend": "Rust",
+      "construction_seconds": 0.00167492,
+      "gls_calls": 1162,
+      "line_events": 5284498,
+      "line_searches": 168579,
+      "local_searches": 1162,
+      "max_weight": 21.0,
+      "neighbor_visits": 19787,
+      "nfp_build_seconds": 0.01166738700000001,
+      "nfp_builds": 518,
+      "nfp_cache_hits": 1479774,
+      "nfp_maximum_cover_distance": 0.0,
+      "nfp_precision": "geo/i_overlay adaptive integer overlay; whole-cell coverage checked; explicit outward cover if needed",
+      "optimization_seconds": 2.000017848,
+      "penalty_evaluations": 9764612,
+      "rng": "Xoshiro256PlusPlus",
+      "shape_variants": 34,
+      "stop_reason": "time_budget",
+      "sweep_budget_hits": 0,
+      "validation": {
+        "area_tolerance": 3.5449975280862874e-7,
+        "coordinate_tolerance": 4e-7,
+        "maximum_overlap_area": 0.0,
+        "total_outside_area": 0.0,
+        "valid": true
+      },
+      "validation_seconds": 0.000160999,
+      "weight_updates": 1151
+    },
+    "elapsed_seconds": 2.001924173,
+    "initial_length": 41.94383646532174,
+    "initial_positions": [
+      {
+        "angle": 0.0,
+        "x": 14.735368728637695,
+        "y": 0.0
+      },
+      {
+        "angle": 0.0,
+        "x": 14.735368728637695,
+        "y": 10.525262832641602
+      },
+      {
+        "angle": 90.0,
+        "x": 25.260631561279297,
+        "y": 0.0
+      },
+      {
+        "angle": 90.0,
+        "x": 31.414572015248496,
+        "y": 25.264631271362305
+      },
+      {
+        "angle": 90.0,
+        "x": 0.0,
+        "y": 24.20810604095459
+      },
+      {
+        "angle": 0.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "angle": 90.0,
+        "x": 32.47109915300484,
+        "y": 14.735368728637695
+      },
+      {
+        "angle": 0.0,
+        "x": 34.73336887359619,
+        "y": 0.0
+      },
+      {
+        "angle": 0.0,
+        "x": 0.0,
+        "y": 14.735368728637695
+      },
+      {
+        "angle": 0.0,
+        "x": 21.94583632036324,
+        "y": 21.050525665283203
+      },
+      {
+        "angle": 0.0,
+        "x": 0.5236926078056952,
+        "y": 31.57978916168213
+      },
+      {
+        "angle": 90.0,
+        "x": 9.315520539723593,
+        "y": 25.264631271362305
+      }
+    ],
+    "length": 34.73336887359619,
+    "lower_bound": 29.99400079756747,
+    "method": "fits",
+    "positions": [
+      {
+        "angle": 180.0,
+        "x": 0.0,
+        "y": 18.342857911336157
+      },
+      {
+        "angle": 0.0,
+        "x": 24.20188426989332,
+        "y": 14.761366107383015
+      },
+      {
+        "angle": 90.0,
+        "x": 14.729146957576427,
+        "y": 25.260631561279297
+      },
+      {
+        "angle": 180.0,
+        "x": 19.998000144958496,
+        "y": 7.367684364318848
+      },
+      {
+        "angle": 0.0,
+        "x": 0.0,
+        "y": 30.527262687683105
+      },
+      {
+        "angle": 270.0,
+        "x": 0.0,
+        "y": 0.0
+      },
+      {
+        "angle": 0.0,
+        "x": 24.20188426989332,
+        "y": 30.527262687683105
+      },
+      {
+        "angle": 270.0,
+        "x": 25.216064627248777,
+        "y": 25.286628940024617
+      },
+      {
+        "angle": 0.0,
+        "x": 19.998000144958496,
+        "y": 0.0
+      },
+      {
+        "angle": 90.0,
+        "x": 9.083866782391084,
+        "y": 14.735368728637695
+      },
+      {
+        "angle": 270.0,
+        "x": 4.69973796746757,
+        "y": 27.57077775740584
+      },
+      {
+        "angle": 270.0,
+        "x": 14.735368728637695,
+        "y": 0.0
+      }
+    ],
+    "preparation_seconds": 0.000059909,
+    "search_seconds": 2.0016927680000003,
+    "trace": [
+      {
+        "best_length": 41.94383646532174,
+        "elapsed_seconds": 0.00173546,
+        "feasible": true,
+        "iteration": 0,
+        "overlap": 0.0,
+        "trial_length": 41.94383646532174
+      },
+      {
+        "best_length": 41.1049597360153,
+        "elapsed_seconds": 0.002691572,
+        "feasible": true,
+        "iteration": 1,
+        "overlap": 0.0,
+        "trial_length": 41.1049597360153
+      },
+      {
+        "best_length": 40.282860541294994,
+        "elapsed_seconds": 0.009146708,
+        "feasible": true,
+        "iteration": 2,
+        "overlap": 0.0,
+        "trial_length": 40.282860541294994
+      },
+      {
+        "best_length": 39.477203330469095,
+        "elapsed_seconds": 0.033278072,
+        "feasible": true,
+        "iteration": 3,
+        "overlap": 0.0,
+        "trial_length": 39.477203330469095
+      },
+      {
+        "best_length": 39.477203330469095,
+        "elapsed_seconds": 0.081382726,
+        "feasible": false,
+        "iteration": 4,
+        "overlap": 0.2558155057325706,
+        "trial_length": 38.687659263859715
+      },
+      {
+        "best_length": 39.477203330469095,
+        "elapsed_seconds": 0.118171887,
+        "feasible": false,
+        "iteration": 5,
+        "overlap": 0.06237720941327751,
+        "trial_length": 38.88109756017901
+      },
+      {
+        "best_length": 38.943474769592285,
+        "elapsed_seconds": 0.118460056,
+        "feasible": true,
+        "iteration": 6,
+        "overlap": 0.0,
+        "trial_length": 39.0755030479799
+      },
+      {
+        "best_length": 38.16460527420044,
+        "elapsed_seconds": 0.150268202,
+        "feasible": true,
+        "iteration": 7,
+        "overlap": 0.0,
+        "trial_length": 38.16460527420044
+      },
+      {
+        "best_length": 37.40131316871643,
+        "elapsed_seconds": 0.185277448,
+        "feasible": true,
+        "iteration": 8,
+        "overlap": 0.0,
+        "trial_length": 37.40131316871643
+      },
+      {
+        "best_length": 37.40131316871643,
+        "elapsed_seconds": 0.240734151,
+        "feasible": false,
+        "iteration": 9,
+        "overlap": 0.18113520616913092,
+        "trial_length": 36.6532869053421
+      },
+      {
+        "best_length": 36.83442211151123,
+        "elapsed_seconds": 0.246685609,
+        "feasible": true,
+        "iteration": 10,
+        "overlap": 0.0,
+        "trial_length": 36.83655333986881
+      },
+      {
+        "best_length": 36.097733669281006,
+        "elapsed_seconds": 0.300944692,
+        "feasible": true,
+        "iteration": 11,
+        "overlap": 0.0,
+        "trial_length": 36.097733669281006
+      },
+      {
+        "best_length": 36.097733669281006,
+        "elapsed_seconds": 0.355774813,
+        "feasible": false,
+        "iteration": 12,
+        "overlap": 0.017440467084636424,
+        "trial_length": 35.37577899589539
+      },
+      {
+        "best_length": 35.40567693882405,
+        "elapsed_seconds": 0.363128856,
+        "feasible": true,
+        "iteration": 13,
+        "overlap": 0.0,
+        "trial_length": 35.55265789087486
+      },
+      {
+        "best_length": 35.40567693882405,
+        "elapsed_seconds": 0.443943477,
+        "feasible": false,
+        "iteration": 14,
+        "overlap": 3.023798646114523,
+        "trial_length": 34.69756340004757
+      },
+      {
+        "best_length": 35.40567693882405,
+        "elapsed_seconds": 0.532405206,
+        "feasible": false,
+        "iteration": 15,
+        "overlap": 1.1030507755053112,
+        "trial_length": 34.87105121704781
+      },
+      {
+        "best_length": 35.04540647313304,
+        "elapsed_seconds": 0.593139676,
+        "feasible": true,
+        "iteration": 16,
+        "overlap": 0.0,
+        "trial_length": 35.04540647313304
+      },
+      {
+        "best_length": 35.04540647313304,
+        "elapsed_seconds": 0.670750804,
+        "feasible": false,
+        "iteration": 17,
+        "overlap": 0.6371921891084549,
+        "trial_length": 34.34449834367038
+      },
+      {
+        "best_length": 35.04540647313304,
+        "elapsed_seconds": 0.738426933,
+        "feasible": false,
+        "iteration": 18,
+        "overlap": 0.35507666382434255,
+        "trial_length": 34.51622083538873
+      },
+      {
+        "best_length": 35.04540647313304,
+        "elapsed_seconds": 0.801132803,
+        "feasible": false,
+        "iteration": 19,
+        "overlap": 0.06921739664838356,
+        "trial_length": 34.68880193956567
+      },
+      {
+        "best_length": 34.73336887359619,
+        "elapsed_seconds": 0.808550671,
+        "feasible": true,
+        "iteration": 20,
+        "overlap": 0.0,
+        "trial_length": 34.862245949263496
+      },
+      {
+        "best_length": 34.73336887359619,
+        "elapsed_seconds": 0.879249203,
+        "feasible": false,
+        "iteration": 21,
+        "overlap": 2.153122514062166,
+        "trial_length": 34.03870149612427
+      },
+      {
+        "best_length": 34.73336887359619,
+        "elapsed_seconds": 0.939162782,
+        "feasible": false,
+        "iteration": 22,
+        "overlap": 0.5228073241737192,
+        "trial_length": 34.20889500360489
+      },
+      {
+        "best_length": 34.73336887359619,
+        "elapsed_seconds": 0.996956289,
+        "feasible": false,
+        "iteration": 23,
+        "overlap": 0.35176284915569767,
+        "trial_length": 34.37993947862291
+      },
+      {
+        "best_length": 34.73336887359619,
+        "elapsed_seconds": 1.050462543,
+        "feasible": false,
+        "iteration": 24,
+        "overlap": 0.18152969758017434,
+        "trial_length": 34.55183917601602
+      },
+      {
+        "best_length": 34.73336887359619,
+        "elapsed_seconds": 1.101841083,
+        "feasible": false,
+        "iteration": 25,
+        "overlap": 0.007103955882513446,
+        "trial_length": 34.72459837189609
+      },
+      {
+        "best_length": 34.73336887359619,
+        "elapsed_seconds": 1.211307228,
+        "feasible": false,
+        "iteration": 26,
+        "overlap": 2.084423005676161,
+        "trial_length": 34.03870149612427
+      },
+      {
+        "best_length": 34.73336887359619,
+        "elapsed_seconds": 1.316428254,
+        "feasible": false,
+        "iteration": 27,
+        "overlap": 1.7780746675375845,
+        "trial_length": 34.20889500360489
+      },
+      {
+        "best_length": 34.73336887359619,
+        "elapsed_seconds": 1.425973146,
+        "feasible": false,
+        "iteration": 28,
+        "overlap": 1.470194587708317,
+        "trial_length": 34.37993947862291
+      },
+      {
+        "best_length": 34.73336887359619,
+        "elapsed_seconds": 1.482918852,
+        "feasible": false,
+        "iteration": 29,
+        "overlap": 1.2340552179048814,
+        "trial_length": 34.55183917601602
+      },
+      {
+        "best_length": 34.73336887359619,
+        "elapsed_seconds": 1.554351926,
+        "feasible": false,
+        "iteration": 30,
+        "overlap": 1.0612960220248056,
+        "trial_length": 34.72459837189609
+      },
+      {
+        "best_length": 34.73336887359619,
+        "elapsed_seconds": 1.654643658,
+        "feasible": false,
+        "iteration": 31,
+        "overlap": 4.332124715104916,
+        "trial_length": 34.03870149612427
+      },
+      {
+        "best_length": 34.73336887359619,
+        "elapsed_seconds": 1.7271774180000001,
+        "feasible": false,
+        "iteration": 32,
+        "overlap": 0.6161583227026513,
+        "trial_length": 34.20889500360489
+      },
+      {
+        "best_length": 34.73336887359619,
+        "elapsed_seconds": 1.782578344,
+        "feasible": false,
+        "iteration": 33,
+        "overlap": 0.4496216906674917,
+        "trial_length": 34.37993947862291
+      },
+      {
+        "best_length": 34.73336887359619,
+        "elapsed_seconds": 1.858855039,
+        "feasible": false,
+        "iteration": 34,
+        "overlap": 0.3052071049899219,
+        "trial_length": 34.55183917601602
+      },
+      {
+        "best_length": 34.73336887359619,
+        "elapsed_seconds": 1.916956233,
+        "feasible": false,
+        "iteration": 35,
+        "overlap": 0.15467428547311002,
+        "trial_length": 34.72459837189609
+      },
+      {
+        "best_length": 34.73336887359619,
+        "elapsed_seconds": 1.996675285,
+        "feasible": false,
+        "iteration": 36,
+        "overlap": 2.66917053408093,
+        "trial_length": 34.03870149612427
+      },
+      {
+        "best_length": 34.73336887359619,
+        "elapsed_seconds": 2.001752007,
+        "feasible": false,
+        "iteration": 37,
+        "overlap": 2.4989770266003113,
+        "trial_length": 34.20889500360489
+      }
+    ]
+  }
+}

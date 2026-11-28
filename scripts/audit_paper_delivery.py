@@ -94,7 +94,11 @@ def statistics(values):
     mean = math.fsum(values) / count
     middle = count // 2
     median = ordered[middle] if count % 2 else (ordered[middle - 1] + ordered[middle]) / 2
-    deviation = (math.sqrt(math.fsum((value - mean) ** 2 for value in values) / (count - 1))
+    # Center differences before computing variance so identical large values
+    # have exactly zero deviation, even if sum(values) / n rounds by one ULP.
+    differences = [value - values[0] for value in values]
+    difference_mean = math.fsum(differences) / count
+    deviation = (math.sqrt(math.fsum((value - difference_mean) ** 2 for value in differences) / (count - 1))
                  if count > 1 else 0.0)
     return {"mean": mean, "median": median, "minimum": ordered[0],
             "maximum": ordered[-1], "sample_stddev": deviation}
@@ -148,7 +152,7 @@ class Audit:
             result = operation()
             self.sections.append({"id": name, "passed": True, "details": result})
             return result
-        except (OSError, ValueError, KeyError, TypeError, AttributeError, OverflowError) as error:
+        except (OSError, ValueError, KeyError, IndexError, TypeError, AttributeError, OverflowError) as error:
             self.sections.append({"id": name, "passed": False, "error": str(error)})
             return None
 
@@ -270,6 +274,7 @@ def verify_build(audit, policy, protocol):
     reference = build["receipt"]
     if isinstance(reference, str):
         reference = {"path": reference, "sha256": build["receipt_sha256"]}
+    require(environment["build_receipt"] == reference["path"], "Environment build receipt differs")
     audit.hashed(reference)
     receipt = verify_recorded_receipt(audit, reference["path"], "release-build")
     require(receipt["argv"] == build["command"], "Build command does not match execution receipt")
@@ -373,7 +378,9 @@ def verify_trial(audit, row, item, variant, protocol, contract):
             f"{trial_id}: independent validator identity missing")
     for key in ("length", "density", "maximum_overlap_area", "maximum_outside_area"):
         close(row[key], validation[key], f"{trial_id}: retained {key}")
-    close(solution["strip_width"], validation["length"], f"{trial_id}: saved length")
+    # The JSON serializer emits a short f32-roundtripping decimal. The
+    # independent validator reports the exact reconstructed f32 value in f64.
+    close(f32(solution["strip_width"]), validation["length"], f"{trial_id}: saved f32 length")
     close(metrics["length"], validation["length"], f"{trial_id}: f32/f64 length", relative=2e-6)
     close(validation["density"], validation["vector_area"] / (validation["width"] * validation["length"]),
           f"{trial_id}: independently computed density")
@@ -483,6 +490,38 @@ def verify_aggregates(audit, policy, records):
     return {"groups": 15, "raw_trials": len(records), "statistics": "independently recomputed"}
 
 
+def verify_terminal_layout(output, fixture):
+    """Recheck the retained four-diamond fixture analytically, without GEOS."""
+    instance = output.get("instance", output)
+    require(instance_identity(instance) == instance_identity(fixture), "Terminal embedded input changed")
+    solution = output["solution"]
+    length, height = solution["strip_width"], instance["strip_height"]
+    require(finite(length) and length > 0, "Invalid terminal strip length")
+    placed = solution["layout"]["placed_items"]
+    require(len(placed) == 4 and all(piece["item_id"] == 17 for piece in placed),
+            "Terminal output lost IDs or physical pieces")
+    tolerance = 1e-5
+    centers = []
+    for piece in placed:
+        pose = piece["transformation"]
+        angle = pose["rotation"]
+        require(finite(angle) and all(finite(value) for value in pose["translation"]),
+                "Nonfinite terminal placement")
+        require(not pose.get("reflected", False)
+                and min(angle % 180, 180 - angle % 180) <= 1e-4,
+                "Unauthorized terminal orientation")
+        sine, cosine = math.sin(math.radians(angle)), math.cos(math.radians(angle))
+        x, y = cosine - sine + pose["translation"][0], sine + cosine + pose["translation"][1]
+        require(1 - tolerance <= x <= length - 1 + tolerance
+                and 1 - tolerance <= y <= height - 1 + tolerance,
+                "Retained terminal diamond protrudes outside the strip")
+        centers.append((x, y))
+    for index, first in enumerate(centers):
+        for second in centers[index + 1:]:
+            require(abs(first[0] - second[0]) + abs(first[1] - second[1]) >= 2 - tolerance,
+                    "Retained terminal diamonds overlap")
+
+
 def verify_terminal(audit, policy):
     plan = audit.read(policy["audit_contract"]["terminal_plan"])
     audit.hashed(plan["script"])
@@ -498,7 +537,8 @@ def verify_terminal(audit, policy):
     directory = Path(plan["output_directory"])
     fixture = audit.file(directory / "input.json")
     require(digest(fixture) == report["fixture_sha256"], "Terminal fixture changed")
-    require(audit.read(directory / "input.json")["strip_height"] == plan["fixture"]["strip_height"],
+    fixture_data = audit.read(directory / "input.json")
+    require(fixture_data["strip_height"] == plan["fixture"]["strip_height"],
             "Terminal fixture differs from the common-height plan")
     for case, expected in zip(cases, plan["cases"], strict=True):
         require(case["status"] == "passed" and case["exit_code"] == 0
@@ -518,7 +558,7 @@ def verify_terminal(audit, policy):
                 and metrics["candidate_mode"] == expected["candidate_mode"],
                 f"Terminal selected solver did not reach metrics: {case['name']}")
         output = audit.read(stem.with_suffix(".json"))
-        require(len(output["solution"]["layout"]["placed_items"]) == 4, "Terminal output lost pieces")
+        verify_terminal_layout(output, fixture_data)
         close(case["length"], output["solution"]["strip_width"], "Terminal saved length")
         audit.file(stem.with_suffix(".svg"))
         if expected["algorithm"] != "sparrow":
@@ -533,7 +573,10 @@ def heading_slug(text):
 
 def verify_documentation(audit, policy):
     links = 0
-    for relative in policy["audit_contract"]["documentation_paths"]:
+    required_paths = set(policy["audit_contract"]["documentation_paths"])
+    required_paths.update(str(path.relative_to(audit.root))
+                          for path in (audit.root / "docs").rglob("*.md"))
+    for relative in sorted(required_paths):
         source = audit.file(relative)
         contents = source.read_text()
         require(contents.count(chr(96) * 3) % 2 == 0 and contents.count("$$") % 2 == 0,
@@ -572,10 +615,23 @@ def verify_retained_checks(audit, policy):
     retained = audit.read(policy["audit_contract"]["retained_checks"])
     require(retained["schema"] == "paper-retained-checks/1", "Wrong retained-check evidence schema")
     require(retained["not_a_recorded_check_receipt"] is True, "Manual evidence mislabeled as process receipt")
+    required = {"workspace-tests", "terminal-unit-tests", "workspace-clippy", "changed-source-format",
+                "original-cpp-regeneration", "boundary-regression-audit", "independent-validator-contract",
+                "comparison-runner-contract", "comparison-fault-injection"}
+    require({check["id"] for check in retained["checks"]} == required
+            and len(retained["checks"]) == len(required), "Retained quality-check coverage differs")
     for check in retained["checks"]:
         audit.hashed(check["sanitized_log"], allow_empty=True)
         require(check["exit_code"] == 0 and check["exit_code_source"] == "parent_confirmed_visible_tool_history",
                 f"Unverified retained exit code: {check['id']}")
+    golden = retained["golden_section_comparison"]
+    require(golden["all_equal"] is True, "Historical C++ regeneration did not match")
+    tracked = audit.read(audit.hashed(golden["tracked_fixture"]).relative_to(audit.root))
+    regenerated = audit.read(audit.hashed(golden["regenerated"]).relative_to(audit.root))
+    require(golden["sections"] == ["source_sha256", "continuous_geometry", "continuous_lines", "raster_geometry", "raster_lines"],
+            "Historical golden comparison omitted a numeric section")
+    require(all(tracked[key] == regenerated[key] for key in golden["sections"]),
+            "Regenerated C++ values differ from the tracked golden fixture")
     return {"historical_checks": len(retained["checks"]), "method": "log review; no tests rerun by this audit"}
 
 
@@ -603,6 +659,8 @@ def self_test():
     require(instance_identity(sample) != instance_identity(copied), "Demand mutation was missed")
     cases += 2
     require(heading_slug("元C++から生成した期待値") == "元cから生成した期待値", "Heading anchor self-test failed")
+    cases += 1
+    close(f32(34.649445), 34.649444580078125, "Short decimal f32 round trip")
     cases += 1
     with tempfile.TemporaryDirectory(prefix="paper-delivery-audit-") as directory:
         audit = Audit(Path(directory))

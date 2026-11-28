@@ -82,7 +82,13 @@
   "required_checks": [
     {
       "id": "benchmark-comparison",
-      "status": "pending_execution_or_lead_verified_receipt"
+      "status": "executed_passed_pending_lead_acceptance",
+      "receipt": {
+        "path": "docs/verification/benchmark-01.json",
+        "sha256": "61d4388ea94bced63661050c82c53307b1ee94505dcc109ecbbca20656d9d66e"
+      },
+      "observed_trials": 45,
+      "observed_valid_trials": 45
     },
     {
       "id": "terminal-interaction",
@@ -104,12 +110,13 @@
     "remote_commits": [
       "f1ae16b4107686bf85107a78545f50911bc4dca8",
       "3557accd969876597a1e4f243611e2a9df2ad39c",
-      "058bda85c4faef455e30d015718098ab1d0c5481"
+      "058bda85c4faef455e30d015718098ab1d0c5481",
+      "3bea64e48e315dcf58d3beae327e46dff15b58fe"
     ],
     "verification_method": "Root confirmed GitHub API updates and git fetch; child did not publish."
   },
   "pending_work": [
-    "Retain and validate all 45 formal comparison trials and their aggregates.",
+    "Lead accepts the completed 45 comparison trials, their retained artifacts and independently reaggregated results.",
     "Run final-evidence-check with the process recorder against the final artifacts.",
     "Lead accepts each DoD, artifact and required execution using current hashes.",
     "Finalize workdoc and acceptance records before constructing final completion state.",
@@ -123,5 +130,36 @@
     "sha256": "d911efdd7ba60c99482e3a60026e3fb82fe0d75c629fd37cf22fa55f24901909",
     "actual_exit_code": 1,
     "scope": "Before formal measurement: expected missing trials, environment and results. Completed fixed policy, terminal, golden and retained-check sections passed. Not a final acceptance."
+  },
+  "updated_at_utc": "2026-11-28T10:50:15.771523+00:00",
+  "observed_quality_counts": {
+    "workspace_rust_tests": 48,
+    "terminal_unit_tests": 17,
+    "independent_validator_contract_tests": 21,
+    "comparison_runner_contract_tests": 12,
+    "measurement_fault_injection_checks": 13,
+    "terminal_interaction_cases": 9,
+    "saved_terminal_layouts": 8,
+    "formal_benchmark_trials": 45,
+    "formal_benchmark_valid_trials": 45
+  },
+  "formal_measurement_start": {
+    "source_commit": "3bea64e48e315dcf58d3beae327e46dff15b58fe",
+    "origin": "parent_confirmed_visible_context",
+    "source_dirty_note": "Root confirmed a clean git status immediately before the recorded-check wrapper. The wrapper creates untracked receipt/stdout/stderr files before the child starts, so environment.source_dirty may be true without any changed Rust source. Rust implementation remains identical to 058bda85c4faef455e30d015718098ab1d0c5481."
+  },
+  "read_only_audit_preview": {
+    "exit_code": 0,
+    "all_pass": true,
+    "successful_sections": 55,
+    "verified_files": 338,
+    "tool_output_ref": "functions.exec output chunk ebf52d",
+    "not_a_recorded_check_receipt": true,
+    "scope": "A read-only preview of the actual retained 45 trials; final recorded evidence check remains pending until interpretation and figures are ready."
+  },
+  "additional_measurement_review": {
+    "path": "docs/verification/measurement-review.json",
+    "sha256": "f3b9af4e2d442a0e7ec06ca15ebd136979a7d3746e5523126c3e934fd2d68059",
+    "status": "retained_for_lead_acceptance"
   }
 }

@@ -1,0 +1,4097 @@
+[
+  {
+    "trial_id": "fu-sparrow-seed0",
+    "instance": "fu",
+    "variant": "sparrow",
+    "algorithm": "sparrow",
+    "seed": 0,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/fu.json",
+      "--algorithm",
+      "sparrow",
+      "-s",
+      "0",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/fu-sparrow-seed0"
+    ],
+    "wall_seconds": 2.1902048449992435,
+    "exit_code": 0,
+    "validation_seconds": 0.0038787249995948514,
+    "preparation_seconds": 0.011890898,
+    "search_seconds": 2.172370633,
+    "construction_seconds": 0.002860291,
+    "optimization_seconds": 2.1695103419999997,
+    "length": 34.649444580078125,
+    "density": 0.8656416043913349,
+    "original_unit_length": 32.92026404830932,
+    "solver_elapsed_seconds": 2.184261912,
+    "effective_configuration": {
+      "compression_seconds": 0.400000006,
+      "compression_workers": 1,
+      "exploration_seconds": 1.6000000239999999,
+      "exploration_workers": 1,
+      "narrow_concavity_cutoff_ratio": [
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "poly_simpl_tolerance": 0.0010000000474974513
+    },
+    "optimization_overrun_seconds": 0.1695103419999997,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": null,
+    "solution_sha256": "2311e4b60aa5b77292d836ff5fd0944bafc66f5b7f797db534e5298e62192311",
+    "solution": "runs/fu-sparrow-seed0/final_fu.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/fu-sparrow-seed0/final_fu.json",
+        "sha256": "2311e4b60aa5b77292d836ff5fd0944bafc66f5b7f797db534e5298e62192311"
+      },
+      "metrics": {
+        "path": "runs/fu-sparrow-seed0/final_fu.metrics.json",
+        "sha256": "87fbbe53132db15a660edbad787bc71991f62a35c651f09ed9530f43b9672925"
+      },
+      "svg": {
+        "path": "runs/fu-sparrow-seed0/final_fu.svg",
+        "sha256": "429e0369b94fa99fad83603a4b7e0e78fda21f15494700d26e3a8c03ed49f272"
+      },
+      "validation": {
+        "path": "runs/fu-sparrow-seed0/validation.json",
+        "sha256": "1e1433e3f8e9ed4146c01de3a2367c2f2e0bdacec8db68cc7a1d7e80a0c79f6a"
+      }
+    }
+  },
+  {
+    "trial_id": "fu-fits-seed0",
+    "instance": "fu",
+    "variant": "fits",
+    "algorithm": "fits",
+    "seed": 0,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/fu.json",
+      "--algorithm",
+      "fits",
+      "-s",
+      "0",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/fu-fits-seed0",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64"
+    ],
+    "wall_seconds": 2.0140587240002787,
+    "exit_code": 0,
+    "validation_seconds": 0.010984616001223912,
+    "preparation_seconds": 5.4611e-05,
+    "search_seconds": 2.0011925010000002,
+    "construction_seconds": 0.001178792,
+    "optimization_seconds": 2.000013709,
+    "length": 34.733367919921875,
+    "density": 0.8635500267845876,
+    "original_unit_length": 32.99999919387817,
+    "solver_elapsed_seconds": 2.003534722,
+    "effective_configuration": {
+      "candidate_mode": "paper",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 0,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 1.3709000000083904e-05,
+    "maximum_overlap_area": 1.003767283691559e-05,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": null,
+    "solution_sha256": "82cc371e57c7d195b4ac0db1c05e69b61c20253c4f1f06eabbe8d61cc5887b39",
+    "solution": "runs/fu-fits-seed0/final_fu.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/fu-fits-seed0/final_fu.json",
+        "sha256": "82cc371e57c7d195b4ac0db1c05e69b61c20253c4f1f06eabbe8d61cc5887b39"
+      },
+      "metrics": {
+        "path": "runs/fu-fits-seed0/final_fu.metrics.json",
+        "sha256": "b8718fb71c61079a47c1bca0a01fe7d9754a20bf5074eb3bb2d7990ab8b50acb"
+      },
+      "paper": {
+        "path": "runs/fu-fits-seed0/final_fu.paper.json",
+        "sha256": "c8f7dd434af679401a7fd1537eab9a175578e36dcdf7ca8e761f25fb1202bb7a"
+      },
+      "svg": {
+        "path": "runs/fu-fits-seed0/final_fu.svg",
+        "sha256": "41f6919c0ad70ce406822c25f65830a9f7b5c0eb0e6d86e829e9ee8d7c474ac6"
+      },
+      "validation": {
+        "path": "runs/fu-fits-seed0/validation.json",
+        "sha256": "54379a0fdcd1b7f3c17f625b877bb8ce928e54715f2259d2482c644bb1245a4b"
+      }
+    }
+  },
+  {
+    "trial_id": "fu-gcdh-paper-seed0",
+    "instance": "fu",
+    "variant": "gcdh-paper",
+    "algorithm": "gcdh",
+    "seed": 0,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/fu.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "0",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/fu-gcdh-paper-seed0",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "paper",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.0302468159989076,
+    "exit_code": 0,
+    "validation_seconds": 0.0635858579989872,
+    "preparation_seconds": 0.000608124,
+    "search_seconds": 2.003803598,
+    "construction_seconds": 0.003346613,
+    "optimization_seconds": 2.000456985,
+    "length": 36.5,
+    "density": 0.8217534465086977,
+    "original_unit_length": 34.6784675,
+    "solver_elapsed_seconds": 2.010854488,
+    "effective_configuration": {
+      "candidate_mode": "paper",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 0,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.00045698500000002085,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 5171,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "1c9dd911fe556c4c53aea32d823ed0aafaa1228394d334b2604638e235b805f0",
+    "solution": "runs/fu-gcdh-paper-seed0/final_fu.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/fu-gcdh-paper-seed0/final_fu.json",
+        "sha256": "1c9dd911fe556c4c53aea32d823ed0aafaa1228394d334b2604638e235b805f0"
+      },
+      "metrics": {
+        "path": "runs/fu-gcdh-paper-seed0/final_fu.metrics.json",
+        "sha256": "f497243890a606e282b7a76c712285e3630962f8a90de3e1082e5b0dc26e1c62"
+      },
+      "paper": {
+        "path": "runs/fu-gcdh-paper-seed0/final_fu.paper.json",
+        "sha256": "f725c11b8f6b7cb917698ebf5cef3292ea09b1487490644ef8d5e38f1468289f"
+      },
+      "svg": {
+        "path": "runs/fu-gcdh-paper-seed0/final_fu.svg",
+        "sha256": "fdcb2cc6a24c579ea19654ce7c0922bc8ccde835b3c6cb82dcf0b2314d5e57ea"
+      },
+      "validation": {
+        "path": "runs/fu-gcdh-paper-seed0/validation.json",
+        "sha256": "0f7b88b7a7035629a4037b0f40cb965579b3b0788d1c2d87357b4b3345e391e2"
+      }
+    }
+  },
+  {
+    "trial_id": "fu-gcdh-exact-seed0",
+    "instance": "fu",
+    "variant": "gcdh-exact",
+    "algorithm": "gcdh",
+    "seed": 0,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/fu.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "0",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/fu-gcdh-exact-seed0",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "exact",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.0311446850009816,
+    "exit_code": 0,
+    "validation_seconds": 0.05534520000037446,
+    "preparation_seconds": 0.000496579,
+    "search_seconds": 2.002252823,
+    "construction_seconds": 0.002224506,
+    "optimization_seconds": 2.000028317,
+    "length": 37.0,
+    "density": 0.8106486702045261,
+    "original_unit_length": 35.153515,
+    "solver_elapsed_seconds": 2.011153403,
+    "effective_configuration": {
+      "candidate_mode": "exact",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 0,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 2.8316999999944414e-05,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 5185,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "2bf7c7474aa9df93b3024e040fa76893d03bd254e37e8e73d88edb12bfc010c0",
+    "solution": "runs/fu-gcdh-exact-seed0/final_fu.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/fu-gcdh-exact-seed0/final_fu.json",
+        "sha256": "2bf7c7474aa9df93b3024e040fa76893d03bd254e37e8e73d88edb12bfc010c0"
+      },
+      "metrics": {
+        "path": "runs/fu-gcdh-exact-seed0/final_fu.metrics.json",
+        "sha256": "f2354bdd9c1b04af9413f416943252c1ca1f9e50d7537dc028cbdb308f309234"
+      },
+      "paper": {
+        "path": "runs/fu-gcdh-exact-seed0/final_fu.paper.json",
+        "sha256": "5c17c5ffd3319ab7114e96317d346f14c7c80eb3534d4a1a4af99b62810fa17b"
+      },
+      "svg": {
+        "path": "runs/fu-gcdh-exact-seed0/final_fu.svg",
+        "sha256": "c837adb6e8be4692d4eddd4202b81fa54e63f9d766e74b8d4389bb536bee34d1"
+      },
+      "validation": {
+        "path": "runs/fu-gcdh-exact-seed0/validation.json",
+        "sha256": "5583d919a19c1054478a090db73f31b9b51b81c6e859da0c684463f8bc16e444"
+      }
+    }
+  },
+  {
+    "trial_id": "fu-gcdh-full-seed0",
+    "instance": "fu",
+    "variant": "gcdh-full",
+    "algorithm": "gcdh",
+    "seed": 0,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/fu.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "0",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/fu-gcdh-full-seed0",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "full",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.0636904090006283,
+    "exit_code": 0,
+    "validation_seconds": 0.3590648939989478,
+    "preparation_seconds": 0.000642975,
+    "search_seconds": 2.003425211,
+    "construction_seconds": 0.00333099,
+    "optimization_seconds": 2.0000942210000003,
+    "length": 36.0,
+    "density": 0.8331666888213186,
+    "original_unit_length": 34.203419999999994,
+    "solver_elapsed_seconds": 2.026500758,
+    "effective_configuration": {
+      "candidate_mode": "full",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 0,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 9.42210000003385e-05,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 5177,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "345e80d269ab302c06d62d11fd8fee83418b877816d76c0485f2c5b8d5f4a090",
+    "solution": "runs/fu-gcdh-full-seed0/final_fu.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/fu-gcdh-full-seed0/final_fu.json",
+        "sha256": "345e80d269ab302c06d62d11fd8fee83418b877816d76c0485f2c5b8d5f4a090"
+      },
+      "metrics": {
+        "path": "runs/fu-gcdh-full-seed0/final_fu.metrics.json",
+        "sha256": "95c682b8ae2cfed4aaeaa51aa7d45f8f71f883ed337bd20e8a19e677455cbaca"
+      },
+      "paper": {
+        "path": "runs/fu-gcdh-full-seed0/final_fu.paper.json",
+        "sha256": "434f9b5868c8c2fedd7cfa57183c651d0fff74e55dc871d19c7baac44bc0316a"
+      },
+      "svg": {
+        "path": "runs/fu-gcdh-full-seed0/final_fu.svg",
+        "sha256": "3f7851ef8f6f70639089192235a8f5f0ed33e72681482aed51a792f6f36935d5"
+      },
+      "validation": {
+        "path": "runs/fu-gcdh-full-seed0/validation.json",
+        "sha256": "ab979bc54672328a082d579d03165f4e9232e7cd9794cf0037bdfb59fa404305"
+      }
+    }
+  },
+  {
+    "trial_id": "mao-sparrow-seed0",
+    "instance": "mao",
+    "variant": "sparrow",
+    "algorithm": "sparrow",
+    "seed": 0,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/mao.json",
+      "--algorithm",
+      "sparrow",
+      "-s",
+      "0",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/mao-sparrow-seed0"
+    ],
+    "wall_seconds": 2.273303785999815,
+    "exit_code": 0,
+    "validation_seconds": 0.029838910000762553,
+    "preparation_seconds": 0.008889172,
+    "search_seconds": 2.223595548,
+    "construction_seconds": 0.007486097,
+    "optimization_seconds": 2.216109451,
+    "length": 28.849199295043945,
+    "density": 0.801445407492302,
+    "original_unit_length": 1839.1364550590515,
+    "solver_elapsed_seconds": 2.232578249,
+    "effective_configuration": {
+      "compression_seconds": 0.400000006,
+      "compression_workers": 1,
+      "exploration_seconds": 1.6000000239999999,
+      "exploration_workers": 1,
+      "narrow_concavity_cutoff_ratio": [
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "poly_simpl_tolerance": 0.0010000000474974513
+    },
+    "optimization_overrun_seconds": 0.2161094509999999,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": null,
+    "solution_sha256": "6835741762d246c0af8b1e3d697fbcc2ad7725c05c41ca81b3ad2f129443706c",
+    "solution": "runs/mao-sparrow-seed0/final_mao.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/mao-sparrow-seed0/final_mao.json",
+        "sha256": "6835741762d246c0af8b1e3d697fbcc2ad7725c05c41ca81b3ad2f129443706c"
+      },
+      "metrics": {
+        "path": "runs/mao-sparrow-seed0/final_mao.metrics.json",
+        "sha256": "911f54b1a1bfbbfe1d6a29d38e65aa0c98e2319f09ab26292114d01c058422ce"
+      },
+      "svg": {
+        "path": "runs/mao-sparrow-seed0/final_mao.svg",
+        "sha256": "90898e443b7e2814eb7baf41fa2f824ce99fcd6687fd796fd5ff317646e5c0e7"
+      },
+      "validation": {
+        "path": "runs/mao-sparrow-seed0/validation.json",
+        "sha256": "a49b6ca273e1d3fc0b957ae2809f8e3c79ac41a3201793aa247056e428a83fc0"
+      }
+    }
+  },
+  {
+    "trial_id": "mao-fits-seed0",
+    "instance": "mao",
+    "variant": "fits",
+    "algorithm": "fits",
+    "seed": 0,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/mao.json",
+      "--algorithm",
+      "fits",
+      "-s",
+      "0",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/mao-fits-seed0",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64"
+    ],
+    "wall_seconds": 2.2118370059997687,
+    "exit_code": 0,
+    "validation_seconds": 0.01755575300012424,
+    "preparation_seconds": 0.000373165,
+    "search_seconds": 2.191108217,
+    "construction_seconds": 0.186635934,
+    "optimization_seconds": 2.004472283,
+    "length": 31.596750259399414,
+    "density": 0.7317543131817825,
+    "original_unit_length": 2014.2928290367126,
+    "solver_elapsed_seconds": 2.194395984,
+    "effective_configuration": {
+      "candidate_mode": "paper",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 0,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.004472283000000132,
+    "maximum_overlap_area": 9.237711596367849e-12,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": null,
+    "solution_sha256": "2c159760fe74278f93d9a5e3287878f5b85142f97c0239ab36afff97776d7235",
+    "solution": "runs/mao-fits-seed0/final_mao.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/mao-fits-seed0/final_mao.json",
+        "sha256": "2c159760fe74278f93d9a5e3287878f5b85142f97c0239ab36afff97776d7235"
+      },
+      "metrics": {
+        "path": "runs/mao-fits-seed0/final_mao.metrics.json",
+        "sha256": "5b23d065b60d2f78558eb0f8e7d80e74c471d5873d35e86c799351a2704dd7ca"
+      },
+      "paper": {
+        "path": "runs/mao-fits-seed0/final_mao.paper.json",
+        "sha256": "1c14e2a5d19fa2163a52d685ae3b1147e644bf0946dc7f692f254c0ed93f023e"
+      },
+      "svg": {
+        "path": "runs/mao-fits-seed0/final_mao.svg",
+        "sha256": "7069f14415a4eacb3b9df5fe4087e66540e0065d89ffb8a7af626f8150bb2083"
+      },
+      "validation": {
+        "path": "runs/mao-fits-seed0/validation.json",
+        "sha256": "4ad676c6ae1f86c5a6565630bd999c0ab73055cecdf6a4507b43a6203ec5188a"
+      }
+    }
+  },
+  {
+    "trial_id": "mao-gcdh-paper-seed0",
+    "instance": "mao",
+    "variant": "gcdh-paper",
+    "algorithm": "gcdh",
+    "seed": 0,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/mao.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "0",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/mao-gcdh-paper-seed0",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "paper",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.0293429029989056,
+    "exit_code": 0,
+    "validation_seconds": 0.06284927399974549,
+    "preparation_seconds": 0.000642575,
+    "search_seconds": 2.00192392,
+    "construction_seconds": 0.001388063,
+    "optimization_seconds": 2.000535857,
+    "length": 31.0,
+    "density": 0.7458405898336493,
+    "original_unit_length": 1976.25,
+    "solver_elapsed_seconds": 2.007207283,
+    "effective_configuration": {
+      "candidate_mode": "paper",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 0,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.0005358570000000284,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 4213,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "77f8b9a343434bd0014432864880a51b6a6360a28b7fae43af6de751315fc354",
+    "solution": "runs/mao-gcdh-paper-seed0/final_mao.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/mao-gcdh-paper-seed0/final_mao.json",
+        "sha256": "77f8b9a343434bd0014432864880a51b6a6360a28b7fae43af6de751315fc354"
+      },
+      "metrics": {
+        "path": "runs/mao-gcdh-paper-seed0/final_mao.metrics.json",
+        "sha256": "6f0cb1eb6930cfc3eaa3e3a8a303f72a9311c97b1f77a62d86f03d28c24836af"
+      },
+      "paper": {
+        "path": "runs/mao-gcdh-paper-seed0/final_mao.paper.json",
+        "sha256": "7d0b9e95b835311f35071d3ab0911592225f9ad640432b3b3a58bffb765685d7"
+      },
+      "svg": {
+        "path": "runs/mao-gcdh-paper-seed0/final_mao.svg",
+        "sha256": "283e229a9a3e9480a6ab4db658917834543cf67e40e53e23a720cb304646ce81"
+      },
+      "validation": {
+        "path": "runs/mao-gcdh-paper-seed0/validation.json",
+        "sha256": "381ed3bfbfc8f15ea684a77b22061e21aa4fc95ccee9319b7f0bfbb6728a11ad"
+      }
+    }
+  },
+  {
+    "trial_id": "mao-gcdh-exact-seed0",
+    "instance": "mao",
+    "variant": "gcdh-exact",
+    "algorithm": "gcdh",
+    "seed": 0,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/mao.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "0",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/mao-gcdh-exact-seed0",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "exact",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.033957040999667,
+    "exit_code": 0,
+    "validation_seconds": 0.0943071659985435,
+    "preparation_seconds": 0.00053166,
+    "search_seconds": 2.001395256,
+    "construction_seconds": 0.001125753,
+    "optimization_seconds": 2.0002695029999997,
+    "length": 31.0,
+    "density": 0.7458405898336493,
+    "original_unit_length": 1976.25,
+    "solver_elapsed_seconds": 2.009818187,
+    "effective_configuration": {
+      "candidate_mode": "exact",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 0,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.0002695029999997267,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 4203,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "4cdff9f6ee9333e833300f598c0019b67bc17a57d7b250ea4ba94ceb32595ef4",
+    "solution": "runs/mao-gcdh-exact-seed0/final_mao.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/mao-gcdh-exact-seed0/final_mao.json",
+        "sha256": "4cdff9f6ee9333e833300f598c0019b67bc17a57d7b250ea4ba94ceb32595ef4"
+      },
+      "metrics": {
+        "path": "runs/mao-gcdh-exact-seed0/final_mao.metrics.json",
+        "sha256": "ed1cf0b8747fe3620737e875f80671ba652d8c819439ddf57599a97cd6b0e335"
+      },
+      "paper": {
+        "path": "runs/mao-gcdh-exact-seed0/final_mao.paper.json",
+        "sha256": "dab54e181934579964f6fb356325ef1baaf40f1c815a18a0f13c761d04dfb631"
+      },
+      "svg": {
+        "path": "runs/mao-gcdh-exact-seed0/final_mao.svg",
+        "sha256": "89800e154935784ce7f0687a1ba9bef0b159169513746520cbda2c595b7a2712"
+      },
+      "validation": {
+        "path": "runs/mao-gcdh-exact-seed0/validation.json",
+        "sha256": "2e0b6e70ce5cf26d208b1ce77a9044757814f3258fe73d4e28b2e3a1621a2da3"
+      }
+    }
+  },
+  {
+    "trial_id": "mao-gcdh-full-seed0",
+    "instance": "mao",
+    "variant": "gcdh-full",
+    "algorithm": "gcdh",
+    "seed": 0,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/mao.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "0",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/mao-gcdh-full-seed0",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "full",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.0578885399991123,
+    "exit_code": 0,
+    "validation_seconds": 0.08636493000085466,
+    "preparation_seconds": 0.000425192,
+    "search_seconds": 2.001817519,
+    "construction_seconds": 0.001376736,
+    "optimization_seconds": 2.0004407829999997,
+    "length": 31.0,
+    "density": 0.7458405898336493,
+    "original_unit_length": 1976.25,
+    "solver_elapsed_seconds": 2.018735099,
+    "effective_configuration": {
+      "candidate_mode": "full",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 0,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.0004407829999997226,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 4203,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "4cdff9f6ee9333e833300f598c0019b67bc17a57d7b250ea4ba94ceb32595ef4",
+    "solution": "runs/mao-gcdh-full-seed0/final_mao.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/mao-gcdh-full-seed0/final_mao.json",
+        "sha256": "4cdff9f6ee9333e833300f598c0019b67bc17a57d7b250ea4ba94ceb32595ef4"
+      },
+      "metrics": {
+        "path": "runs/mao-gcdh-full-seed0/final_mao.metrics.json",
+        "sha256": "d73724d5ea96622126e5cf6aa582efd3f9c217676d41f49c1d6ef4003c75e3bc"
+      },
+      "paper": {
+        "path": "runs/mao-gcdh-full-seed0/final_mao.paper.json",
+        "sha256": "e3b87be90d6ed057c97ce32db287e9e616616a58568132deef36e19226c9d2d0"
+      },
+      "svg": {
+        "path": "runs/mao-gcdh-full-seed0/final_mao.svg",
+        "sha256": "89800e154935784ce7f0687a1ba9bef0b159169513746520cbda2c595b7a2712"
+      },
+      "validation": {
+        "path": "runs/mao-gcdh-full-seed0/validation.json",
+        "sha256": "49e45ac81e3b7a22c71fec02d453487645ae19136eb161d96c2fd19961d69d61"
+      }
+    }
+  },
+  {
+    "trial_id": "swim-sparrow-seed0",
+    "instance": "swim",
+    "variant": "sparrow",
+    "algorithm": "sparrow",
+    "seed": 0,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/swim.json",
+      "--algorithm",
+      "sparrow",
+      "-s",
+      "0",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/swim-sparrow-seed0"
+    ],
+    "wall_seconds": 2.1092369800007873,
+    "exit_code": 0,
+    "validation_seconds": 0.036987967001550714,
+    "preparation_seconds": 0.01194669,
+    "search_seconds": 2.071706487,
+    "construction_seconds": 0.013076039,
+    "optimization_seconds": 2.058630448,
+    "length": 43.131103515625,
+    "density": 0.7132380867208379,
+    "original_unit_length": 6202.252685546875,
+    "solver_elapsed_seconds": 2.083653767,
+    "effective_configuration": {
+      "compression_seconds": 0.400000006,
+      "compression_workers": 1,
+      "exploration_seconds": 1.6000000239999999,
+      "exploration_workers": 1,
+      "narrow_concavity_cutoff_ratio": [
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "poly_simpl_tolerance": 0.0010000000474974513
+    },
+    "optimization_overrun_seconds": 0.05863044800000017,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": null,
+    "solution_sha256": "1ee33fd099809ac498f7f58d73d2efbd0c0c8e381e3b0e4a4feb25f6f64feafe",
+    "solution": "runs/swim-sparrow-seed0/final_swim.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/swim-sparrow-seed0/final_swim.json",
+        "sha256": "1ee33fd099809ac498f7f58d73d2efbd0c0c8e381e3b0e4a4feb25f6f64feafe"
+      },
+      "metrics": {
+        "path": "runs/swim-sparrow-seed0/final_swim.metrics.json",
+        "sha256": "46fd8160c292dba1be82e6e1705c845d3cc9f40450abd91a9fa89678baa33456"
+      },
+      "svg": {
+        "path": "runs/swim-sparrow-seed0/final_swim.svg",
+        "sha256": "1cbdb159f45f07354cfee4e1de662997157de61a99f142a068e8768a1de2a124"
+      },
+      "validation": {
+        "path": "runs/swim-sparrow-seed0/validation.json",
+        "sha256": "4f3f49264d86acce87e7c9b0de9d1c2c937de74bfe4776333c06d96507cb85db"
+      }
+    }
+  },
+  {
+    "trial_id": "swim-fits-seed0",
+    "instance": "swim",
+    "variant": "fits",
+    "algorithm": "fits",
+    "seed": 0,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/swim.json",
+      "--algorithm",
+      "fits",
+      "-s",
+      "0",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/swim-fits-seed0",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64"
+    ],
+    "wall_seconds": 5.349586364998686,
+    "exit_code": 0,
+    "validation_seconds": 0.034052031000101124,
+    "preparation_seconds": 0.000481406,
+    "search_seconds": 5.300963045,
+    "construction_seconds": 3.281403223,
+    "optimization_seconds": 2.0195598219999997,
+    "length": 61.93505859375,
+    "density": 0.49669357627356975,
+    "original_unit_length": 8906.26142578125,
+    "solver_elapsed_seconds": 5.316618402,
+    "effective_configuration": {
+      "candidate_mode": "paper",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 0,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.019559821999999727,
+    "maximum_overlap_area": 2.295662997537262e-10,
+    "maximum_outside_area": 1.625419895673921e-10,
+    "validation_valid": true,
+    "raster_validation": null,
+    "solution_sha256": "cb3d8ae8847a9c2e7bcf4b0e8dfa435a00f71ebe83885b8eb1af72c74d0f0d88",
+    "solution": "runs/swim-fits-seed0/final_swim.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/swim-fits-seed0/final_swim.json",
+        "sha256": "cb3d8ae8847a9c2e7bcf4b0e8dfa435a00f71ebe83885b8eb1af72c74d0f0d88"
+      },
+      "metrics": {
+        "path": "runs/swim-fits-seed0/final_swim.metrics.json",
+        "sha256": "b4885e07a206a7dfa40fe7aa65fa7e1d871e1321acad4046c9cf043c83a3a76a"
+      },
+      "paper": {
+        "path": "runs/swim-fits-seed0/final_swim.paper.json",
+        "sha256": "9e5c6417a7d799858b65f65cbf7b41cd19fe9a4395fe0fac6f9dca58d7ded791"
+      },
+      "svg": {
+        "path": "runs/swim-fits-seed0/final_swim.svg",
+        "sha256": "1b94a80824dfb51a761618fa2e3c9a77aa8f7e6112e69731c4224e2bd94af167"
+      },
+      "validation": {
+        "path": "runs/swim-fits-seed0/validation.json",
+        "sha256": "9ed97501d002270437899c5e5477828411450c6f6f35dc31b2471ee6ca938bae"
+      }
+    }
+  },
+  {
+    "trial_id": "swim-gcdh-paper-seed0",
+    "instance": "swim",
+    "variant": "gcdh-paper",
+    "algorithm": "gcdh",
+    "seed": 0,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/swim.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "0",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/swim-gcdh-paper-seed0",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "paper",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.056247878999784,
+    "exit_code": 0,
+    "validation_seconds": 0.10062282199942274,
+    "preparation_seconds": 0.00070619,
+    "search_seconds": 2.002900598,
+    "construction_seconds": 0.002318968,
+    "optimization_seconds": 2.00058163,
+    "length": 51.5,
+    "density": 0.5973348689251025,
+    "original_unit_length": 7405.7,
+    "solver_elapsed_seconds": 2.018467256,
+    "effective_configuration": {
+      "candidate_mode": "paper",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 0,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.0005816300000001107,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 6173,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "2ae417273cf4cc0d55bc66177c5d24870b863adf4d8ca05ade8bab200f84e924",
+    "solution": "runs/swim-gcdh-paper-seed0/final_swim.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/swim-gcdh-paper-seed0/final_swim.json",
+        "sha256": "2ae417273cf4cc0d55bc66177c5d24870b863adf4d8ca05ade8bab200f84e924"
+      },
+      "metrics": {
+        "path": "runs/swim-gcdh-paper-seed0/final_swim.metrics.json",
+        "sha256": "d24296af69f149f3e64cc3ad834b1035d423d587c99ca8185235e2bca679d16a"
+      },
+      "paper": {
+        "path": "runs/swim-gcdh-paper-seed0/final_swim.paper.json",
+        "sha256": "ef747a181ff6c31b1796bf609ad0d64e934f7867c06e9ece119e67cd222edb85"
+      },
+      "svg": {
+        "path": "runs/swim-gcdh-paper-seed0/final_swim.svg",
+        "sha256": "17a58ed1d1777f0576218bba84c4f904e3b880f749cf0d4028163b45d9be439d"
+      },
+      "validation": {
+        "path": "runs/swim-gcdh-paper-seed0/validation.json",
+        "sha256": "ef2710b5b48e54f2e3bc58f16f944ace415e1607a03c10223dc916d881335451"
+      }
+    }
+  },
+  {
+    "trial_id": "swim-gcdh-exact-seed0",
+    "instance": "swim",
+    "variant": "gcdh-exact",
+    "algorithm": "gcdh",
+    "seed": 0,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/swim.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "0",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/swim-gcdh-exact-seed0",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "exact",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.060390897999241,
+    "exit_code": 0,
+    "validation_seconds": 0.10109378099878086,
+    "preparation_seconds": 0.000828722,
+    "search_seconds": 2.003025963,
+    "construction_seconds": 0.002527346,
+    "optimization_seconds": 2.000498617,
+    "length": 49.5,
+    "density": 0.6214696111038945,
+    "original_unit_length": 7118.099999999999,
+    "solver_elapsed_seconds": 2.019808118,
+    "effective_configuration": {
+      "candidate_mode": "exact",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 0,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.000498616999999868,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 6184,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "c42c2b8c51ad5ea5e1cfff018216b6039a940e0836facf3b335c39ffa0f7a162",
+    "solution": "runs/swim-gcdh-exact-seed0/final_swim.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/swim-gcdh-exact-seed0/final_swim.json",
+        "sha256": "c42c2b8c51ad5ea5e1cfff018216b6039a940e0836facf3b335c39ffa0f7a162"
+      },
+      "metrics": {
+        "path": "runs/swim-gcdh-exact-seed0/final_swim.metrics.json",
+        "sha256": "f8974aab19f4d6ab30f612e388be791af896e46897d0848f8d37eca9768f1fb0"
+      },
+      "paper": {
+        "path": "runs/swim-gcdh-exact-seed0/final_swim.paper.json",
+        "sha256": "0adcb36c3bc6cd5361983a259387ca15d20a1003c8f48e2c4755150242d304d0"
+      },
+      "svg": {
+        "path": "runs/swim-gcdh-exact-seed0/final_swim.svg",
+        "sha256": "67882a7be04bb92a2296bba9895319f0a1ae02a9fd436c3fa30d00b9e1cdad6a"
+      },
+      "validation": {
+        "path": "runs/swim-gcdh-exact-seed0/validation.json",
+        "sha256": "07538104597cb8b2a2721f03309f2e8b8cba683230e531ddd322cf3d1cd5e016"
+      }
+    }
+  },
+  {
+    "trial_id": "swim-gcdh-full-seed0",
+    "instance": "swim",
+    "variant": "gcdh-full",
+    "algorithm": "gcdh",
+    "seed": 0,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/swim.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "0",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/swim-gcdh-full-seed0",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "full",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.080648527999074,
+    "exit_code": 0,
+    "validation_seconds": 0.08855501799916965,
+    "preparation_seconds": 0.001328995,
+    "search_seconds": 2.002927428,
+    "construction_seconds": 0.002464353,
+    "optimization_seconds": 2.000463075,
+    "length": 49.5,
+    "density": 0.6214696111038945,
+    "original_unit_length": 7118.099999999999,
+    "solver_elapsed_seconds": 2.017518518,
+    "effective_configuration": {
+      "candidate_mode": "full",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 0,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.00046307499999986845,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 6184,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "c42c2b8c51ad5ea5e1cfff018216b6039a940e0836facf3b335c39ffa0f7a162",
+    "solution": "runs/swim-gcdh-full-seed0/final_swim.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/swim-gcdh-full-seed0/final_swim.json",
+        "sha256": "c42c2b8c51ad5ea5e1cfff018216b6039a940e0836facf3b335c39ffa0f7a162"
+      },
+      "metrics": {
+        "path": "runs/swim-gcdh-full-seed0/final_swim.metrics.json",
+        "sha256": "1db90780bfb8afb51eaa5fbabf8d3b9d4146bb61dc1943d7c00f5024375a380c"
+      },
+      "paper": {
+        "path": "runs/swim-gcdh-full-seed0/final_swim.paper.json",
+        "sha256": "76da80adaf4f829a2e8f6ba0a2d809a1250306fd3889aea6421e12e3c82ac94f"
+      },
+      "svg": {
+        "path": "runs/swim-gcdh-full-seed0/final_swim.svg",
+        "sha256": "67882a7be04bb92a2296bba9895319f0a1ae02a9fd436c3fa30d00b9e1cdad6a"
+      },
+      "validation": {
+        "path": "runs/swim-gcdh-full-seed0/validation.json",
+        "sha256": "b54af721828a37bb59b1af47b52166ac2c9a816adc170d522b207c5bd3554352"
+      }
+    }
+  },
+  {
+    "trial_id": "fu-fits-seed1",
+    "instance": "fu",
+    "variant": "fits",
+    "algorithm": "fits",
+    "seed": 1,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/fu.json",
+      "--algorithm",
+      "fits",
+      "-s",
+      "1",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/fu-fits-seed1",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64"
+    ],
+    "wall_seconds": 2.015917910999633,
+    "exit_code": 0,
+    "validation_seconds": 0.004381394001029548,
+    "preparation_seconds": 5.9909e-05,
+    "search_seconds": 2.0016927680000003,
+    "construction_seconds": 0.00167492,
+    "optimization_seconds": 2.000017848,
+    "length": 34.733367919921875,
+    "density": 0.8635500267845876,
+    "original_unit_length": 32.99999919387817,
+    "solver_elapsed_seconds": 2.002564405,
+    "effective_configuration": {
+      "candidate_mode": "paper",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 1,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 1.784800000015352e-05,
+    "maximum_overlap_area": 4.691078249085464e-13,
+    "maximum_outside_area": 2.810548357956577e-05,
+    "validation_valid": true,
+    "raster_validation": null,
+    "solution_sha256": "307f6e196b97c2538374cfe11c23ba7d7212832fab4c2785d36b73cd7b8f2d7a",
+    "solution": "runs/fu-fits-seed1/final_fu.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/fu-fits-seed1/final_fu.json",
+        "sha256": "307f6e196b97c2538374cfe11c23ba7d7212832fab4c2785d36b73cd7b8f2d7a"
+      },
+      "metrics": {
+        "path": "runs/fu-fits-seed1/final_fu.metrics.json",
+        "sha256": "a10c4bc9783c96093f1dd3bb4d39bd35ec62c4d85d2400a8a32bf83f4aeb4b9d"
+      },
+      "paper": {
+        "path": "runs/fu-fits-seed1/final_fu.paper.json",
+        "sha256": "a1df266f85b64779228d2a1164d13e98c1fe5ea1789bb6aeec2828e26e3cbf21"
+      },
+      "svg": {
+        "path": "runs/fu-fits-seed1/final_fu.svg",
+        "sha256": "624e66e56cbd13e4d5482b2cf251261fc4fc0b993937d5f8d8d5710794950580"
+      },
+      "validation": {
+        "path": "runs/fu-fits-seed1/validation.json",
+        "sha256": "7db5ef54e84a582fc6be44731c1390590dd47f0845fbacaeba0be7ab38751632"
+      }
+    }
+  },
+  {
+    "trial_id": "fu-gcdh-paper-seed1",
+    "instance": "fu",
+    "variant": "gcdh-paper",
+    "algorithm": "gcdh",
+    "seed": 1,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/fu.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "1",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/fu-gcdh-paper-seed1",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "paper",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.0253477039987047,
+    "exit_code": 0,
+    "validation_seconds": 0.0643246760009788,
+    "preparation_seconds": 0.00040387,
+    "search_seconds": 2.001981468,
+    "construction_seconds": 0.001776942,
+    "optimization_seconds": 2.000204526,
+    "length": 36.5,
+    "density": 0.8217534465086977,
+    "original_unit_length": 34.6784675,
+    "solver_elapsed_seconds": 2.006019691,
+    "effective_configuration": {
+      "candidate_mode": "paper",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 1,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.0002045260000000937,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 5200,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "4a53a1e8e653f1ed983cbeb0b370288ad7ff89af2a7b3ed90da1d7e65600c3bb",
+    "solution": "runs/fu-gcdh-paper-seed1/final_fu.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/fu-gcdh-paper-seed1/final_fu.json",
+        "sha256": "4a53a1e8e653f1ed983cbeb0b370288ad7ff89af2a7b3ed90da1d7e65600c3bb"
+      },
+      "metrics": {
+        "path": "runs/fu-gcdh-paper-seed1/final_fu.metrics.json",
+        "sha256": "d4a7d44331729b9adfeed80c31f3170ac3a8eab7f982152a33834c8aa6e06349"
+      },
+      "paper": {
+        "path": "runs/fu-gcdh-paper-seed1/final_fu.paper.json",
+        "sha256": "feff9cb23e32595ebcdc2c602f4b07171ca81b84e4cfdedfe12898755aece792"
+      },
+      "svg": {
+        "path": "runs/fu-gcdh-paper-seed1/final_fu.svg",
+        "sha256": "1b19ef93a27c7ba52049acb50b2ed24a23b95f5599bdf5b561b549634e3f33ac"
+      },
+      "validation": {
+        "path": "runs/fu-gcdh-paper-seed1/validation.json",
+        "sha256": "34a912b3af03c37076b78577ca4fcf8b765b63d6ca9bbb4b3f61bd0d68516662"
+      }
+    }
+  },
+  {
+    "trial_id": "fu-gcdh-exact-seed1",
+    "instance": "fu",
+    "variant": "gcdh-exact",
+    "algorithm": "gcdh",
+    "seed": 1,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/fu.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "1",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/fu-gcdh-exact-seed1",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "exact",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.0317482489990653,
+    "exit_code": 0,
+    "validation_seconds": 0.060779154000556446,
+    "preparation_seconds": 0.000509037,
+    "search_seconds": 2.002169673,
+    "construction_seconds": 0.001915688,
+    "optimization_seconds": 2.000253985,
+    "length": 36.5,
+    "density": 0.8217534465086977,
+    "original_unit_length": 34.6784675,
+    "solver_elapsed_seconds": 2.010716707,
+    "effective_configuration": {
+      "candidate_mode": "exact",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 1,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.00025398500000006763,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 5185,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "b6d005494d01868d0e25991f54e392b5c4fe3b555df31f28269ea3b9d32c78e5",
+    "solution": "runs/fu-gcdh-exact-seed1/final_fu.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/fu-gcdh-exact-seed1/final_fu.json",
+        "sha256": "b6d005494d01868d0e25991f54e392b5c4fe3b555df31f28269ea3b9d32c78e5"
+      },
+      "metrics": {
+        "path": "runs/fu-gcdh-exact-seed1/final_fu.metrics.json",
+        "sha256": "f919d7a744f6a2e01851d053c3cab3cf5b35080e2fafc029b33be928e864c03f"
+      },
+      "paper": {
+        "path": "runs/fu-gcdh-exact-seed1/final_fu.paper.json",
+        "sha256": "3eec3ec3ac1b61b91c4fc67fbf0e76d86a0734a6499b78d058a9feda5c2afb93"
+      },
+      "svg": {
+        "path": "runs/fu-gcdh-exact-seed1/final_fu.svg",
+        "sha256": "befbe7be0ca32cc1f25bbc0984219026883c33a980ff01a8c1005e695f76aa60"
+      },
+      "validation": {
+        "path": "runs/fu-gcdh-exact-seed1/validation.json",
+        "sha256": "801f3d5797d4ac86ff0f4c71f59579cced0cbc2b229e8d19e3e105f53243f71c"
+      }
+    }
+  },
+  {
+    "trial_id": "fu-gcdh-full-seed1",
+    "instance": "fu",
+    "variant": "gcdh-full",
+    "algorithm": "gcdh",
+    "seed": 1,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/fu.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "1",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/fu-gcdh-full-seed1",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "full",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.0393853720015613,
+    "exit_code": 0,
+    "validation_seconds": 0.07914189400071336,
+    "preparation_seconds": 0.000830494,
+    "search_seconds": 2.002321703,
+    "construction_seconds": 0.002052481,
+    "optimization_seconds": 2.0002692219999996,
+    "length": 36.0,
+    "density": 0.8331666888213186,
+    "original_unit_length": 34.203419999999994,
+    "solver_elapsed_seconds": 2.010999973,
+    "effective_configuration": {
+      "candidate_mode": "full",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 1,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.0002692219999995693,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 5191,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "92446cbac8a0bb4866b454e68423013f082ca8b2226c6bcc0a8c6ca376ba29f1",
+    "solution": "runs/fu-gcdh-full-seed1/final_fu.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/fu-gcdh-full-seed1/final_fu.json",
+        "sha256": "92446cbac8a0bb4866b454e68423013f082ca8b2226c6bcc0a8c6ca376ba29f1"
+      },
+      "metrics": {
+        "path": "runs/fu-gcdh-full-seed1/final_fu.metrics.json",
+        "sha256": "30c3d77a197efca11b4967d2538b46c8ed6dfb80af18afa89da524f444b183c5"
+      },
+      "paper": {
+        "path": "runs/fu-gcdh-full-seed1/final_fu.paper.json",
+        "sha256": "a02e3acc0296f9719a4b06d5686646be5bbef7a6f1b1efa89c2ca156c35b87aa"
+      },
+      "svg": {
+        "path": "runs/fu-gcdh-full-seed1/final_fu.svg",
+        "sha256": "07661c92a9bfb82fb5b0d2da087f804cd68445e32d793923859afa2ae66cab75"
+      },
+      "validation": {
+        "path": "runs/fu-gcdh-full-seed1/validation.json",
+        "sha256": "29851fc5342a044263ca5b28c1a7bed761008ac8bd5e062c7ce99a16cfd72acc"
+      }
+    }
+  },
+  {
+    "trial_id": "fu-sparrow-seed1",
+    "instance": "fu",
+    "variant": "sparrow",
+    "algorithm": "sparrow",
+    "seed": 1,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/fu.json",
+      "--algorithm",
+      "sparrow",
+      "-s",
+      "1",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/fu-sparrow-seed1"
+    ],
+    "wall_seconds": 2.295055933000185,
+    "exit_code": 0,
+    "validation_seconds": 0.01672170700112474,
+    "preparation_seconds": 0.005664631,
+    "search_seconds": 2.277873171,
+    "construction_seconds": 0.002493186,
+    "optimization_seconds": 2.275379985,
+    "length": 34.73979187011719,
+    "density": 0.863390342397762,
+    "original_unit_length": 33.00610255683898,
+    "solver_elapsed_seconds": 2.283538132,
+    "effective_configuration": {
+      "compression_seconds": 0.400000006,
+      "compression_workers": 1,
+      "exploration_seconds": 1.6000000239999999,
+      "exploration_workers": 1,
+      "narrow_concavity_cutoff_ratio": [
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "poly_simpl_tolerance": 0.0010000000474974513
+    },
+    "optimization_overrun_seconds": 0.2753799849999998,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": null,
+    "solution_sha256": "72f1543703f99ba083cae596680bdf07818ee244d75351023fe63b448bc9069e",
+    "solution": "runs/fu-sparrow-seed1/final_fu.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/fu-sparrow-seed1/final_fu.json",
+        "sha256": "72f1543703f99ba083cae596680bdf07818ee244d75351023fe63b448bc9069e"
+      },
+      "metrics": {
+        "path": "runs/fu-sparrow-seed1/final_fu.metrics.json",
+        "sha256": "b2f2cf5cb7471758247fa245c2be9269af394d6d3a44a98cc7e63d2556be1912"
+      },
+      "svg": {
+        "path": "runs/fu-sparrow-seed1/final_fu.svg",
+        "sha256": "66a95021e572977dfde9cd82ce384898f2f225f46864913da2d1d9956b690a92"
+      },
+      "validation": {
+        "path": "runs/fu-sparrow-seed1/validation.json",
+        "sha256": "1d709f50d225c408b086845414bdfe21474df7a5337201c235278eec79229fa1"
+      }
+    }
+  },
+  {
+    "trial_id": "mao-fits-seed1",
+    "instance": "mao",
+    "variant": "fits",
+    "algorithm": "fits",
+    "seed": 1,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/mao.json",
+      "--algorithm",
+      "fits",
+      "-s",
+      "1",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/mao-fits-seed1",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64"
+    ],
+    "wall_seconds": 2.204059457000767,
+    "exit_code": 0,
+    "validation_seconds": 0.025184235999404336,
+    "preparation_seconds": 0.000332284,
+    "search_seconds": 2.183993268,
+    "construction_seconds": 0.183868286,
+    "optimization_seconds": 2.000124982,
+    "length": 31.596750259399414,
+    "density": 0.7317543131817825,
+    "original_unit_length": 2014.2928290367126,
+    "solver_elapsed_seconds": 2.186657779,
+    "effective_configuration": {
+      "candidate_mode": "paper",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 1,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.0001249819999999957,
+    "maximum_overlap_area": 2.6180526765526287e-06,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": null,
+    "solution_sha256": "92475eaefe99e3469507e95982e59f98c59a9894913b917ee4de6ab147286c9a",
+    "solution": "runs/mao-fits-seed1/final_mao.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/mao-fits-seed1/final_mao.json",
+        "sha256": "92475eaefe99e3469507e95982e59f98c59a9894913b917ee4de6ab147286c9a"
+      },
+      "metrics": {
+        "path": "runs/mao-fits-seed1/final_mao.metrics.json",
+        "sha256": "b618b360646626ff704c9db9569f6861670fcb1011e0ddb5aa3b203e30b5bdb8"
+      },
+      "paper": {
+        "path": "runs/mao-fits-seed1/final_mao.paper.json",
+        "sha256": "f57b18010aec23bae47c55756994075104cac7645f9a4a3599dcf9fc70b20e49"
+      },
+      "svg": {
+        "path": "runs/mao-fits-seed1/final_mao.svg",
+        "sha256": "7f01f26e6e2ffd2b5f2415db2acd8256c1f9a84bd168c0c3b8982fd4c5fd2e7e"
+      },
+      "validation": {
+        "path": "runs/mao-fits-seed1/validation.json",
+        "sha256": "9617ee8c51a393e438938ed1c7b8c263ef92f5f161b549c28ee8390edb0b4cbf"
+      }
+    }
+  },
+  {
+    "trial_id": "mao-gcdh-paper-seed1",
+    "instance": "mao",
+    "variant": "gcdh-paper",
+    "algorithm": "gcdh",
+    "seed": 1,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/mao.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "1",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/mao-gcdh-paper-seed1",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "paper",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.0430086629985453,
+    "exit_code": 0,
+    "validation_seconds": 0.07539507500041509,
+    "preparation_seconds": 0.000842933,
+    "search_seconds": 2.003253037,
+    "construction_seconds": 0.002783618,
+    "optimization_seconds": 2.000469419,
+    "length": 31.5,
+    "density": 0.7340018503124802,
+    "original_unit_length": 2008.125,
+    "solver_elapsed_seconds": 2.011777448,
+    "effective_configuration": {
+      "candidate_mode": "paper",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 1,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.0004694189999998599,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 4216,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "47f1d1ae81c387af938c3740a6ab00722aed0d2c50a2baac5e6f99368ef50304",
+    "solution": "runs/mao-gcdh-paper-seed1/final_mao.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/mao-gcdh-paper-seed1/final_mao.json",
+        "sha256": "47f1d1ae81c387af938c3740a6ab00722aed0d2c50a2baac5e6f99368ef50304"
+      },
+      "metrics": {
+        "path": "runs/mao-gcdh-paper-seed1/final_mao.metrics.json",
+        "sha256": "38366d844a36a445540189b73318fa6e7007676550127e11c60c79a913c52b3b"
+      },
+      "paper": {
+        "path": "runs/mao-gcdh-paper-seed1/final_mao.paper.json",
+        "sha256": "126cd7cf8ef392590e846b864857ae0107d641ded42f93a6fa4ca4a09255bc60"
+      },
+      "svg": {
+        "path": "runs/mao-gcdh-paper-seed1/final_mao.svg",
+        "sha256": "ef6853364fae3dd890e80c4e24277a0be68ac6256fe987e7b86269990fcfae13"
+      },
+      "validation": {
+        "path": "runs/mao-gcdh-paper-seed1/validation.json",
+        "sha256": "14395c229bea18fffdd71558a1e3fce1085562301ea4df310cdf5b0c768d205e"
+      }
+    }
+  },
+  {
+    "trial_id": "mao-gcdh-exact-seed1",
+    "instance": "mao",
+    "variant": "gcdh-exact",
+    "algorithm": "gcdh",
+    "seed": 1,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/mao.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "1",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/mao-gcdh-exact-seed1",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "exact",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.0388589770009276,
+    "exit_code": 0,
+    "validation_seconds": 0.0948742199998378,
+    "preparation_seconds": 0.000817716,
+    "search_seconds": 2.001308473,
+    "construction_seconds": 0.001233433,
+    "optimization_seconds": 2.00007504,
+    "length": 31.5,
+    "density": 0.7340018503124802,
+    "original_unit_length": 2008.125,
+    "solver_elapsed_seconds": 2.011264944,
+    "effective_configuration": {
+      "candidate_mode": "exact",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 1,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 7.50400000000262e-05,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 4217,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "7056f9f94328aa5d2e2c4c715ef21722db7da38f9bc6cfae15c5dcdf541900fc",
+    "solution": "runs/mao-gcdh-exact-seed1/final_mao.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/mao-gcdh-exact-seed1/final_mao.json",
+        "sha256": "7056f9f94328aa5d2e2c4c715ef21722db7da38f9bc6cfae15c5dcdf541900fc"
+      },
+      "metrics": {
+        "path": "runs/mao-gcdh-exact-seed1/final_mao.metrics.json",
+        "sha256": "1d18a1d5ea2c05a510cdc0694224ef34bb39640b2073eb532bd245ab7adc64af"
+      },
+      "paper": {
+        "path": "runs/mao-gcdh-exact-seed1/final_mao.paper.json",
+        "sha256": "d8cb3b93cbb575e2b2174f1fb15409c078a80bf2fd1c08f98c0e7244014628df"
+      },
+      "svg": {
+        "path": "runs/mao-gcdh-exact-seed1/final_mao.svg",
+        "sha256": "68b3b3fcae9be9a799dc6712fa35ccb2d4380a541114b2777ea53343c8dea79e"
+      },
+      "validation": {
+        "path": "runs/mao-gcdh-exact-seed1/validation.json",
+        "sha256": "cd7767e44b8450a642444fb364f2912ef21aed7e1e136ae44b605515ec73c244"
+      }
+    }
+  },
+  {
+    "trial_id": "mao-gcdh-full-seed1",
+    "instance": "mao",
+    "variant": "gcdh-full",
+    "algorithm": "gcdh",
+    "seed": 1,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/mao.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "1",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/mao-gcdh-full-seed1",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "full",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.056142507999539,
+    "exit_code": 0,
+    "validation_seconds": 0.07642426500024158,
+    "preparation_seconds": 0.000698508,
+    "search_seconds": 2.001781351,
+    "construction_seconds": 0.001332531,
+    "optimization_seconds": 2.00044882,
+    "length": 31.5,
+    "density": 0.7340018503124802,
+    "original_unit_length": 2008.125,
+    "solver_elapsed_seconds": 2.019425318,
+    "effective_configuration": {
+      "candidate_mode": "full",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 1,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.0004488199999999054,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 4217,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "7056f9f94328aa5d2e2c4c715ef21722db7da38f9bc6cfae15c5dcdf541900fc",
+    "solution": "runs/mao-gcdh-full-seed1/final_mao.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/mao-gcdh-full-seed1/final_mao.json",
+        "sha256": "7056f9f94328aa5d2e2c4c715ef21722db7da38f9bc6cfae15c5dcdf541900fc"
+      },
+      "metrics": {
+        "path": "runs/mao-gcdh-full-seed1/final_mao.metrics.json",
+        "sha256": "e450818a13b0ecd2b990b55bf3671d6b8b04972e04ceed3934917c5711326270"
+      },
+      "paper": {
+        "path": "runs/mao-gcdh-full-seed1/final_mao.paper.json",
+        "sha256": "375a42e6a0252f880bf271896bff099631cfb903fd3c30ff48d496aae61412d7"
+      },
+      "svg": {
+        "path": "runs/mao-gcdh-full-seed1/final_mao.svg",
+        "sha256": "68b3b3fcae9be9a799dc6712fa35ccb2d4380a541114b2777ea53343c8dea79e"
+      },
+      "validation": {
+        "path": "runs/mao-gcdh-full-seed1/validation.json",
+        "sha256": "16b6e35f5d317a3c5a8336bf744a18c82731e17d66067154573d05403a70cb6f"
+      }
+    }
+  },
+  {
+    "trial_id": "mao-sparrow-seed1",
+    "instance": "mao",
+    "variant": "sparrow",
+    "algorithm": "sparrow",
+    "seed": 1,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/mao.json",
+      "--algorithm",
+      "sparrow",
+      "-s",
+      "1",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/mao-sparrow-seed1"
+    ],
+    "wall_seconds": 2.267578663000677,
+    "exit_code": 0,
+    "validation_seconds": 0.005690838999726111,
+    "preparation_seconds": 0.009379753,
+    "search_seconds": 2.249528528,
+    "construction_seconds": 0.005212909,
+    "optimization_seconds": 2.244315619,
+    "length": 28.802242279052734,
+    "density": 0.8027520239859446,
+    "original_unit_length": 1836.1429452896118,
+    "solver_elapsed_seconds": 2.2589781540000002,
+    "effective_configuration": {
+      "compression_seconds": 0.400000006,
+      "compression_workers": 1,
+      "exploration_seconds": 1.6000000239999999,
+      "exploration_workers": 1,
+      "narrow_concavity_cutoff_ratio": [
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "poly_simpl_tolerance": 0.0010000000474974513
+    },
+    "optimization_overrun_seconds": 0.24431561899999998,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": null,
+    "solution_sha256": "4c1a5737ee0582895c23191bd9003e3aeb7f92626fa87b884d1dfd50008d2067",
+    "solution": "runs/mao-sparrow-seed1/final_mao.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/mao-sparrow-seed1/final_mao.json",
+        "sha256": "4c1a5737ee0582895c23191bd9003e3aeb7f92626fa87b884d1dfd50008d2067"
+      },
+      "metrics": {
+        "path": "runs/mao-sparrow-seed1/final_mao.metrics.json",
+        "sha256": "c9886dac2c209a3c2e513d4ecedbbf5d51192eafb7bb476043452030ce14496d"
+      },
+      "svg": {
+        "path": "runs/mao-sparrow-seed1/final_mao.svg",
+        "sha256": "507d01c08e8c23e2ccdf27f424803c78e248fd8af6ebd60e84f92e5997a2e5e8"
+      },
+      "validation": {
+        "path": "runs/mao-sparrow-seed1/validation.json",
+        "sha256": "b695e8e31a14098de71d2de35c388438690b16c26088361514233b9e811581b0"
+      }
+    }
+  },
+  {
+    "trial_id": "swim-fits-seed1",
+    "instance": "swim",
+    "variant": "fits",
+    "algorithm": "fits",
+    "seed": 1,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/swim.json",
+      "--algorithm",
+      "fits",
+      "-s",
+      "1",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/swim-fits-seed1",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64"
+    ],
+    "wall_seconds": 5.512884135001514,
+    "exit_code": 0,
+    "validation_seconds": 0.030841055000564666,
+    "preparation_seconds": 0.000499543,
+    "search_seconds": 5.4785231969999995,
+    "construction_seconds": 3.149410966,
+    "optimization_seconds": 2.3291122309999994,
+    "length": 59.77336883544922,
+    "density": 0.5146563820809547,
+    "original_unit_length": 8595.410438537598,
+    "solver_elapsed_seconds": 5.492175341,
+    "effective_configuration": {
+      "candidate_mode": "paper",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 1,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.3291122309999994,
+    "maximum_overlap_area": 2.295662997537262e-10,
+    "maximum_outside_area": 1.625419895673921e-10,
+    "validation_valid": true,
+    "raster_validation": null,
+    "solution_sha256": "5b8c11534dba0000c602a3886f409d9bcbafdf90640ca50431fd3253877155f5",
+    "solution": "runs/swim-fits-seed1/final_swim.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/swim-fits-seed1/final_swim.json",
+        "sha256": "5b8c11534dba0000c602a3886f409d9bcbafdf90640ca50431fd3253877155f5"
+      },
+      "metrics": {
+        "path": "runs/swim-fits-seed1/final_swim.metrics.json",
+        "sha256": "c864835002442b47e9d36a10d2eeba4c4fe1e5b53d4066481fc0e45759567595"
+      },
+      "paper": {
+        "path": "runs/swim-fits-seed1/final_swim.paper.json",
+        "sha256": "5e351692ac3f2395ec3bab87530bf72a00153776004ac8080aabc7fae6759f51"
+      },
+      "svg": {
+        "path": "runs/swim-fits-seed1/final_swim.svg",
+        "sha256": "73dbba685744735efc8e215927b40c1cfd60cc234fe69f6f2843c721c1e19f2d"
+      },
+      "validation": {
+        "path": "runs/swim-fits-seed1/validation.json",
+        "sha256": "5c7c28ed99a10934872434a7602ff6000e705a9c1934c8f789da3a2c0e92c106"
+      }
+    }
+  },
+  {
+    "trial_id": "swim-gcdh-paper-seed1",
+    "instance": "swim",
+    "variant": "gcdh-paper",
+    "algorithm": "gcdh",
+    "seed": 1,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/swim.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "1",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/swim-gcdh-paper-seed1",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "paper",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.0386151140010043,
+    "exit_code": 0,
+    "validation_seconds": 0.07447885399960796,
+    "preparation_seconds": 0.000615184,
+    "search_seconds": 2.002467962,
+    "construction_seconds": 0.002323704,
+    "optimization_seconds": 2.0001442579999997,
+    "length": 50.5,
+    "density": 0.6091632821711441,
+    "original_unit_length": 7261.9,
+    "solver_elapsed_seconds": 2.016302776,
+    "effective_configuration": {
+      "candidate_mode": "paper",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 1,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.00014425799999973066,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 6182,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "8e3d2d9961d4ee66336eb68928ff460a45089fd8a5d0ce4f6497f864eb216594",
+    "solution": "runs/swim-gcdh-paper-seed1/final_swim.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/swim-gcdh-paper-seed1/final_swim.json",
+        "sha256": "8e3d2d9961d4ee66336eb68928ff460a45089fd8a5d0ce4f6497f864eb216594"
+      },
+      "metrics": {
+        "path": "runs/swim-gcdh-paper-seed1/final_swim.metrics.json",
+        "sha256": "e827b7cb126f3b1620f088dbafa864f7ed9d0c145f647b7ab20ffd8f3ba1ba73"
+      },
+      "paper": {
+        "path": "runs/swim-gcdh-paper-seed1/final_swim.paper.json",
+        "sha256": "a64f6b709c381269b2741ed74878b37e73b3275f4855cbfbaa8d2a2fcbc6ecef"
+      },
+      "svg": {
+        "path": "runs/swim-gcdh-paper-seed1/final_swim.svg",
+        "sha256": "0ce70b1a6eb968007b15c9d8747b2f8aebd9038298e6a9544d5a9a21b2192bc5"
+      },
+      "validation": {
+        "path": "runs/swim-gcdh-paper-seed1/validation.json",
+        "sha256": "b14231ff969eda870f03b75aff792dcfcf491ce49bce4d1687ec231611cdee3b"
+      }
+    }
+  },
+  {
+    "trial_id": "swim-gcdh-exact-seed1",
+    "instance": "swim",
+    "variant": "gcdh-exact",
+    "algorithm": "gcdh",
+    "seed": 1,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/swim.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "1",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/swim-gcdh-exact-seed1",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "exact",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.0476503090012557,
+    "exit_code": 0,
+    "validation_seconds": 0.08327523499974632,
+    "preparation_seconds": 0.000749454,
+    "search_seconds": 2.002530724,
+    "construction_seconds": 0.002519465,
+    "optimization_seconds": 2.000011259,
+    "length": 51.0,
+    "density": 0.6031910931302505,
+    "original_unit_length": 7333.799999999999,
+    "solver_elapsed_seconds": 2.017937355,
+    "effective_configuration": {
+      "candidate_mode": "exact",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 1,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 1.1258999999874675e-05,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 6183,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "c18e82846f1523f2269032345ab55f66ff8504eec8f93aa575b91f336c5b1d56",
+    "solution": "runs/swim-gcdh-exact-seed1/final_swim.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/swim-gcdh-exact-seed1/final_swim.json",
+        "sha256": "c18e82846f1523f2269032345ab55f66ff8504eec8f93aa575b91f336c5b1d56"
+      },
+      "metrics": {
+        "path": "runs/swim-gcdh-exact-seed1/final_swim.metrics.json",
+        "sha256": "19a6ced9a947b2dcfffcf855fa86731e6312cf1b87311e9ddb9504c7b57923e6"
+      },
+      "paper": {
+        "path": "runs/swim-gcdh-exact-seed1/final_swim.paper.json",
+        "sha256": "305e0eaa05d420125e4d5328ff75da5783c8d736b3e456e27723f96b10fff8dd"
+      },
+      "svg": {
+        "path": "runs/swim-gcdh-exact-seed1/final_swim.svg",
+        "sha256": "c04d596231c4dacb4d512c1f20933bfa951001b2655ee3ef8ae0f7944a4af9ce"
+      },
+      "validation": {
+        "path": "runs/swim-gcdh-exact-seed1/validation.json",
+        "sha256": "808d97fb3ba407f83d725a9192c269b83d42bfa87fd8aabc402f17170a4b354e"
+      }
+    }
+  },
+  {
+    "trial_id": "swim-gcdh-full-seed1",
+    "instance": "swim",
+    "variant": "gcdh-full",
+    "algorithm": "gcdh",
+    "seed": 1,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/swim.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "1",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/swim-gcdh-full-seed1",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "full",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.037348136000219,
+    "exit_code": 0,
+    "validation_seconds": 0.07205032900128572,
+    "preparation_seconds": 0.000637929,
+    "search_seconds": 2.002891615,
+    "construction_seconds": 0.00271528,
+    "optimization_seconds": 2.000176335,
+    "length": 50.5,
+    "density": 0.6091632821711441,
+    "original_unit_length": 7261.9,
+    "solver_elapsed_seconds": 2.01473736,
+    "effective_configuration": {
+      "candidate_mode": "full",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 1,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.00017633499999991642,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 6177,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "c00092172366f17f957142f157e9cf0a6d0a79a689b965e0daaf614945ee24fb",
+    "solution": "runs/swim-gcdh-full-seed1/final_swim.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/swim-gcdh-full-seed1/final_swim.json",
+        "sha256": "c00092172366f17f957142f157e9cf0a6d0a79a689b965e0daaf614945ee24fb"
+      },
+      "metrics": {
+        "path": "runs/swim-gcdh-full-seed1/final_swim.metrics.json",
+        "sha256": "4ae156f1ce2c228bba73a7efa0d6e38f7e06c2b5e3f4345c1c936ab4f4d8d473"
+      },
+      "paper": {
+        "path": "runs/swim-gcdh-full-seed1/final_swim.paper.json",
+        "sha256": "5271ecc7aff85ea6bdf41ce984de74b07f98cc15340b425b17d9c27ece9e38b4"
+      },
+      "svg": {
+        "path": "runs/swim-gcdh-full-seed1/final_swim.svg",
+        "sha256": "b3e1b6a00cbafc95148219d7c1c371d7beb8b79d708980e60f3dba4cabeea151"
+      },
+      "validation": {
+        "path": "runs/swim-gcdh-full-seed1/validation.json",
+        "sha256": "11e2c2fa122ea250c3787d8d44eadaa9367971e55639e7a16a65ab867686fa78"
+      }
+    }
+  },
+  {
+    "trial_id": "swim-sparrow-seed1",
+    "instance": "swim",
+    "variant": "sparrow",
+    "algorithm": "sparrow",
+    "seed": 1,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/swim.json",
+      "--algorithm",
+      "sparrow",
+      "-s",
+      "1",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/swim-sparrow-seed1"
+    ],
+    "wall_seconds": 2.079645032001281,
+    "exit_code": 0,
+    "validation_seconds": 0.06980153299991798,
+    "preparation_seconds": 0.014485081,
+    "search_seconds": 2.048609932,
+    "construction_seconds": 0.012511555,
+    "optimization_seconds": 2.036098377,
+    "length": 43.24105453491211,
+    "density": 0.7114245034150461,
+    "original_unit_length": 6218.063642120361,
+    "solver_elapsed_seconds": 2.063095463,
+    "effective_configuration": {
+      "compression_seconds": 0.400000006,
+      "compression_workers": 1,
+      "exploration_seconds": 1.6000000239999999,
+      "exploration_workers": 1,
+      "narrow_concavity_cutoff_ratio": [
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "poly_simpl_tolerance": 0.0010000000474974513
+    },
+    "optimization_overrun_seconds": 0.03609837700000007,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": null,
+    "solution_sha256": "82f156cc5075c78049d918c60db52b8c5233142f6cd8044a0ba12659ed5de1c1",
+    "solution": "runs/swim-sparrow-seed1/final_swim.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/swim-sparrow-seed1/final_swim.json",
+        "sha256": "82f156cc5075c78049d918c60db52b8c5233142f6cd8044a0ba12659ed5de1c1"
+      },
+      "metrics": {
+        "path": "runs/swim-sparrow-seed1/final_swim.metrics.json",
+        "sha256": "7ba9736364505811b0d3aeaed9042715c15b2bbcf97fd76f939c5421b69808e0"
+      },
+      "svg": {
+        "path": "runs/swim-sparrow-seed1/final_swim.svg",
+        "sha256": "0dbae9ea094abb8d670a2db37b1494114edf87e8fe296d85312c89711be4198c"
+      },
+      "validation": {
+        "path": "runs/swim-sparrow-seed1/validation.json",
+        "sha256": "78c1ce20cc50e2db69082697230142bed1b0ca692361c1eae99ae961535f9748"
+      }
+    }
+  },
+  {
+    "trial_id": "fu-gcdh-paper-seed2",
+    "instance": "fu",
+    "variant": "gcdh-paper",
+    "algorithm": "gcdh",
+    "seed": 2,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/fu.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "2",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/fu-gcdh-paper-seed2",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "paper",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.0354780800007575,
+    "exit_code": 0,
+    "validation_seconds": 0.09705544399912469,
+    "preparation_seconds": 0.000392885,
+    "search_seconds": 2.001826668,
+    "construction_seconds": 0.001819918,
+    "optimization_seconds": 2.0000067500000003,
+    "length": 35.5,
+    "density": 0.8449014309173934,
+    "original_unit_length": 33.7283725,
+    "solver_elapsed_seconds": 2.007082421,
+    "effective_configuration": {
+      "candidate_mode": "paper",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 2,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 6.7500000002773675e-06,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 5175,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "5d12797cab860a04d96e4061125c494396640e5f754cbdca18dda87c103cc653",
+    "solution": "runs/fu-gcdh-paper-seed2/final_fu.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/fu-gcdh-paper-seed2/final_fu.json",
+        "sha256": "5d12797cab860a04d96e4061125c494396640e5f754cbdca18dda87c103cc653"
+      },
+      "metrics": {
+        "path": "runs/fu-gcdh-paper-seed2/final_fu.metrics.json",
+        "sha256": "80e4b18ec2f7feeda03b15e668c29df6e4f8ab9792e6aec162590745d19f8928"
+      },
+      "paper": {
+        "path": "runs/fu-gcdh-paper-seed2/final_fu.paper.json",
+        "sha256": "b7d6e3ec8d5b56c06356ad697aac808ed1b547e395e6e3538b644e9ed61ccf65"
+      },
+      "svg": {
+        "path": "runs/fu-gcdh-paper-seed2/final_fu.svg",
+        "sha256": "0134afe9f6ead36e7ec386725ae6af6fe3b3b87c20ffc5aeeaf7b39126f375b2"
+      },
+      "validation": {
+        "path": "runs/fu-gcdh-paper-seed2/validation.json",
+        "sha256": "858cda5a6102d84857a8c9db1b7d35566c8fcb9dc5f44d71854689a0669eae0b"
+      }
+    }
+  },
+  {
+    "trial_id": "fu-gcdh-exact-seed2",
+    "instance": "fu",
+    "variant": "gcdh-exact",
+    "algorithm": "gcdh",
+    "seed": 2,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/fu.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "2",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/fu-gcdh-exact-seed2",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "exact",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.0337093460002507,
+    "exit_code": 0,
+    "validation_seconds": 0.12961463200008438,
+    "preparation_seconds": 0.000906447,
+    "search_seconds": 2.003647521,
+    "construction_seconds": 0.003641534,
+    "optimization_seconds": 2.000005987,
+    "length": 37.5,
+    "density": 0.7998400212684659,
+    "original_unit_length": 35.628562499999994,
+    "solver_elapsed_seconds": 2.012867014,
+    "effective_configuration": {
+      "candidate_mode": "exact",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 2,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 5.987000000207132e-06,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 5181,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "6fe2c8591e9a04421508f1832b40f6c4e18fe437af041dd0e3116ca19479c87a",
+    "solution": "runs/fu-gcdh-exact-seed2/final_fu.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/fu-gcdh-exact-seed2/final_fu.json",
+        "sha256": "6fe2c8591e9a04421508f1832b40f6c4e18fe437af041dd0e3116ca19479c87a"
+      },
+      "metrics": {
+        "path": "runs/fu-gcdh-exact-seed2/final_fu.metrics.json",
+        "sha256": "49bc213ad73252a92a6af9ea5a99d11b8fe619e8653428d3dc8843293a46e8ab"
+      },
+      "paper": {
+        "path": "runs/fu-gcdh-exact-seed2/final_fu.paper.json",
+        "sha256": "191ec53e189d3d8d7d1eae0df7e62dc5ce69ad402227b24c8a5ac9f6d5907f84"
+      },
+      "svg": {
+        "path": "runs/fu-gcdh-exact-seed2/final_fu.svg",
+        "sha256": "b9ef900c06bc84ca882a7105da8090c8311f667c4fa751d6366f9e03979aa23e"
+      },
+      "validation": {
+        "path": "runs/fu-gcdh-exact-seed2/validation.json",
+        "sha256": "2ef87c14d52f3e3f6df1e8965fcc87f2108ee72c209ad2c7ced585ba1a40b18e"
+      }
+    }
+  },
+  {
+    "trial_id": "fu-gcdh-full-seed2",
+    "instance": "fu",
+    "variant": "gcdh-full",
+    "algorithm": "gcdh",
+    "seed": 2,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/fu.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "2",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/fu-gcdh-full-seed2",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "full",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.0309666829998605,
+    "exit_code": 0,
+    "validation_seconds": 0.12558046100093634,
+    "preparation_seconds": 0.000606343,
+    "search_seconds": 2.002774337,
+    "construction_seconds": 0.002727511,
+    "optimization_seconds": 2.000046826,
+    "length": 35.5,
+    "density": 0.8449014309173934,
+    "original_unit_length": 33.7283725,
+    "solver_elapsed_seconds": 2.007009201,
+    "effective_configuration": {
+      "candidate_mode": "full",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 2,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 4.6826000000166346e-05,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 5183,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "4fdede859b04893a6fb403b540b0180f9f7ff14754a0bdefd40db60f3d4a8881",
+    "solution": "runs/fu-gcdh-full-seed2/final_fu.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/fu-gcdh-full-seed2/final_fu.json",
+        "sha256": "4fdede859b04893a6fb403b540b0180f9f7ff14754a0bdefd40db60f3d4a8881"
+      },
+      "metrics": {
+        "path": "runs/fu-gcdh-full-seed2/final_fu.metrics.json",
+        "sha256": "8e0e78f252f51ab14e9d2a2380716f2e0d0d85e345c86ccd92708750ccec0961"
+      },
+      "paper": {
+        "path": "runs/fu-gcdh-full-seed2/final_fu.paper.json",
+        "sha256": "87281caa45f815fe29666d315435023627ed1580c9cb4085e85faf1a6232a66d"
+      },
+      "svg": {
+        "path": "runs/fu-gcdh-full-seed2/final_fu.svg",
+        "sha256": "bc940c0f8f4c35cafb22fc679414d194c84512855d61926a8a086ce4737c0f2d"
+      },
+      "validation": {
+        "path": "runs/fu-gcdh-full-seed2/validation.json",
+        "sha256": "77d28323434f3b30abbfcb3e03327fee11403c08c0ab587e1109bc276724c803"
+      }
+    }
+  },
+  {
+    "trial_id": "fu-sparrow-seed2",
+    "instance": "fu",
+    "variant": "sparrow",
+    "algorithm": "sparrow",
+    "seed": 2,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/fu.json",
+      "--algorithm",
+      "sparrow",
+      "-s",
+      "2",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/fu-sparrow-seed2"
+    ],
+    "wall_seconds": 2.1886757819993363,
+    "exit_code": 0,
+    "validation_seconds": 0.005842515998665476,
+    "preparation_seconds": 0.00992823,
+    "search_seconds": 2.171041062,
+    "construction_seconds": 0.002449346,
+    "optimization_seconds": 2.168591716,
+    "length": 34.653961181640625,
+    "density": 0.8655287815540705,
+    "original_unit_length": 32.924555248870846,
+    "solver_elapsed_seconds": 2.180969873,
+    "effective_configuration": {
+      "compression_seconds": 0.400000006,
+      "compression_workers": 1,
+      "exploration_seconds": 1.6000000239999999,
+      "exploration_workers": 1,
+      "narrow_concavity_cutoff_ratio": [
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "poly_simpl_tolerance": 0.0010000000474974513
+    },
+    "optimization_overrun_seconds": 0.1685917159999999,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": null,
+    "solution_sha256": "2e52bb96691057965262bd7a34903211efbe18d9be9a8fc68ccfb43e401f0d08",
+    "solution": "runs/fu-sparrow-seed2/final_fu.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/fu-sparrow-seed2/final_fu.json",
+        "sha256": "2e52bb96691057965262bd7a34903211efbe18d9be9a8fc68ccfb43e401f0d08"
+      },
+      "metrics": {
+        "path": "runs/fu-sparrow-seed2/final_fu.metrics.json",
+        "sha256": "4ff348e9e93e1bb64647e7557ef94cbfe2a90415b6316ced697b2ce2f5c58e77"
+      },
+      "svg": {
+        "path": "runs/fu-sparrow-seed2/final_fu.svg",
+        "sha256": "853addf58cd543dbdee8c804443de56a2d899eb563df53a95d272c80c3217ca8"
+      },
+      "validation": {
+        "path": "runs/fu-sparrow-seed2/validation.json",
+        "sha256": "042c7fbcf2ac5772870bc8237b48a4d09593f45cc27d845b974545b4ae8e2a0e"
+      }
+    }
+  },
+  {
+    "trial_id": "fu-fits-seed2",
+    "instance": "fu",
+    "variant": "fits",
+    "algorithm": "fits",
+    "seed": 2,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/fu.json",
+      "--algorithm",
+      "fits",
+      "-s",
+      "2",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/fu-fits-seed2",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64"
+    ],
+    "wall_seconds": 2.010467662999872,
+    "exit_code": 0,
+    "validation_seconds": 0.004319181000028038,
+    "preparation_seconds": 0.000101651,
+    "search_seconds": 2.001793273,
+    "construction_seconds": 0.001766797,
+    "optimization_seconds": 2.000026476,
+    "length": 34.49195098876953,
+    "density": 0.8695942078583325,
+    "original_unit_length": 32.770630174674984,
+    "solver_elapsed_seconds": 2.002533052,
+    "effective_configuration": {
+      "candidate_mode": "paper",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 2,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 2.647599999994199e-05,
+    "maximum_overlap_area": 1.52697972701962e-11,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": null,
+    "solution_sha256": "888cdc20dc3c6ec73bbe0bd9cb4958e5232cb758a7b217c05a7f0862dbd7c440",
+    "solution": "runs/fu-fits-seed2/final_fu.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/fu-fits-seed2/final_fu.json",
+        "sha256": "888cdc20dc3c6ec73bbe0bd9cb4958e5232cb758a7b217c05a7f0862dbd7c440"
+      },
+      "metrics": {
+        "path": "runs/fu-fits-seed2/final_fu.metrics.json",
+        "sha256": "2b994e435b03933a057cafe131f671e0633af10f664676634dca8c88a0b82edf"
+      },
+      "paper": {
+        "path": "runs/fu-fits-seed2/final_fu.paper.json",
+        "sha256": "ccf82d7c0454017ebe99e0ba1bf3e560ce8d10ae5a0f7f3023bca6ac534b44e2"
+      },
+      "svg": {
+        "path": "runs/fu-fits-seed2/final_fu.svg",
+        "sha256": "179aa0bb9020727f9b0c512293d3480efa3b2c2cc5fed4552434d338920b9428"
+      },
+      "validation": {
+        "path": "runs/fu-fits-seed2/validation.json",
+        "sha256": "a272da64b2a6ab38717ddd6a35a4554d7ddb6b3a14b85325a3acd1765849f9e6"
+      }
+    }
+  },
+  {
+    "trial_id": "mao-gcdh-paper-seed2",
+    "instance": "mao",
+    "variant": "gcdh-paper",
+    "algorithm": "gcdh",
+    "seed": 2,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/mao.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "2",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/mao-gcdh-paper-seed2",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "paper",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.026443142000062,
+    "exit_code": 0,
+    "validation_seconds": 0.07595208199927583,
+    "preparation_seconds": 0.000630438,
+    "search_seconds": 2.001782945,
+    "construction_seconds": 0.001776461,
+    "optimization_seconds": 2.000006484,
+    "length": 31.5,
+    "density": 0.7340018503124802,
+    "original_unit_length": 2008.125,
+    "solver_elapsed_seconds": 2.005986026,
+    "effective_configuration": {
+      "candidate_mode": "paper",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 2,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 6.4840000000288e-06,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 4205,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "55da95d54954dc93d3deb1b7dead559602039b2c044d9a301b067bf04a19291e",
+    "solution": "runs/mao-gcdh-paper-seed2/final_mao.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/mao-gcdh-paper-seed2/final_mao.json",
+        "sha256": "55da95d54954dc93d3deb1b7dead559602039b2c044d9a301b067bf04a19291e"
+      },
+      "metrics": {
+        "path": "runs/mao-gcdh-paper-seed2/final_mao.metrics.json",
+        "sha256": "baf21efd3893c13b87a436e14fa8560299ed7573343bfe14baf105d6243fffd8"
+      },
+      "paper": {
+        "path": "runs/mao-gcdh-paper-seed2/final_mao.paper.json",
+        "sha256": "f061be5940abe28be68a039658336abd7eb64292ad7c97e2cb20acb3fa742458"
+      },
+      "svg": {
+        "path": "runs/mao-gcdh-paper-seed2/final_mao.svg",
+        "sha256": "0bffa8f94c0e554a2318ff3729f2a19cf449efc4a4e0b987f171348424b9d524"
+      },
+      "validation": {
+        "path": "runs/mao-gcdh-paper-seed2/validation.json",
+        "sha256": "53de2da1c77b050e93f0f61155defc44c03311b9ba9b90a029eb96463dcf66f9"
+      }
+    }
+  },
+  {
+    "trial_id": "mao-gcdh-exact-seed2",
+    "instance": "mao",
+    "variant": "gcdh-exact",
+    "algorithm": "gcdh",
+    "seed": 2,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/mao.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "2",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/mao-gcdh-exact-seed2",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "exact",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.0267474760003097,
+    "exit_code": 0,
+    "validation_seconds": 0.05346556499898725,
+    "preparation_seconds": 0.000498973,
+    "search_seconds": 2.001035002,
+    "construction_seconds": 0.001028203,
+    "optimization_seconds": 2.000006799,
+    "length": 31.5,
+    "density": 0.7340018503124802,
+    "original_unit_length": 2008.125,
+    "solver_elapsed_seconds": 2.008258216,
+    "effective_configuration": {
+      "candidate_mode": "exact",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 2,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 6.7989999998907535e-06,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 4226,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "6f52f8239be503e51d80b6b33192b1d8a5f65c27970251070de973ce18999ce4",
+    "solution": "runs/mao-gcdh-exact-seed2/final_mao.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/mao-gcdh-exact-seed2/final_mao.json",
+        "sha256": "6f52f8239be503e51d80b6b33192b1d8a5f65c27970251070de973ce18999ce4"
+      },
+      "metrics": {
+        "path": "runs/mao-gcdh-exact-seed2/final_mao.metrics.json",
+        "sha256": "d2af76244f096cbff892092d1607f5715fee601d7b1832d66d8fc8228297285d"
+      },
+      "paper": {
+        "path": "runs/mao-gcdh-exact-seed2/final_mao.paper.json",
+        "sha256": "3bba5ef51ff6216ce3c6d1a312cbc8c11617e306897358fd3cec5b472f95ab58"
+      },
+      "svg": {
+        "path": "runs/mao-gcdh-exact-seed2/final_mao.svg",
+        "sha256": "6ff0eba4582900be2b8a49eaee741b763b2705ae4dffa11596a83bafd35b79ee"
+      },
+      "validation": {
+        "path": "runs/mao-gcdh-exact-seed2/validation.json",
+        "sha256": "05d277e44c16b428595e81b083ed1208099f106aba475d7f573206ead93ad39b"
+      }
+    }
+  },
+  {
+    "trial_id": "mao-gcdh-full-seed2",
+    "instance": "mao",
+    "variant": "gcdh-full",
+    "algorithm": "gcdh",
+    "seed": 2,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/mao.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "2",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/mao-gcdh-full-seed2",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "full",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.0227992559994163,
+    "exit_code": 0,
+    "validation_seconds": 0.05363953400046739,
+    "preparation_seconds": 0.000434246,
+    "search_seconds": 2.001067485,
+    "construction_seconds": 0.001060407,
+    "optimization_seconds": 2.000007078,
+    "length": 31.0,
+    "density": 0.7458405898336493,
+    "original_unit_length": 1976.25,
+    "solver_elapsed_seconds": 2.00466877,
+    "effective_configuration": {
+      "candidate_mode": "full",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 2,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 7.077999999882678e-06,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 4203,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "6f935050bbceb6b1b5ce84ccacd17e9dd7e939f041b8e2b42aadadb5984831cb",
+    "solution": "runs/mao-gcdh-full-seed2/final_mao.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/mao-gcdh-full-seed2/final_mao.json",
+        "sha256": "6f935050bbceb6b1b5ce84ccacd17e9dd7e939f041b8e2b42aadadb5984831cb"
+      },
+      "metrics": {
+        "path": "runs/mao-gcdh-full-seed2/final_mao.metrics.json",
+        "sha256": "8e4c8d3ecbee3e431fc4976195486a2428e742eb7cdff3d21f456c70fe92bc7a"
+      },
+      "paper": {
+        "path": "runs/mao-gcdh-full-seed2/final_mao.paper.json",
+        "sha256": "f44079edf607fec3307a0a7eedb17349a483723011e55b3b7dff1d2b00af7f69"
+      },
+      "svg": {
+        "path": "runs/mao-gcdh-full-seed2/final_mao.svg",
+        "sha256": "d445960d6a8282972b5546fd9d0b15b3a4f36e5816f3231bc94f6ea2c503f64f"
+      },
+      "validation": {
+        "path": "runs/mao-gcdh-full-seed2/validation.json",
+        "sha256": "c3572cc698d14f82e2c3eefa4a5b8ef01215b8eb8fb47b36c6987dd979be1c55"
+      }
+    }
+  },
+  {
+    "trial_id": "mao-sparrow-seed2",
+    "instance": "mao",
+    "variant": "sparrow",
+    "algorithm": "sparrow",
+    "seed": 2,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/mao.json",
+      "--algorithm",
+      "sparrow",
+      "-s",
+      "2",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/mao-sparrow-seed2"
+    ],
+    "wall_seconds": 2.160749897999267,
+    "exit_code": 0,
+    "validation_seconds": 0.006595928000024287,
+    "preparation_seconds": 0.006540836,
+    "search_seconds": 2.147631481,
+    "construction_seconds": 0.004631137,
+    "optimization_seconds": 2.143000344,
+    "length": 28.57105827331543,
+    "density": 0.8092475281686555,
+    "original_unit_length": 1821.4049649238586,
+    "solver_elapsed_seconds": 2.154172888,
+    "effective_configuration": {
+      "compression_seconds": 0.400000006,
+      "compression_workers": 1,
+      "exploration_seconds": 1.6000000239999999,
+      "exploration_workers": 1,
+      "narrow_concavity_cutoff_ratio": [
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "poly_simpl_tolerance": 0.0010000000474974513
+    },
+    "optimization_overrun_seconds": 0.14300034399999983,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": null,
+    "solution_sha256": "2f032452aee34c4f215758cddf3696778a6ab0ad56841d9778560872979dc878",
+    "solution": "runs/mao-sparrow-seed2/final_mao.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/mao-sparrow-seed2/final_mao.json",
+        "sha256": "2f032452aee34c4f215758cddf3696778a6ab0ad56841d9778560872979dc878"
+      },
+      "metrics": {
+        "path": "runs/mao-sparrow-seed2/final_mao.metrics.json",
+        "sha256": "5913e83e36c6c65adf33a49f8b6a755d2586ba755e8dd117ab85b54346d0553a"
+      },
+      "svg": {
+        "path": "runs/mao-sparrow-seed2/final_mao.svg",
+        "sha256": "55f0c5b1c2e0fc347933a597707cad31efc78e8d00b9e53d3e5ddfa476c5ad44"
+      },
+      "validation": {
+        "path": "runs/mao-sparrow-seed2/validation.json",
+        "sha256": "f29cd2759cc504636b6d322f35e494bc238013ad8366d6408e2da87fed23171f"
+      }
+    }
+  },
+  {
+    "trial_id": "mao-fits-seed2",
+    "instance": "mao",
+    "variant": "fits",
+    "algorithm": "fits",
+    "seed": 2,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/mao.json",
+      "--algorithm",
+      "fits",
+      "-s",
+      "2",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/mao-fits-seed2",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64"
+    ],
+    "wall_seconds": 2.1810317969993775,
+    "exit_code": 0,
+    "validation_seconds": 0.006678961999568855,
+    "preparation_seconds": 0.000257462,
+    "search_seconds": 2.171012878,
+    "construction_seconds": 0.170772084,
+    "optimization_seconds": 2.0002407939999998,
+    "length": 31.596750259399414,
+    "density": 0.7317543131817825,
+    "original_unit_length": 2014.2928290367126,
+    "solver_elapsed_seconds": 2.172805903,
+    "effective_configuration": {
+      "candidate_mode": "paper",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 2,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.00024079399999976658,
+    "maximum_overlap_area": 2.6180526765526287e-06,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": null,
+    "solution_sha256": "d21925045265cce812e1d226580c8332aeda1b4d61f059f8c47521ef58ce083f",
+    "solution": "runs/mao-fits-seed2/final_mao.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/mao-fits-seed2/final_mao.json",
+        "sha256": "d21925045265cce812e1d226580c8332aeda1b4d61f059f8c47521ef58ce083f"
+      },
+      "metrics": {
+        "path": "runs/mao-fits-seed2/final_mao.metrics.json",
+        "sha256": "b89c6c440605543c6a371f32d8f18d1bd328144f89d4cad42aeefcd12aa89b47"
+      },
+      "paper": {
+        "path": "runs/mao-fits-seed2/final_mao.paper.json",
+        "sha256": "8cc9ae0db800558d2f2dfc0aa9c43b3f2d89f4ffb09cfe006729791658a18ece"
+      },
+      "svg": {
+        "path": "runs/mao-fits-seed2/final_mao.svg",
+        "sha256": "8c4b17ad392bcee9acbe88dc8ebcd97a6e7ff351e29a93a9a62e2bb590734886"
+      },
+      "validation": {
+        "path": "runs/mao-fits-seed2/validation.json",
+        "sha256": "fa2f4164226b5ab8e0f8d38985c0348c484e2d4ccdf2f85f1eef0281829c6201"
+      }
+    }
+  },
+  {
+    "trial_id": "swim-gcdh-paper-seed2",
+    "instance": "swim",
+    "variant": "gcdh-paper",
+    "algorithm": "gcdh",
+    "seed": 2,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/swim.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "2",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/swim-gcdh-paper-seed2",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "paper",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.050706273999822,
+    "exit_code": 0,
+    "validation_seconds": 0.0716851150009461,
+    "preparation_seconds": 0.000595585,
+    "search_seconds": 2.006001561,
+    "construction_seconds": 0.002659715,
+    "optimization_seconds": 2.003341846,
+    "length": 51.0,
+    "density": 0.6031910931302505,
+    "original_unit_length": 7333.799999999999,
+    "solver_elapsed_seconds": 2.016723396,
+    "effective_configuration": {
+      "candidate_mode": "paper",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 2,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.0033418460000000927,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 6175,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "4f941b784130427dc84407ba1beeb7e40af5f8a5619a153d5726632af8eac627",
+    "solution": "runs/swim-gcdh-paper-seed2/final_swim.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/swim-gcdh-paper-seed2/final_swim.json",
+        "sha256": "4f941b784130427dc84407ba1beeb7e40af5f8a5619a153d5726632af8eac627"
+      },
+      "metrics": {
+        "path": "runs/swim-gcdh-paper-seed2/final_swim.metrics.json",
+        "sha256": "012345edd3a7fe0a8b6382af87cfcf639e9cff103ecf75f67cc644203e9786f0"
+      },
+      "paper": {
+        "path": "runs/swim-gcdh-paper-seed2/final_swim.paper.json",
+        "sha256": "3061cf6ba54929cf8ba84c68a55489954e89bf7d2e49ae06ee7a7ef2eb404bc6"
+      },
+      "svg": {
+        "path": "runs/swim-gcdh-paper-seed2/final_swim.svg",
+        "sha256": "a71b95e552e6677532850d67600796de56474e3236740581d46a7bacff1cb0cf"
+      },
+      "validation": {
+        "path": "runs/swim-gcdh-paper-seed2/validation.json",
+        "sha256": "b96618c93ca1e1718d7f4d6d4ed8ee89caac70954a733db344a7738026505c4e"
+      }
+    }
+  },
+  {
+    "trial_id": "swim-gcdh-exact-seed2",
+    "instance": "swim",
+    "variant": "gcdh-exact",
+    "algorithm": "gcdh",
+    "seed": 2,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/swim.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "2",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/swim-gcdh-exact-seed2",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "exact",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.05423721400075,
+    "exit_code": 0,
+    "validation_seconds": 0.09747258000061265,
+    "preparation_seconds": 0.00047712,
+    "search_seconds": 2.004300542,
+    "construction_seconds": 0.004263891,
+    "optimization_seconds": 2.0000366510000003,
+    "length": 51.0,
+    "density": 0.6031910931302505,
+    "original_unit_length": 7333.799999999999,
+    "solver_elapsed_seconds": 2.027175385,
+    "effective_configuration": {
+      "candidate_mode": "exact",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 2,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 3.665100000027621e-05,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 6180,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "ccecae3aee539331b0d034065336328abb79f4624bfbf4809ab87b466c39c09e",
+    "solution": "runs/swim-gcdh-exact-seed2/final_swim.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/swim-gcdh-exact-seed2/final_swim.json",
+        "sha256": "ccecae3aee539331b0d034065336328abb79f4624bfbf4809ab87b466c39c09e"
+      },
+      "metrics": {
+        "path": "runs/swim-gcdh-exact-seed2/final_swim.metrics.json",
+        "sha256": "5848aa15cc70e1b18d81c3cdc097675d0e3ed08a7193489ae2a25b0e5889ce21"
+      },
+      "paper": {
+        "path": "runs/swim-gcdh-exact-seed2/final_swim.paper.json",
+        "sha256": "30d987e4b1832cde145c09ba27bc56aa1ddd38635ac3c4d6b30249864561f878"
+      },
+      "svg": {
+        "path": "runs/swim-gcdh-exact-seed2/final_swim.svg",
+        "sha256": "0d6714a1f32fe1a8b8726d96fd195d566072766f9d2473f60c6f98b7d5ea0a6f"
+      },
+      "validation": {
+        "path": "runs/swim-gcdh-exact-seed2/validation.json",
+        "sha256": "f082f0ee2b64591763ee1322024ea37af23786d6ee5c702775a40912a1828b8e"
+      }
+    }
+  },
+  {
+    "trial_id": "swim-gcdh-full-seed2",
+    "instance": "swim",
+    "variant": "gcdh-full",
+    "algorithm": "gcdh",
+    "seed": 2,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/swim.json",
+      "--algorithm",
+      "gcdh",
+      "-s",
+      "2",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/swim-gcdh-full-seed2",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64",
+      "--candidate-mode",
+      "full",
+      "--resolution",
+      "2"
+    ],
+    "wall_seconds": 2.056218756000817,
+    "exit_code": 0,
+    "validation_seconds": 0.10993277600027795,
+    "preparation_seconds": 0.000751017,
+    "search_seconds": 2.00167921,
+    "construction_seconds": 0.001612027,
+    "optimization_seconds": 2.0000671829999996,
+    "length": 50.0,
+    "density": 0.6152549149928556,
+    "original_unit_length": 7190.0,
+    "solver_elapsed_seconds": 2.020664307,
+    "effective_configuration": {
+      "candidate_mode": "full",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 2,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 6.718299999963762e-05,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": {
+      "valid": true,
+      "overlapping_cells": 0,
+      "outside_cells": 0,
+      "resolution": 2,
+      "occupied_cells": 6178,
+      "validator": "GEOS positive-area intersections per cell plus Python integer sets"
+    },
+    "solution_sha256": "0b6b51b560b9d079e9ac71b37f160cf1017bba23e0c376e9e1ec6b0bebd8fe14",
+    "solution": "runs/swim-gcdh-full-seed2/final_swim.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/swim-gcdh-full-seed2/final_swim.json",
+        "sha256": "0b6b51b560b9d079e9ac71b37f160cf1017bba23e0c376e9e1ec6b0bebd8fe14"
+      },
+      "metrics": {
+        "path": "runs/swim-gcdh-full-seed2/final_swim.metrics.json",
+        "sha256": "820b07c05f81e8e6aa06b13c99a05f8c015b741c43e71c2a7232f0e113b2a184"
+      },
+      "paper": {
+        "path": "runs/swim-gcdh-full-seed2/final_swim.paper.json",
+        "sha256": "1886f3bfa56603400400befba6e042a6dffe1043a2faac048e4204f7e0018ba9"
+      },
+      "svg": {
+        "path": "runs/swim-gcdh-full-seed2/final_swim.svg",
+        "sha256": "28c979acf924e2dec67087d9dcc9f8518eec1e791e898019251a2317fae68cea"
+      },
+      "validation": {
+        "path": "runs/swim-gcdh-full-seed2/validation.json",
+        "sha256": "e132d4b21bc5ea9ca85f3e52a26ea8514553b4cf6c20121d6739687d54dcb5b5"
+      }
+    }
+  },
+  {
+    "trial_id": "swim-sparrow-seed2",
+    "instance": "swim",
+    "variant": "sparrow",
+    "algorithm": "sparrow",
+    "seed": 2,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/swim.json",
+      "--algorithm",
+      "sparrow",
+      "-s",
+      "2",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/swim-sparrow-seed2"
+    ],
+    "wall_seconds": 2.1979502079993836,
+    "exit_code": 0,
+    "validation_seconds": 0.026913929999864195,
+    "preparation_seconds": 0.013429203,
+    "search_seconds": 2.172640316,
+    "construction_seconds": 0.018368761,
+    "optimization_seconds": 2.154271555,
+    "length": 43.46315383911133,
+    "density": 0.7077890818397125,
+    "original_unit_length": 6250.001522064209,
+    "solver_elapsed_seconds": 2.186070229,
+    "effective_configuration": {
+      "compression_seconds": 0.400000006,
+      "compression_workers": 1,
+      "exploration_seconds": 1.6000000239999999,
+      "exploration_workers": 1,
+      "narrow_concavity_cutoff_ratio": [
+        0.009999999776482582,
+        0.009999999776482582
+      ],
+      "poly_simpl_tolerance": 0.0010000000474974513
+    },
+    "optimization_overrun_seconds": 0.15427155499999978,
+    "maximum_overlap_area": 0.0,
+    "maximum_outside_area": 0.0,
+    "validation_valid": true,
+    "raster_validation": null,
+    "solution_sha256": "46632c332d799af132ebc85e6bd6fdf65cc68fb34cd64c285e6743f8a35fa920",
+    "solution": "runs/swim-sparrow-seed2/final_swim.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/swim-sparrow-seed2/final_swim.json",
+        "sha256": "46632c332d799af132ebc85e6bd6fdf65cc68fb34cd64c285e6743f8a35fa920"
+      },
+      "metrics": {
+        "path": "runs/swim-sparrow-seed2/final_swim.metrics.json",
+        "sha256": "2562a19e6577302213420c7721ab624fe27159260315d6968fd854788a724e89"
+      },
+      "svg": {
+        "path": "runs/swim-sparrow-seed2/final_swim.svg",
+        "sha256": "49f0da28363e722b02451fae9424994b487dac23b66a380d8ca24cb4d33844bb"
+      },
+      "validation": {
+        "path": "runs/swim-sparrow-seed2/validation.json",
+        "sha256": "72c89c59752af86e3763e78aecc5eaa6395c860306b26dfe356e185326e2fc8f"
+      }
+    }
+  },
+  {
+    "trial_id": "swim-fits-seed2",
+    "instance": "swim",
+    "variant": "fits",
+    "algorithm": "fits",
+    "seed": 2,
+    "status": "ok",
+    "command": [
+      "target/release/sparrow",
+      "-i",
+      "docs/benchmarks/inputs/swim.json",
+      "--algorithm",
+      "fits",
+      "-s",
+      "2",
+      "--workers",
+      "1",
+      "-t",
+      "2",
+      "--output-dir",
+      "docs/benchmarks/runs/swim-fits-seed2",
+      "--max-outer",
+      "100000",
+      "--max-gls",
+      "40",
+      "--max-sweeps",
+      "12",
+      "--max-axis-passes",
+      "64"
+    ],
+    "wall_seconds": 5.235955940999702,
+    "exit_code": 0,
+    "validation_seconds": 0.03187445699950331,
+    "preparation_seconds": 0.000929102,
+    "search_seconds": 5.206433373,
+    "construction_seconds": 3.136204461,
+    "optimization_seconds": 2.070228912,
+    "length": 61.93505859375,
+    "density": 0.49669357627356975,
+    "original_unit_length": 8906.26142578125,
+    "solver_elapsed_seconds": 5.219403874,
+    "effective_configuration": {
+      "candidate_mode": "paper",
+      "fast_local_search": true,
+      "max_axis_passes": 64,
+      "max_gls": 40,
+      "max_outer": 100000,
+      "max_stagnation": 200,
+      "max_sweeps": 12,
+      "r_dec": 0.02,
+      "r_inc": 0.005,
+      "resolution": 2,
+      "seed": 2,
+      "time_limit": {
+        "nanos": 0,
+        "secs": 2
+      }
+    },
+    "optimization_overrun_seconds": 0.07022891200000014,
+    "maximum_overlap_area": 2.295662997537262e-10,
+    "maximum_outside_area": 1.625419895673921e-10,
+    "validation_valid": true,
+    "raster_validation": null,
+    "solution_sha256": "cb3d8ae8847a9c2e7bcf4b0e8dfa435a00f71ebe83885b8eb1af72c74d0f0d88",
+    "solution": "runs/swim-fits-seed2/final_swim.json",
+    "artifacts": {
+      "solution": {
+        "path": "runs/swim-fits-seed2/final_swim.json",
+        "sha256": "cb3d8ae8847a9c2e7bcf4b0e8dfa435a00f71ebe83885b8eb1af72c74d0f0d88"
+      },
+      "metrics": {
+        "path": "runs/swim-fits-seed2/final_swim.metrics.json",
+        "sha256": "a34c422f554ef8e60b9082174394415707249613283d4f0e51d08a937d496012"
+      },
+      "paper": {
+        "path": "runs/swim-fits-seed2/final_swim.paper.json",
+        "sha256": "6db2508ad6ffe1b4f3e71abc976ea8341dcf317049dfd9396bb3393b00fe74d0"
+      },
+      "svg": {
+        "path": "runs/swim-fits-seed2/final_swim.svg",
+        "sha256": "1b94a80824dfb51a761618fa2e3c9a77aa8f7e6112e69731c4224e2bd94af167"
+      },
+      "validation": {
+        "path": "runs/swim-fits-seed2/validation.json",
+        "sha256": "1968a00f6d8eea02b586892fa1f6342a25ea17f668ef5a9ff3f84d83cc20545e"
+      }
+    }
+  }
+]

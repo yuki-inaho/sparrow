@@ -9,6 +9,7 @@ Sparrowの既存方式に加え、提供された論文実装から移植したF
 | 原論文、提供実装、依存ライブラリの出典 | [参考文献](references.md) |
 | 実行時間と配置品質を比較する条件 | [比較実験の手順](benchmarks/protocol.md) |
 | 測定した結果と適用範囲 | [比較実験の結果](benchmarks/results.md) |
+| 図、時間内訳、観測された差と限界 | [比較結果の解釈](benchmarks/interpretation.md) |
 
 ## コマンドから実行する
 

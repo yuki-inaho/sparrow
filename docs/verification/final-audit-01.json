@@ -1,0 +1,44 @@
+{
+  "schema": "recorded-check/1",
+  "check_id": "final-evidence-check",
+  "argv": [
+    "python",
+    "scripts/audit_paper_delivery.py",
+    "--root",
+    ".",
+    "--policy",
+    "docs/verification/completion-policy.json",
+    "--output",
+    "docs/verification/final-evidence.json"
+  ],
+  "cwd": "/workspace/scratch/53149b06bc2c/sparrow",
+  "environment_overrides": {},
+  "started_at_utc": "2026-11-28T10:51:41.820647+00:00",
+  "finished_at_utc": "2026-11-28T10:51:42.387396+00:00",
+  "executed": true,
+  "exit_code": 0,
+  "runner_exit_code": 0,
+  "status": "passed",
+  "completion_eligible": true,
+  "timed_out": false,
+  "command_error": null,
+  "stdout": {
+    "path": "/workspace/scratch/53149b06bc2c/sparrow/docs/verification/final-audit-01.json.stdout.log",
+    "bytes": 116,
+    "sha256": "af8ce50ea8927d8acdb7b6a2f082607f5cbbbcf826cffbe4ee5e9de243716503"
+  },
+  "stderr": {
+    "path": "/workspace/scratch/53149b06bc2c/sparrow/docs/verification/final-audit-01.json.stderr.log",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "evidence": [
+    {
+      "path": "/workspace/scratch/53149b06bc2c/sparrow/docs/verification/final-evidence.json",
+      "bytes": 223056,
+      "sha256": "b29935954c45b87f32a125bd1b08d8101a8e2a06a40ce0d3bef36b1d9da1c164"
+    }
+  ],
+  "validation_errors": [],
+  "recorder_sha256": "da7428f059117d7ab2d6e2099f99e94384b6bca2c34e7b020e328ba240d1e2b1"
+}

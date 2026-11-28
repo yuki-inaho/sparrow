@@ -1,0 +1,25 @@
+{
+  "algorithm": "sparrow",
+  "seed": 1,
+  "workers": 1,
+  "candidate_mode": null,
+  "resolution": null,
+  "preparation_seconds": 0.014485081,
+  "search_seconds": 2.048609932,
+  "construction_seconds": 0.012511555,
+  "optimization_seconds": 2.036098377,
+  "elapsed_seconds": 2.063095463,
+  "length": 43.24105453491211,
+  "density": 0.7114244103431702,
+  "configuration": {
+    "compression_seconds": 0.400000006,
+    "compression_workers": 1,
+    "exploration_seconds": 1.6000000239999999,
+    "exploration_workers": 1,
+    "narrow_concavity_cutoff_ratio": [
+      0.009999999776482582,
+      0.009999999776482582
+    ],
+    "poly_simpl_tolerance": 0.0010000000474974513
+  }
+}

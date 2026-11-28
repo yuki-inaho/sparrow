@@ -1,0 +1,31 @@
+{
+  "algorithm": "fits",
+  "seed": 2,
+  "workers": 1,
+  "candidate_mode": null,
+  "resolution": null,
+  "preparation_seconds": 0.000929102,
+  "search_seconds": 5.206433373,
+  "construction_seconds": 3.136204461,
+  "optimization_seconds": 2.070228912,
+  "elapsed_seconds": 5.219403874,
+  "length": 61.935060332237455,
+  "density": 0.4966935623316189,
+  "configuration": {
+    "candidate_mode": "paper",
+    "fast_local_search": true,
+    "max_axis_passes": 64,
+    "max_gls": 40,
+    "max_outer": 100000,
+    "max_stagnation": 200,
+    "max_sweeps": 12,
+    "r_dec": 0.02,
+    "r_inc": 0.005,
+    "resolution": 2,
+    "seed": 2,
+    "time_limit": {
+      "nanos": 0,
+      "secs": 2
+    }
+  }
+}

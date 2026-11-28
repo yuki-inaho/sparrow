@@ -1,0 +1,31 @@
+{
+  "algorithm": "gcdh",
+  "seed": 1,
+  "workers": 1,
+  "candidate_mode": "exact",
+  "resolution": 2,
+  "preparation_seconds": 0.000509037,
+  "search_seconds": 2.002169673,
+  "construction_seconds": 0.001915688,
+  "optimization_seconds": 2.000253985,
+  "elapsed_seconds": 2.010716707,
+  "length": 36.5,
+  "density": 0.8217534465086977,
+  "configuration": {
+    "candidate_mode": "exact",
+    "fast_local_search": true,
+    "max_axis_passes": 64,
+    "max_gls": 40,
+    "max_outer": 100000,
+    "max_stagnation": 200,
+    "max_sweeps": 12,
+    "r_dec": 0.02,
+    "r_inc": 0.005,
+    "resolution": 2,
+    "seed": 1,
+    "time_limit": {
+      "nanos": 0,
+      "secs": 2
+    }
+  }
+}

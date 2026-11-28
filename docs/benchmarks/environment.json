@@ -1,0 +1,22 @@
+{
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "architecture": "x86_64",
+  "logical_cpus": 9,
+  "binary_sha256": "f3d57cf49554250f13e58ce63bad603d2b0a3c3a1c71df43ccacb0540fcd2e6e",
+  "protocol_sha256": "745213ce1aedee65dd73716aaa2ba7a818a6b20cfabcea5c85fd1845bfedc599",
+  "source_commit": "3bea64e48e315dcf58d3beae327e46dff15b58fe",
+  "source_dirty": true,
+  "python": "3.12.14",
+  "execution": "serial fresh processes; no simultaneous solver trials",
+  "build_configuration": {
+    "profile": "release",
+    "features": [
+      "only_final_svg"
+    ],
+    "simd": false,
+    "target_cpu_native": false
+  },
+  "build_info_sha256": "b0c928ee23c2fa24321647cf755f3da6db7213e88d4bbcb3106f17339c438c68",
+  "build_receipt": "docs/verification/release-build-01.json",
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor"
+}
